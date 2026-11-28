@@ -19,8 +19,8 @@ export async function ValuePoints() {
           {items.map((k, i) => (
             <li key={k} className="bg-card">
               <Reveal delay={i * 0.05} className="h-full p-8">
-                <span className="grid size-11 place-items-center rounded-xl bg-accent text-midnight">
-                  <ServiceIcon name={k} />
+                <span className="block">
+                  <ServiceIcon name={k} className="size-11" />
                 </span>
                 <h3 className="mt-5 text-lg font-semibold">
                   {t(`items.${k}.title`)}

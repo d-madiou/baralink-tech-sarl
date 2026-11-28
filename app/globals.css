@@ -21,14 +21,16 @@
   --radius: 0.75rem;
 
   /* Light sections (default) */
-  --background: var(--brand-mist);
+  --background: var(--brand-white);
   --foreground: var(--brand-navy);
   --card: var(--brand-white);
   --card-foreground: var(--brand-navy);
   --popover: var(--brand-white);
   --popover-foreground: var(--brand-navy);
   --primary: var(--brand-sky);
-  --primary-foreground: var(--brand-navy); /* navy on sky = 6.7:1 (AA) */
+  --primary-foreground: var(
+    --brand-white
+  ); /* white on sky ≈ 2.6:1: brand choice, below WCAG AA */
   --secondary: color-mix(in srgb, var(--brand-midnight) 6%, var(--brand-white));
   --secondary-foreground: var(--brand-navy);
   /* muted text: navy tint ≈ #4b5d77, ≥ 6:1 on mist and white (AA) */
@@ -57,7 +59,7 @@
   --popover: var(--brand-midnight);
   --popover-foreground: var(--brand-white);
   --primary: var(--brand-sky);
-  --primary-foreground: var(--brand-navy);
+  --primary-foreground: var(--brand-white);
   --secondary: var(--brand-midnight);
   --secondary-foreground: var(--brand-white);
   --muted: var(--brand-midnight);

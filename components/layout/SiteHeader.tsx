@@ -1,10 +1,10 @@
 "use client";
 
+import Image from "next/image";
 import { useTranslations } from "next-intl";
 import { useEffect, useState } from "react";
 import { cn } from "cn";
 import { Logo } from "@/components/brand/Logo";
-import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { buttonVariants } from "@/components/ui/button";
 import {
   NavigationMenu,
@@ -17,6 +17,7 @@ import {
 import { Link, usePathname } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileNav } from "./MobileNav";
+import { audienceImages, serviceImages } from "@/lib/site";
 import { audienceSlugs, primaryLinks, serviceSlugs } from "./nav-data";
 
 export function SiteHeader() {
@@ -35,7 +36,8 @@ export function SiteHeader() {
     pathname === href || pathname.startsWith(`${href}/`);
 
   const triggerClass =
-    "h-10 bg-transparent px-3 text-sm font-medium text-white/85 hover:bg-white/8 hover:text-white focus:bg-white/8 data-open:bg-white/10 data-popup-open:bg-white/10";
+    // Gold underline on hover, on open menu and on the current page (no background highlight)
+    "relative h-10 bg-transparent px-3 text-sm font-medium text-white/85 hover:bg-transparent hover:text-white focus:bg-transparent focus-visible:bg-transparent data-open:bg-transparent data-open:text-white data-popup-open:bg-transparent data-popup-open:text-white data-open:hover:bg-transparent data-open:focus:bg-transparent data-popup-open:hover:bg-transparent data-popup-open:focus:bg-transparent after:pointer-events-none after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:origin-center after:scale-x-0 after:rounded-full after:bg-gold after:transition-transform after:duration-300 hover:after:scale-x-100 data-open:after:scale-x-100 data-popup-open:after:scale-x-100 aria-[current=page]:after:scale-x-100 motion-reduce:after:transition-none";
 
   return (
     <header
@@ -66,8 +68,8 @@ export function SiteHeader() {
                 {t("nav.services")}
               </NavigationMenuTrigger>
               <NavigationMenuContent className="p-0">
-                <div className="grid w-[min(92vw,760px)] grid-cols-[1fr_2fr]">
-                  <div className="flex flex-col justify-between rounded-l-lg bg-navy p-6 text-white">
+                <div className="grid w-[min(94vw,920px)] grid-cols-[1fr_3fr]">
+                  <div className="flex flex-col justify-between rounded-l-lg bg-midnight p-6 text-white">
                     <p className="text-sm leading-relaxed text-grey">
                       {t("nav.servicesMenuIntro")}
                     </p>
@@ -83,10 +85,16 @@ export function SiteHeader() {
                       <li key={slug}>
                         <NavigationMenuLink
                           render={<Link href={`/services/${slug}`} />}
-                          className="items-start gap-3 rounded-md p-3"
+                          className="group/svc items-center gap-3.5 rounded-md p-2.5"
                         >
-                          <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-md bg-accent text-midnight">
-                            <ServiceIcon name={slug} className="size-4" />
+                          <span className="relative aspect-square w-16 shrink-0 overflow-hidden rounded-md bg-navy">
+                            <Image
+                              src={serviceImages[slug]}
+                              alt=""
+                              fill
+                              sizes="64px"
+                              className="object-cover object-[78%_center] transition-transform duration-300 group-hover/svc:scale-105"
+                            />
                           </span>
                           <span>
                             <span className="block font-medium text-foreground">
@@ -109,8 +117,8 @@ export function SiteHeader() {
                 {t("nav.solutions")}
               </NavigationMenuTrigger>
               <NavigationMenuContent className="p-0">
-                <div className="grid w-[min(92vw,640px)] grid-cols-[1fr_2fr]">
-                  <p className="rounded-l-lg bg-navy p-6 text-sm leading-relaxed text-grey">
+                <div className="grid w-[min(92vw,720px)] grid-cols-[1fr_2.2fr]">
+                  <p className="rounded-l-lg bg-midnight p-6 text-sm leading-relaxed text-grey">
                     {t("nav.solutionsMenuIntro")}
                   </p>
                   <ul className="grid gap-1 p-3">
@@ -118,10 +126,16 @@ export function SiteHeader() {
                       <li key={slug}>
                         <NavigationMenuLink
                           render={<Link href={`/solutions/${slug}`} />}
-                          className="items-start gap-3 rounded-md p-3"
+                          className="group/sol items-center gap-4 rounded-md p-2.5"
                         >
-                          <span className="mt-0.5 grid size-8 shrink-0 place-items-center rounded-md bg-accent text-midnight">
-                            <ServiceIcon name={slug} className="size-4" />
+                          <span className="relative aspect-[3/2] w-24 shrink-0 overflow-hidden rounded-md bg-navy">
+                            <Image
+                              src={audienceImages[slug]}
+                              alt=""
+                              fill
+                              sizes="96px"
+                              className="object-cover transition-transform duration-300 group-hover/sol:scale-105"
+                            />
                           </span>
                           <span>
                             <span className="block font-medium text-foreground">

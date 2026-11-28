@@ -12,7 +12,7 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-/** Localised OG card drawn on top of public/images/og-default.png (drop in the real one to restyle). */
+/** Social-share card: public/images/og-default.png (centred logo) + localised tagline. */
 export default async function OgImage({
   params,
 }: {
@@ -33,6 +33,7 @@ export default async function OgImage({
         height: "100%",
         display: "flex",
         position: "relative",
+        justifyContent: "center",
         background: "#0A1A2F",
       }}
     >
@@ -43,40 +44,17 @@ export default async function OgImage({
         height={630}
         style={{ position: "absolute", inset: 0 }}
       />
+      {/* og-default.png already carries the centred logo; only the localised tagline is added. */}
       <div
         style={{
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "space-between",
-          padding: 72,
-          width: "100%",
+          position: "absolute",
+          bottom: 64,
+          fontSize: 26,
+          letterSpacing: 1,
+          color: "#A9B6C8",
         }}
       >
-        <div
-          style={{ display: "flex", flexDirection: "column", color: "#FFFFFF" }}
-        >
-          <div style={{ fontSize: 56, fontWeight: 700, letterSpacing: -1 }}>
-            BaraLink
-          </div>
-          <div style={{ fontSize: 18, letterSpacing: 10, color: "#7FD3FF" }}>
-            TECHNOLOGIES
-          </div>
-        </div>
-        <div style={{ display: "flex", flexDirection: "column" }}>
-          <div
-            style={{
-              fontSize: 44,
-              color: "#FFFFFF",
-              maxWidth: 900,
-              lineHeight: 1.15,
-            }}
-          >
-            {t("siteTitle")}
-          </div>
-          <div style={{ marginTop: 20, fontSize: 24, color: "#A9B6C8" }}>
-            {t("ogTagline")}
-          </div>
-        </div>
+        {t("ogTagline")}
       </div>
     </div>,
     size,

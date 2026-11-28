@@ -125,18 +125,11 @@
       "description": "Web and mobile development, AI integration, data, cloud and design: BaraLink Technologies supports organisations in Guinea and West Africa."
     },
     "hero": {
-      "eyebrow": "Technology · Conakry, Guinea",
-      "title": "Solid digital solutions for organisations that move forward.",
-      "subtitle": "BaraLink Technologies designs, builds and maintains websites, apps, AI solutions and data platforms for businesses, institutions and entrepreneurs across West Africa.",
+      "title": "Web, mobile, AI and data.",
+      "titleAccent": "Built to last.",
+      "subtitle": "A Conakry-based team that designs, builds and maintains your digital tools to international standards.",
       "ctaPrimary": "Explore our services",
-      "ctaSecondary": "Start a project",
-      "cardTitle": "Our approach",
-      "proof1Title": "A clear scope from day one",
-      "proof1Body": "Goals, deliverables, timeline and budget are written down and agreed before any development starts.",
-      "proof2Title": "International engineering standards",
-      "proof2Body": "Code review, testing, documentation and security built into every delivery.",
-      "proof3Title": "A team on the ground",
-      "proof3Body": "Based in Conakry, available in French and English, from scoping to support."
+      "ctaSecondary": "Start a project"
     },
     "trust": {
       "label": "What we bring",
@@ -149,7 +142,8 @@
     "services": {
       "eyebrow": "Services",
       "title": "Six areas of expertise, one team",
-      "subtitle": "We cover the full digital lifecycle, so your projects move forward without juggling multiple vendors."
+      "subtitle": "We cover the full digital lifecycle, so your projects move forward without juggling multiple vendors.",
+      "cta": "See all services"
     },
     "audiences": {
       "eyebrow": "Who we serve",

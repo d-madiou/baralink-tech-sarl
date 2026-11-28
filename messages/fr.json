@@ -125,18 +125,11 @@
       "description": "Développement web et mobile, intégration de l'IA, données, cloud et design : BaraLink Technologies accompagne les organisations de Guinée et d'Afrique de l'Ouest."
     },
     "hero": {
-      "eyebrow": "Technologie · Conakry, Guinée",
-      "title": "Des solutions numériques solides pour les organisations qui avancent.",
-      "subtitle": "BaraLink Technologies conçoit, développe et maintient des sites, des applications, des solutions d'IA et des plateformes de données pour les entreprises, les institutions et les entrepreneurs d'Afrique de l'Ouest.",
+      "title": "Web, mobile, IA et données.",
+      "titleAccent": "Construits pour durer.",
+      "subtitle": "Une équipe à Conakry qui conçoit, développe et maintient vos outils numériques, aux standards internationaux.",
       "ctaPrimary": "Voir nos services",
-      "ctaSecondary": "Démarrer un projet",
-      "cardTitle": "Notre approche",
-      "proof1Title": "Un périmètre clair dès le départ",
-      "proof1Body": "Objectifs, livrables, calendrier et budget sont écrits et validés avant le premier développement.",
-      "proof2Title": "Des standards d'ingénierie internationaux",
-      "proof2Body": "Code revu, tests, documentation et sécurité intégrés à chaque livraison.",
-      "proof3Title": "Un interlocuteur sur place",
-      "proof3Body": "Une équipe à Conakry, joignable en français et en anglais, du cadrage au support."
+      "ctaSecondary": "Démarrer un projet"
     },
     "trust": {
       "label": "Ce que nous apportons",
@@ -149,7 +142,8 @@
     "services": {
       "eyebrow": "Services",
       "title": "Six expertises, une seule équipe",
-      "subtitle": "Nous couvrons l'ensemble du cycle numérique, pour que vos projets avancent sans multiplier les prestataires."
+      "subtitle": "Nous couvrons l'ensemble du cycle numérique, pour que vos projets avancent sans multiplier les prestataires.",
+      "cta": "Voir tous nos services"
     },
     "audiences": {
       "eyebrow": "Pour qui",

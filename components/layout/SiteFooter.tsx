@@ -1,6 +1,6 @@
-import { Mail, MapPin, Phone } from "lucide-react";
 import { getTranslations } from "next-intl/server";
 import { Logo } from "@/components/brand/Logo";
+import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { Link } from "@/i18n/navigation";
 import {
   audienceSlugs,
@@ -112,21 +112,16 @@ export async function SiteFooter() {
               href={`mailto:${contact.email}`}
               className="flex items-center gap-2.5 hover:text-white"
             >
-              <Mail aria-hidden="true" className="size-4 text-sky" />{" "}
-              {contact.email}
+              <ServiceIcon name="email" className="size-5" /> {contact.email}
             </a>
             <a
               href={`tel:${contact.phoneHref}`}
               className="flex items-center gap-2.5 hover:text-white"
             >
-              <Phone aria-hidden="true" className="size-4 text-sky" />{" "}
-              {contact.phone}
+              <ServiceIcon name="phone" className="size-5" /> {contact.phone}
             </a>
             <p className="flex items-start gap-2.5">
-              <MapPin
-                aria-hidden="true"
-                className="mt-0.5 size-4 shrink-0 text-sky"
-              />
+              <ServiceIcon name="location" className="size-5" />
               <span>
                 {contact.address.street}
                 <br />

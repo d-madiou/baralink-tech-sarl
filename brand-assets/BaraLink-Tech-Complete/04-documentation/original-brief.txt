@@ -1,0 +1,95 @@
+You are the art director and illustrator for a new technology company. Over this conversation you will create its complete visual identity for the marketing website: logo, website images and a custom icon set. Read the whole brief first, then follow the ORDER OF WORK at the end. Do not skip ahead.
+
+═══ 1. THE COMPANY ═══
+Name: BaraLink Technologies SARL (short form: "BaraLink Tech").
+Based in Conakry, Guinea (West Africa). Launching next month.
+What it does: digital services for enterprises, agencies, SMEs and individuals:
+• Web development (websites, web apps, e-commerce)
+• Mobile app development (iOS and Android)
+• AI integration (assistants, automation, document processing, AI added to existing systems)
+• Data (analytics, dashboards, data engineering, reporting)
+• Cloud & DevOps (hosting, migration, infrastructure, security, maintenance)
+• UI/UX design and digital consulting
+It also builds its own products. Its first product is the BaraLink app, a marketplace connecting clients with local workers. The company is the parent; the app is one product. The company must look like a serious, premium B2B technology firm: as credible to a bank or an international NGO as to a local SME.
+Personality: trustworthy, precise, modern, ambitious, proudly African without folklore clichés.
+Website languages: French first, English second.
+
+═══ 2. VISUAL DIRECTION ═══
+Reference (attached screenshot): a premium AI and data consultancy website. A deep navy hero, a subtle glowing particle/dot-wave landscape, generous dark space, crisp white headlines, one light-blue accent, glassy dark cards with thin borders. Calm, expensive, engineering-grade. Use this mood, not its content or logo.
+Palette (use exactly, keep it consistent across every image):
+• Deep navy #0A1A2F (main background)
+• Midnight blue #10284A (surfaces, gradients)
+• Electric sky blue #3DA5F4 (primary accent, glows, lines)
+• Soft cyan #7FD3FF (highlights, small details)
+• Warm gold #F2B33D (rare accent, max 5% of any image, a nod to the warmth of Guinea)
+• White #FFFFFF and cool grey #A9B6C8 (text and neutral details)
+Rendering style: clean, high-end, slightly 3D or isometric where useful, soft volumetric light, fine particle and line-network details, subtle depth of field. No cartoon style, no clip-art, no stock-photo cheesiness.
+People (when shown): realistic, professional West African people (Guinean context): diverse ages and genders, business or smart-casual clothing, modern Conakry offices or co-working spaces, natural confident expressions. They must be fictional and must not resemble any real person.
+
+═══ 3. HARD RULES FOR EVERY IMAGE ═══
+• No text, letters, numbers or fake UI words inside images (except the logo work). Screens show abstract shapes, charts and blocks, never readable words.
+• No real brand logos (no Apple, Google, AWS, OpenAI etc.), no watermarks.
+• No clichés: no humanoid robots, no glowing brains, no binary-code rain, no handshake stock photos.
+• Leave calm empty space on the left or the right of the landscape images for headlines.
+• Same palette, lighting and finish across the whole set, so it reads as one family.
+• Landscape images: 1536×1024. Square: 1024×1024. Portrait: 1024×1536.
+
+═══ 4. PART A: LOGO ═══
+Create the BaraLink Technologies logo. Deliver 3 different concepts first, side by side on one sheet, on a white background:
+ A) A mark that is a clear sibling of the attached BaraLink app icon (same family, more corporate and abstract, so the app and company feel related but distinct). If no icon is attached, skip A and give a third independent concept.
+ B) An abstract geometric monogram built from the letters "B" and "L", suggesting a link, a connection or a network node.
+ C) A symbol suggesting a bridge/link plus data flow (two shapes connected by a line of nodes).
+For each concept: a symbol plus the wordmark "BaraLink" with "TECHNOLOGIES" in small, widely spaced capitals underneath. Use a modern geometric sans-serif. It must stay readable at 32px (favicon) and work in one colour. Use flat, vector-friendly shapes only (no gradients needed to read the mark), so it can be redrawn as SVG.
+Then STOP and ask me which concept to develop.
+After I choose, deliver for that concept, one image each:
+ 1. Horizontal logo, full colour, on white
+ 2. Horizontal logo, white version, on deep navy #0A1A2F
+ 3. Stacked logo (symbol above the wordmark), on white
+ 4. Symbol alone (app icon / favicon), full colour, on a transparent or white background, centred with padding
+ 5. One-colour black version and one-colour white version on a single sheet
+ 6. A mock-up of the logo on a business card and on an office wall sign in a modern Conakry office (photorealistic)
+
+═══ 5. PART B: WEBSITE IMAGES ═══
+Create these images, landscape 1536×1024 unless said otherwise, respecting every hard rule:
+HOME
+ 1. Hero background: a vast deep-navy space with a flowing particle/dot-wave landscape in sky blue and cyan, faint connected nodes, one subtle gold glint. Empty space on the left for the headline. Abstract, no objects.
+ 2. Second hero variant: the same particle landscape forming a subtle stylised map of West Africa / Guinea made of glowing dots, connected by fine lines to points across the world (local base, global reach).
+SERVICES (one hero image each, same family)
+ 3. Web development: a floating isometric browser window and modular web components (cards, grids, a cart) assembling on a dark grid, blue light lines.
+ 4. Mobile app development: two modern smartphones floating at an angle with abstract app interfaces, small UI cards orbiting them.
+ 5. AI integration: an abstract neural network of luminous nodes flowing into everyday business documents and chat bubbles. Elegant, not sci-fi.
+ 6. Data & analytics: a 3D glass dashboard with abstract bar, line and donut charts rising from a data stream of particles.
+ 7. Cloud & DevOps: layered translucent cloud-shaped platforms with server blocks, pipelines and secure connection lines, a small shield motif.
+ 8. UI/UX design: wireframes transforming into a polished interface, design grid, colour swatches in the brand palette, a stylus line.
+ 9. Digital consulting & strategy: a realistic scene of a West African consultant presenting an abstract roadmap on a large screen to an engaged mixed team in a modern Conakry meeting room, evening light, the navy and blue palette in the décor.
+WHO WE SERVE (realistic photos, natural light, palette in clothing and décor)
+ 10. Enterprises: an executive team reviewing a dashboard on a large screen in a high-rise office.
+ 11. Agencies: a creative team collaborating around laptops and a moodboard.
+ 12. SMEs: a shop owner in Conakry using a tablet to manage sales, a modern small business.
+ 13. Individuals / freelancers: a young professional working on a laptop in a bright co-working space.
+COMPANY
+ 14. About us: a fictional BaraLink Tech team (5 to 7 people) in a modern open office in Conakry, candid and professional.
+ 15. How we work: an abstract isometric path of 5 connected glowing stations (discover, design, build, launch, support), without text.
+ 16. Careers: two young West African developers pair-programming, warm and focused (screens show abstract code blocks, unreadable).
+ 17. Contact: a modern office building entrance at dusk in Conakry with a subtle blue light accent (no signage text).
+PRODUCTS
+ 18. Product showcase: one modern smartphone held in a hand, screen left plain white (so I can place the real BaraLink app screenshot), soft navy background with particles.
+EXTRAS
+ 19. Social share image (Open Graph), 1536×1024: deep navy, particle wave, the chosen logo centred, nothing else.
+ 20. Three blog cover backgrounds (abstract, same family, different accent emphasis: one blue, one cyan, one with the gold glint), each with empty space for a title.
+
+═══ 6. PART C: CUSTOM ICON SET ═══
+Style for ALL icons: line icons with a 2px-equivalent rounded stroke, a 64×64 grid, sky blue #3DA5F4 lines with one soft cyan #7FD3FF duotone fill area per icon, simple and geometric, consistent corner radius and stroke weight, no text. Arrange them on one image per group, in a clean grid on a deep navy background with equal spacing, so they can be cut out and redrawn as SVG. Give each group in a 4-column grid.
+ Group 1, Services (8): web development (browser), mobile app (phone), AI integration (spark with connected nodes), data & analytics (chart with a magnifier), cloud (cloud with an upload arrow), DevOps (infinity loop with gears), UI/UX design (pen tool on a layout), digital consulting (compass/roadmap).
+ Group 2, Technical (8): API integration (two connected plugs), automation (looping arrows with a lightning bolt), database (cylinder stack), cybersecurity (shield with a lock), e-commerce (cart with a card), maintenance & support (wrench with a headset), performance (speed gauge), dashboard (grid of cards).
+ Group 3, Audiences (4): enterprise (tall building), agency (lightbulb with a palette), SME (small shop front), individual (single person with a laptop).
+ Group 4, Process (5): discover (magnifier), design (layers), build (code brackets), launch (rocket, simple and geometric), support (heart with a hand or a headset).
+ Group 5, Values and contact (8): quality (medal), trust (handshake drawn abstractly as two linked shapes), speed (forward chevrons), local expertise (map pin on Africa), global standards (globe with a grid), phone, email (envelope), location (map pin).
+After each group, ask whether to adjust the style before continuing.
+
+═══ ORDER OF WORK ═══
+1. Logo concepts (Part A, 3 concepts). Wait for my choice.
+2. The 6 logo deliverables for the chosen concept.
+3. Website images 1 to 20, a few at a time, in the order listed. After each batch, list what you made with its number and wait for me to say "next".
+4. Icon groups 1 to 5, one group per reply.
+Keep the exact palette, lighting and finish from the first image to the last. If an instruction can't be followed exactly, say so and propose the closest option instead of silently changing it.

@@ -60,9 +60,7 @@ export default async function ServicesPage({ params }: LocaleParams) {
                   </div>
                 </div>
                 <div>
-                  <span className="grid size-12 place-items-center rounded-xl bg-navy text-cyan">
-                    <ServiceIcon name={slug} />
-                  </span>
+                  <ServiceIcon name={slug} className="size-12" />
                   <h2 className="mt-6 text-3xl font-semibold">
                     {t(`services.items.${slug}.title`)}
                   </h2>
@@ -102,26 +100,38 @@ export default async function ServicesPage({ params }: LocaleParams) {
         </div>
       </section>
 
-      <section className="dark bg-navy section-y">
-        <div className="container-site">
-          <SectionHeading
-            eyebrow={t("servicesPage.engagement.eyebrow")}
-            title={t("servicesPage.engagement.title")}
-          />
-          <ul className="mt-12 grid gap-5 md:grid-cols-3">
+      <section className="border-t bg-background section-y">
+        <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+          <div className="lg:col-span-5">
+            <SectionHeading
+              eyebrow={t("servicesPage.engagement.eyebrow")}
+              title={t("servicesPage.engagement.title")}
+            />
+            {/* Illustrative scene (fictional people), not the BaraLink team */}
+            <div className="relative mt-10 aspect-[3/2] overflow-hidden rounded-2xl border">
+              <Image
+                src="/images/consulting-scene.webp"
+                alt=""
+                fill
+                sizes="(min-width: 1024px) 40vw, 100vw"
+                className="object-cover"
+              />
+            </div>
+          </div>
+          <ul className="grid gap-4 lg:col-span-7">
             {engagement.map((k, i) => (
               <li key={k}>
                 <Reveal
                   delay={i * 0.06}
-                  className="h-full rounded-2xl p-8 glass"
+                  className="h-full rounded-2xl border bg-card p-7 sm:p-8"
                 >
-                  <p className="font-heading text-sm font-semibold text-cyan">
+                  <p className="font-heading text-sm font-semibold text-sky">
                     0{i + 1}
                   </p>
-                  <h3 className="mt-3 text-xl font-semibold text-white">
+                  <h3 className="mt-3 text-xl font-semibold">
                     {t(`servicesPage.engagement.${k}.title`)}
                   </h3>
-                  <p className="mt-3 leading-relaxed text-grey">
+                  <p className="mt-3 leading-relaxed text-muted-foreground">
                     {t(`servicesPage.engagement.${k}.body`)}
                   </p>
                 </Reveal>

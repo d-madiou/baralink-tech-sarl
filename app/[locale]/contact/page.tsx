@@ -1,6 +1,7 @@
-import { Clock, Mail, MapPin, Phone } from "lucide-react";
+import { Clock } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
+import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { PageHero } from "@/components/sections/PageHero";
 import { resolveLocale, type LocaleParams } from "@/lib/locale";
@@ -27,23 +28,33 @@ export default async function ContactPage({ params }: LocaleParams) {
 
   const rows = [
     {
-      Icon: Mail,
+      icon: <ServiceIcon name="email" className="size-7" />,
       label: t("info.email"),
       value: contact.email,
       href: `mailto:${contact.email}`,
     },
     {
-      Icon: Phone,
+      icon: <ServiceIcon name="phone" className="size-7" />,
       label: t("info.phone"),
       value: contact.phone,
       href: `tel:${contact.phoneHref}`,
     },
     {
-      Icon: MapPin,
+      icon: <ServiceIcon name="location" className="size-7" />,
       label: t("info.address"),
       value: `${contact.address.street}, ${contact.address.city}, ${contact.address.country}`,
     },
-    { Icon: Clock, label: t("info.hours"), value: t("info.hoursValue") },
+    {
+      icon: (
+        <Clock
+          aria-hidden="true"
+          className="size-6 text-sky"
+          strokeWidth={1.75}
+        />
+      ),
+      label: t("info.hours"),
+      value: t("info.hoursValue"),
+    },
   ];
 
   return (
@@ -60,25 +71,24 @@ export default async function ContactPage({ params }: LocaleParams) {
             <ContactForm />
           </div>
           <aside className="space-y-6 lg:col-span-5 xl:col-span-4">
-            <div className="dark rounded-2xl bg-navy p-8 text-white">
+            <div className="rounded-2xl border bg-card p-8">
               <h2 className="text-xl font-semibold">{t("info.title")}</h2>
               {/* TODO(contact): placeholder contact details, see lib/site.ts */}
               <dl className="mt-6 space-y-5">
-                {rows.map(({ Icon, label, value, href }) => (
+                {rows.map(({ icon, label, value, href }) => (
                   <div key={label} className="flex gap-4">
-                    <Icon
-                      aria-hidden="true"
-                      className="mt-0.5 size-5 shrink-0 text-sky"
-                    />
+                    <span className="grid size-7 shrink-0 place-items-center">
+                      {icon}
+                    </span>
                     <div>
-                      <dt className="text-xs font-semibold tracking-wider text-grey uppercase">
+                      <dt className="text-xs font-semibold tracking-wider text-muted-foreground uppercase">
                         {label}
                       </dt>
                       <dd className="mt-1 text-sm">
                         {href ? (
                           <a
                             href={href}
-                            className="hover:text-cyan hover:underline"
+                            className="hover:underline hover:decoration-sky"
                           >
                             {value}
                           </a>
