@@ -14,7 +14,7 @@ export async function ComingSoon({
 }) {
   const t = await getTranslations("common");
   return (
-    <section className="bg-background section-y">
+    <section className="section-y">
       <div className="container-site">
         <div className="mx-auto max-w-2xl rounded-2xl border bg-card p-10 text-center sm:p-14">
           <span className="mx-auto grid size-12 place-items-center rounded-full bg-accent text-midnight">

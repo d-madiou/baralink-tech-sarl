@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Geist, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getTranslations } from "next-intl/server";
 import type { ReactNode } from "react";
@@ -11,14 +11,15 @@ import { alternatesFor } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 import "../globals.css";
 
-const display = Sora({
+// Geist (Vercel's typeface): one family for headings and text, Geist Mono for labels.
+const geist = Geist({
   subsets: ["latin"],
-  variable: "--font-display",
+  variable: "--font-geist",
   display: "swap",
 });
-const body = Inter({
+const geistMono = Geist_Mono({
   subsets: ["latin"],
-  variable: "--font-body",
+  variable: "--font-geist-mono",
   display: "swap",
 });
 
@@ -26,7 +27,7 @@ export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
 
-export const viewport: Viewport = { themeColor: "#0A1A2F" };
+export const viewport: Viewport = { themeColor: "#FFFFFF" };
 
 export async function generateMetadata({
   params,
@@ -73,17 +74,26 @@ export default async function LocaleLayout({
   };
 
   return (
-    <html lang={locale} className={`${display.variable} ${body.variable}`}>
+    <html lang={locale} className={`${geist.variable} ${geistMono.variable}`}>
       <body className="flex min-h-svh flex-col">
         <a
           href="#main"
-          className="sr-only z-[100] rounded-md bg-sky px-4 py-2 font-semibold text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
+          className="sr-only z-[100] rounded-md bg-navy px-4 py-2 font-medium text-white focus:not-sr-only focus:fixed focus:top-3 focus:left-3"
         >
           {t("skipToContent")}
         </a>
         <NextIntlClientProvider>
           <SiteHeader />
-          <main id="main" className="flex-1">
+          {/* Vertical guide lines on the content edges (decorative) */}
+          <div
+            aria-hidden="true"
+            className="pointer-events-none fixed inset-0 z-0 hidden lg:block"
+          >
+            <div className="container-site h-full">
+              <div className="h-full border-x border-midnight/[0.05]" />
+            </div>
+          </div>
+          <main id="main" className="relative z-[1] flex-1">
             {children}
           </main>
           <SiteFooter />

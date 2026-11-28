@@ -7,38 +7,55 @@ import { Reveal } from "@/components/motion/Reveal";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { serviceSlugs } from "@/lib/site";
+import { HeroWave } from "./HeroWave";
 
+/** Full-bleed corporate hero with a moving particle-wave background. */
 export async function Hero() {
   const t = await getTranslations();
 
   return (
-    <section className="dark relative isolate overflow-hidden bg-navy">
-      <Image
-        src="/images/hero-particles.webp"
-        alt=""
-        fill
-        priority
-        sizes="100vw"
-        className="-z-20 object-cover object-center"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-linear-to-r from-navy/95 via-navy/55 to-transparent"
-      />
-      <div
-        aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 -z-10 h-40 bg-linear-to-t from-navy to-transparent"
-      />
+    <section className="relative isolate overflow-hidden bg-navy text-white">
+      {/* Moving background */}
+      <div aria-hidden="true" className="absolute inset-0 -z-10">
+        <div className="absolute inset-0 bg-[radial-gradient(ellipse_80%_60%_at_75%_20%,rgba(61,165,244,0.22),transparent_60%),radial-gradient(ellipse_60%_50%_at_10%_100%,rgba(16,40,74,0.9),transparent_70%)]" />
+        <Image
+          src="/images/hero-particles.webp"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-35"
+        />
+        <HeroWave className="absolute inset-0 size-full" />
+        <div className="absolute inset-0 bg-linear-to-r from-navy via-navy/60 to-transparent" />
+        <div className="absolute inset-x-0 bottom-0 h-24 bg-linear-to-t from-navy to-transparent" />
+        <div className="absolute inset-x-0 top-0 h-32 bg-linear-to-b from-navy/80 to-transparent" />
+      </div>
 
-      <div className="container-site flex min-h-[min(100svh,900px)] flex-col justify-center pt-32 pb-12 lg:pt-36">
-        <Reveal className="max-w-5xl">
-          <h1 className="text-[2.6rem] leading-[1.04] font-semibold text-white sm:text-6xl lg:text-[4.25rem]">
+      <div className="container-site flex min-h-[min(100svh,940px)] flex-col justify-center pt-32 pb-10">
+        <Reveal className="max-w-4xl">
+          {/* Announcement pill */}
+          <Link
+            href="/products"
+            className="group inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.06] py-1 pr-3.5 pl-1 text-sm text-white/80 backdrop-blur transition-colors hover:border-white/30 hover:text-white"
+          >
+            <span className="rounded-full bg-gold px-2.5 py-0.5 font-mono text-[0.65rem] font-medium tracking-wider text-navy uppercase">
+              {t("home.hero.announcementBadge")}
+            </span>
+            {t("home.hero.announcement")}
+            <ArrowRight
+              aria-hidden="true"
+              className="size-3.5 transition-transform group-hover:translate-x-0.5"
+            />
+          </Link>
+
+          <h1 className="mt-8 text-[2.75rem] leading-[1.02] font-semibold tracking-[-0.045em] text-white sm:text-6xl lg:text-[5.25rem]">
             {t("home.hero.title")}
             <span className="block text-cyan">
               {t("home.hero.titleAccent")}
             </span>
           </h1>
-          <p className="mt-7 max-w-2xl text-lg leading-relaxed text-grey sm:text-xl">
+          <p className="mt-6 max-w-xl text-lg leading-relaxed text-grey sm:text-xl">
             {t("home.hero.subtitle")}
           </p>
           <div className="mt-10 flex flex-col gap-3 sm:flex-row">
@@ -46,7 +63,7 @@ export async function Hero() {
               href="/services"
               className={cn(
                 buttonVariants(),
-                "h-12 rounded-md px-7 text-[0.95rem] font-semibold",
+                "h-12 rounded-md bg-white px-6 text-[0.95rem] font-medium text-navy hover:bg-white/90",
               )}
             >
               {t("home.hero.ctaPrimary")}
@@ -56,7 +73,7 @@ export async function Hero() {
               href="/contact"
               className={cn(
                 buttonVariants({ variant: "outline" }),
-                "h-12 rounded-md border-white/60 bg-transparent px-7 text-[0.95rem] font-semibold text-white hover:bg-white/10 dark:border-white/60 dark:bg-transparent dark:hover:bg-white/10",
+                "h-12 rounded-md border-white/30 bg-white/[0.04] px-6 text-[0.95rem] font-medium text-white backdrop-blur hover:bg-white/10 hover:text-white",
               )}
             >
               {t("home.hero.ctaSecondary")}
@@ -64,21 +81,19 @@ export async function Hero() {
           </div>
         </Reveal>
 
+        {/* Services quick links */}
         <Reveal delay={0.15} className="mt-16 lg:mt-24">
           <ul
             aria-label={t("nav.services")}
-            className="grid grid-cols-2 gap-2 sm:grid-cols-3 lg:grid-cols-6"
+            className="grid grid-cols-2 overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] backdrop-blur-md sm:grid-cols-3 lg:grid-cols-6 lg:divide-x lg:divide-white/10"
           >
             {serviceSlugs.map((slug) => (
               <li key={slug}>
                 <Link
                   href={`/services/${slug}`}
-                  className="flex h-full items-center gap-3 rounded-lg px-4 py-3.5 text-sm font-medium text-white glass transition-colors hover:border-sky/60 hover:bg-midnight/80"
+                  className="flex h-full items-center gap-3 px-4 py-4 text-sm font-medium text-white/85 transition-colors hover:bg-white/[0.06] hover:text-white"
                 >
-                  <ServiceIcon
-                    name={slug}
-                    className="size-4.5 shrink-0 text-cyan"
-                  />
+                  <ServiceIcon name={slug} className="size-5" />
                   <span className="leading-snug">
                     {t(`services.items.${slug}.title`)}
                   </span>

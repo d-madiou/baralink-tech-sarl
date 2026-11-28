@@ -31,7 +31,7 @@ export default async function WorkPage({ params }: LocaleParams) {
         title={t("workPage.hero.title")}
         subtitle={t("workPage.hero.subtitle")}
       />
-      <section className="bg-background section-y">
+      <section className="section-y">
         <div className="container-site">
           {/* Empty state until real, client-approved case studies exist. */}
           <div className="mx-auto max-w-2xl rounded-2xl border border-dashed bg-card p-10 text-center sm:p-14">

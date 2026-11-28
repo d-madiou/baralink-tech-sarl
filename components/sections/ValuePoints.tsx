@@ -8,7 +8,7 @@ const items = ["clarity", "quality", "context", "ownership"] as const;
 export async function ValuePoints() {
   const t = await getTranslations("home.why");
   return (
-    <section className="bg-background section-y">
+    <section className="section-y">
       <div className="container-site grid gap-14 lg:grid-cols-12">
         <SectionHeading
           className="lg:col-span-4"

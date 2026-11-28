@@ -17,29 +17,32 @@ import { Link } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { audienceSlugs, primaryLinks, serviceSlugs } from "./nav-data";
 
-export function MobileNav() {
+export function MobileNav({ onDark = false }: { onDark?: boolean }) {
   const t = useTranslations();
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
   const linkClass =
-    "block rounded-md px-3 py-2 text-sm text-grey transition-colors hover:bg-white/5 hover:text-white";
+    "block rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-mist hover:text-navy";
 
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger
         aria-label={t("a11y.openMenu")}
-        className="grid size-10 place-items-center rounded-lg text-white hover:bg-white/10 lg:hidden"
+        className={cn(
+          "grid size-10 place-items-center rounded-lg lg:hidden",
+          onDark ? "text-white hover:bg-white/10" : "text-navy hover:bg-navy/5",
+        )}
       >
         <Menu aria-hidden="true" className="size-5" />
       </SheetTrigger>
       <SheetContent
         side="right"
-        className="dark w-full max-w-sm overflow-y-auto border-white/10 bg-navy text-white"
+        className="w-full max-w-sm overflow-y-auto bg-white text-navy"
       >
-        <div className="flex h-18 items-center px-5">
+        <div className="flex h-16 items-center px-5">
           <SheetTitle render={<div />}>
-            <Logo />
+            <Logo tone="dark" className="h-8" />
           </SheetTitle>
           <SheetDescription className="sr-only">
             {t("a11y.mainNav")}
@@ -50,11 +53,13 @@ export function MobileNav() {
           className="flex flex-col gap-6 px-5 pb-8"
         >
           <div>
-            <p className="px-3 pb-2 eyebrow text-cyan">{t("nav.services")}</p>
+            <p className="px-3 pb-2 eyebrow text-muted-foreground">
+              {t("nav.services")}
+            </p>
             <Link
               href="/services"
               onClick={close}
-              className={cn(linkClass, "font-medium text-white")}
+              className={cn(linkClass, "font-medium text-navy")}
             >
               {t("nav.allServices")}
             </Link>
@@ -70,7 +75,9 @@ export function MobileNav() {
             ))}
           </div>
           <div>
-            <p className="px-3 pb-2 eyebrow text-cyan">{t("nav.solutions")}</p>
+            <p className="px-3 pb-2 eyebrow text-muted-foreground">
+              {t("nav.solutions")}
+            </p>
             {audienceSlugs.map((s) => (
               <Link
                 key={s}
@@ -82,7 +89,7 @@ export function MobileNav() {
               </Link>
             ))}
           </div>
-          <div className="border-t border-white/10 pt-4">
+          <div className="border-t pt-4">
             {[
               ...primaryLinks,
               { key: "careers", href: "/careers" } as const,
@@ -92,7 +99,7 @@ export function MobileNav() {
                 key={l.key}
                 href={l.href}
                 onClick={close}
-                className={cn(linkClass, "text-base text-white")}
+                className={cn(linkClass, "text-base text-navy")}
               >
                 {t(`nav.${l.key}`)}
               </Link>
@@ -103,7 +110,7 @@ export function MobileNav() {
             <Link
               href="/contact"
               onClick={close}
-              className={cn(buttonVariants(), "h-11 rounded-md font-semibold")}
+              className={cn(buttonVariants(), "h-11 rounded-md font-medium")}
             >
               {t("nav.cta")}
             </Link>

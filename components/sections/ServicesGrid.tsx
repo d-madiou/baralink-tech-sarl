@@ -159,7 +159,7 @@ async function Orbit() {
 export async function ServicesGrid() {
   const t = await getTranslations();
   return (
-    <section className="bg-background py-16 sm:py-20">
+    <section className="py-16 sm:py-20">
       <div className="container-site">
         <SectionHeading
           align="center"
@@ -180,7 +180,7 @@ export async function ServicesGrid() {
                 <Reveal delay={i * 0.05} className="h-full">
                   <Link
                     href={`/services/${slug}`}
-                    className="group flex h-full flex-col justify-between gap-5 rounded-xl border bg-card p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-sky/60 hover:shadow-xl hover:shadow-midnight/8"
+                    className="group flex h-full flex-col justify-between gap-5 rounded-xl border bg-card p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-navy/20 hover:shadow-[0_12px_40px_-16px_rgba(10,26,47,0.25)]"
                   >
                     <span className="flex items-start justify-between">
                       <ServiceIcon name={slug} className="size-9" />

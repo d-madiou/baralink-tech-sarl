@@ -10,7 +10,7 @@ import { SectionHeading } from "./SectionHeading";
 export async function AudienceGrid() {
   const t = await getTranslations();
   return (
-    <section className="bg-background section-y">
+    <section className="section-y">
       <div className="container-site">
         <SectionHeading
           eyebrow={t("home.audiences.eyebrow")}
@@ -23,7 +23,7 @@ export async function AudienceGrid() {
               <Reveal delay={i * 0.06} className="h-full">
                 <Link
                   href={`/solutions/${slug}`}
-                  className="group flex h-full flex-col overflow-hidden rounded-2xl border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-sky/60 hover:shadow-xl hover:shadow-midnight/8"
+                  className="group flex h-full flex-col overflow-hidden rounded-2xl border bg-card transition-all duration-300 hover:-translate-y-0.5 hover:border-navy/20 hover:shadow-[0_12px_40px_-16px_rgba(10,26,47,0.25)]"
                 >
                   <div className="relative aspect-[3/2] overflow-hidden">
                     <Image

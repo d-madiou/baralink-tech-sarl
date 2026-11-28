@@ -1,5 +1,14 @@
 import { audienceSlugs, serviceSlugs } from "@/lib/site";
 
+/** Pages whose header area is dark (the site header turns white-on-transparent there). */
+export function hasDarkHero(pathname: string) {
+  return (
+    pathname === "/" ||
+    pathname.startsWith("/services/") ||
+    pathname.startsWith("/solutions/")
+  );
+}
+
 export const primaryLinks = [
   { key: "products", href: "/products" },
   { key: "work", href: "/work" },

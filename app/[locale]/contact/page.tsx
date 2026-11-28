@@ -65,7 +65,7 @@ export default async function ContactPage({ params }: LocaleParams) {
         subtitle={t("hero.subtitle")}
         image="/images/contact-office.webp"
       />
-      <section className="bg-background section-y">
+      <section className="section-y">
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7 xl:col-span-8">
             <ContactForm />

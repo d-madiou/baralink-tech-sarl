@@ -18,7 +18,12 @@ import { Link, usePathname } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileNav } from "./MobileNav";
 import { audienceImages, serviceImages } from "@/lib/site";
-import { audienceSlugs, primaryLinks, serviceSlugs } from "./nav-data";
+import {
+  audienceSlugs,
+  hasDarkHero,
+  primaryLinks,
+  serviceSlugs,
+} from "./nav-data";
 
 export function SiteHeader() {
   const t = useTranslations();
@@ -35,26 +40,35 @@ export function SiteHeader() {
   const isActive = (href: string) =>
     pathname === href || pathname.startsWith(`${href}/`);
 
-  const triggerClass =
+  // Transparent with white content over the dark home hero, light once scrolled.
+  const overDark = hasDarkHero(pathname) && !scrolled;
+
+  const triggerClass = cn(
     // Gold underline on hover, on open menu and on the current page (no background highlight)
-    "relative h-10 bg-transparent px-3 text-sm font-medium text-white/85 hover:bg-transparent hover:text-white focus:bg-transparent focus-visible:bg-transparent data-open:bg-transparent data-open:text-white data-popup-open:bg-transparent data-popup-open:text-white data-open:hover:bg-transparent data-open:focus:bg-transparent data-popup-open:hover:bg-transparent data-popup-open:focus:bg-transparent after:pointer-events-none after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:origin-center after:scale-x-0 after:rounded-full after:bg-gold after:transition-transform after:duration-300 hover:after:scale-x-100 data-open:after:scale-x-100 data-popup-open:after:scale-x-100 aria-[current=page]:after:scale-x-100 motion-reduce:after:transition-none";
+    "relative h-10 bg-transparent px-3 text-[0.9rem] font-medium hover:bg-transparent focus:bg-transparent focus-visible:bg-transparent data-open:bg-transparent data-popup-open:bg-transparent data-open:hover:bg-transparent data-open:focus:bg-transparent data-popup-open:hover:bg-transparent data-popup-open:focus:bg-transparent after:pointer-events-none after:absolute after:inset-x-3 after:bottom-1 after:h-0.5 after:origin-center after:scale-x-0 after:rounded-full after:bg-gold after:transition-transform after:duration-300 hover:after:scale-x-100 data-open:after:scale-x-100 data-popup-open:after:scale-x-100 aria-[current=page]:after:scale-x-100 motion-reduce:after:transition-none",
+    overDark
+      ? "text-white/80 hover:text-white data-open:text-white data-popup-open:text-white"
+      : "text-navy/65 hover:text-navy data-open:text-navy data-popup-open:text-navy",
+  );
 
   return (
     <header
       className={cn(
-        "dark fixed inset-x-0 top-0 z-50 transition-[background-color,border-color,backdrop-filter] duration-300",
-        scrolled
-          ? "border-b border-white/10 bg-navy/90 backdrop-blur-xl"
-          : "border-b border-transparent bg-transparent",
+        "fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color] duration-300",
+        overDark
+          ? "border-transparent bg-transparent"
+          : scrolled
+            ? "border-border bg-white/80 backdrop-blur-xl backdrop-saturate-150"
+            : "border-transparent bg-white/0",
       )}
     >
-      <div className="container-site flex h-18 items-center justify-between gap-6">
+      <div className="container-site flex h-16 items-center justify-between gap-6">
         <Link
           href="/"
           aria-label={t("a11y.home")}
           className="shrink-0 rounded-lg"
         >
-          <Logo />
+          <Logo tone={overDark ? "light" : "dark"} className="h-8 sm:h-9" />
         </Link>
 
         <NavigationMenu
@@ -69,13 +83,13 @@ export function SiteHeader() {
               </NavigationMenuTrigger>
               <NavigationMenuContent className="p-0">
                 <div className="grid w-[min(94vw,920px)] grid-cols-[1fr_3fr]">
-                  <div className="flex flex-col justify-between rounded-l-lg bg-midnight p-6 text-white">
-                    <p className="text-sm leading-relaxed text-grey">
+                  <div className="flex flex-col justify-between rounded-l-lg border-r bg-mist p-6">
+                    <p className="text-sm leading-relaxed text-muted-foreground">
                       {t("nav.servicesMenuIntro")}
                     </p>
                     <NavigationMenuLink
                       render={<Link href="/services" />}
-                      className="mt-6 inline-flex w-fit p-0 text-sm font-semibold text-cyan hover:bg-transparent hover:underline focus:bg-transparent"
+                      className="mt-6 inline-flex w-fit p-0 text-sm font-medium text-navy hover:bg-transparent hover:underline focus:bg-transparent"
                     >
                       {t("nav.allServices")} →
                     </NavigationMenuLink>
@@ -118,7 +132,7 @@ export function SiteHeader() {
               </NavigationMenuTrigger>
               <NavigationMenuContent className="p-0">
                 <div className="grid w-[min(92vw,720px)] grid-cols-[1fr_2.2fr]">
-                  <p className="rounded-l-lg bg-midnight p-6 text-sm leading-relaxed text-grey">
+                  <p className="rounded-l-lg border-r bg-mist p-6 text-sm leading-relaxed text-muted-foreground">
                     {t("nav.solutionsMenuIntro")}
                   </p>
                   <ul className="grid gap-1 p-3">
@@ -161,7 +175,7 @@ export function SiteHeader() {
                   className={cn(
                     triggerClass,
                     "inline-flex",
-                    isActive(l.href) && "text-white",
+                    isActive(l.href) && (overDark ? "text-white" : "text-navy"),
                   )}
                 >
                   {t(`nav.${l.key}`)}
@@ -172,17 +186,21 @@ export function SiteHeader() {
         </NavigationMenu>
 
         <div className="flex items-center gap-3">
-          <LanguageSwitcher className="hidden sm:inline-flex" />
+          <LanguageSwitcher
+            onDark={overDark}
+            className="hidden sm:inline-flex"
+          />
           <Link
             href="/contact"
             className={cn(
               buttonVariants(),
-              "hidden h-10 rounded-md px-5 font-semibold lg:inline-flex",
+              "hidden h-9 rounded-md px-4 text-sm font-medium lg:inline-flex",
+              overDark && "bg-white text-navy hover:bg-white/90",
             )}
           >
             {t("nav.cta")}
           </Link>
-          <MobileNav />
+          <MobileNav onDark={overDark} />
         </div>
       </div>
     </header>

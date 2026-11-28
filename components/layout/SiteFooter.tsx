@@ -21,15 +21,16 @@ const socials = [
 export async function SiteFooter() {
   const t = await getTranslations();
   const { contact } = siteConfig;
-  const linkClass = "text-sm text-grey transition-colors hover:text-white";
-  const headClass = "eyebrow mb-4 text-white";
+  const linkClass =
+    "text-sm text-muted-foreground transition-colors hover:text-navy";
+  const headClass = "eyebrow mb-4 text-navy";
 
   return (
-    <footer className="dark border-t border-white/10 bg-navy text-white">
+    <footer className="relative z-[1] border-t bg-mist/60 text-navy">
       <div className="container-site grid gap-12 py-16 lg:grid-cols-12">
         <div className="lg:col-span-4">
-          <Logo />
-          <p className="mt-5 max-w-sm text-sm leading-relaxed text-grey">
+          <Logo tone="dark" className="h-9" />
+          <p className="mt-5 max-w-sm text-sm leading-relaxed text-muted-foreground">
             {t("footer.pitch")}
           </p>
           <p className="sr-only">{t("footer.social")}</p>
@@ -37,7 +38,7 @@ export async function SiteFooter() {
             {socials.map(({ key, label, mono }) => {
               const href = siteConfig.social[key];
               const cls =
-                "grid size-9 place-items-center rounded-lg border font-heading text-xs font-semibold border-white/10 text-grey transition-colors hover:border-sky hover:text-white";
+                "grid size-9 place-items-center rounded-lg border bg-white font-mono text-xs font-medium text-muted-foreground transition-colors hover:border-navy/30 hover:text-navy";
               return (
                 <li key={key}>
                   {/* TODO(social): links appear once real URLs are set in lib/site.ts */}
@@ -107,16 +108,16 @@ export async function SiteFooter() {
         <div className="lg:col-span-3">
           <p className={headClass}>{t("footer.contact")}</p>
           {/* TODO(contact): placeholder contact details, see lib/site.ts */}
-          <address className="space-y-3 text-sm text-grey not-italic">
+          <address className="space-y-3 text-sm text-muted-foreground not-italic">
             <a
               href={`mailto:${contact.email}`}
-              className="flex items-center gap-2.5 hover:text-white"
+              className="flex items-center gap-2.5 hover:text-navy"
             >
               <ServiceIcon name="email" className="size-5" /> {contact.email}
             </a>
             <a
               href={`tel:${contact.phoneHref}`}
-              className="flex items-center gap-2.5 hover:text-white"
+              className="flex items-center gap-2.5 hover:text-navy"
             >
               <ServiceIcon name="phone" className="size-5" /> {contact.phone}
             </a>
@@ -131,8 +132,8 @@ export async function SiteFooter() {
           </address>
         </div>
       </div>
-      <div className="border-t border-white/10">
-        <div className="container-site flex flex-col gap-4 py-6 text-xs text-grey sm:flex-row sm:items-center sm:justify-between">
+      <div className="border-t">
+        <div className="container-site flex flex-col gap-4 py-6 font-mono text-[0.7rem] text-muted-foreground sm:flex-row sm:items-center sm:justify-between">
           <p>© BaraLink Technologies SARL. {t("footer.rights")}</p>
           <ul
             className="flex flex-wrap gap-x-6 gap-y-2"
@@ -140,7 +141,7 @@ export async function SiteFooter() {
           >
             {legalSlugs.map((s) => (
               <li key={s}>
-                <Link href={`/legal/${s}`} className="hover:text-white">
+                <Link href={`/legal/${s}`} className="hover:text-navy">
                   {t(`legal.${s}.title`)}
                 </Link>
               </li>

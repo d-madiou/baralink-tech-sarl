@@ -50,7 +50,8 @@ export default async function SolutionPage({ params }: Props) {
         title={t(`audiences.items.${slug}.title`)}
         subtitle={t(`audiences.items.${slug}.description`)}
         image={audienceImages[slug]}
-        icon={<ServiceIcon name={slug} className="size-14" />}
+        icon={<ServiceIcon name={slug} className="size-12" />}
+        variant="background"
       />
       <ComingSoon />
     </>

@@ -56,8 +56,9 @@ export default async function ServicePage({ params }: Props) {
         title={t(`services.items.${slug}.title`)}
         subtitle={t(`services.items.${slug}.description`)}
         image={serviceImages[slug]}
+        variant="background"
       />
-      <section className="bg-background section-y">
+      <section className="section-y">
         <div className="container-site">
           <h2 className="text-2xl font-semibold sm:text-3xl">
             {t("serviceDetail.capabilitiesTitle")}

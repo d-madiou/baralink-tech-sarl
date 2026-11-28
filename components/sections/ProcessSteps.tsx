@@ -9,7 +9,7 @@ const steps = ["discover", "design", "build", "launch", "support"] as const;
 export async function ProcessSteps() {
   const t = await getTranslations("home.process");
   return (
-    <section className="bg-background section-y">
+    <section className="section-y">
       <div className="container-site">
         <div className="grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
           <SectionHeading
@@ -42,7 +42,7 @@ export async function ProcessSteps() {
                   <ServiceIcon name={s} className="size-11" />
                 </span>
                 <div className="md:mt-6">
-                  <p className="font-heading text-xs font-semibold tracking-widest text-muted-foreground">
+                  <p className="font-mono text-xs font-medium tracking-wider text-muted-foreground">
                     {String(i + 1).padStart(2, "0")}
                   </p>
                   <h3 className="mt-1 text-lg font-semibold">

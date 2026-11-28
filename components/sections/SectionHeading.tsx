@@ -26,15 +26,20 @@ export function SectionHeading({
         className,
       )}
     >
-      {eyebrow && <p className="mb-4 eyebrow text-highlight">{eyebrow}</p>}
+      {eyebrow && (
+        <p className="mb-5 inline-flex items-center gap-2 eyebrow text-muted-foreground">
+          <span aria-hidden="true" className="size-1.5 rounded-full bg-sky" />
+          {eyebrow}
+        </p>
+      )}
       <Tag
         className={cn(
-          "font-semibold text-foreground",
+          "font-semibold text-navy",
           Tag === "h1"
-            ? "text-4xl leading-[1.08] sm:text-5xl lg:text-6xl"
+            ? "text-4xl leading-[1.05] sm:text-5xl lg:text-6xl"
             : compact
-              ? "text-2xl leading-tight sm:text-3xl"
-              : "text-3xl leading-tight sm:text-4xl",
+              ? "text-2xl leading-tight sm:text-[2rem]"
+              : "text-3xl leading-[1.1] sm:text-[2.6rem]",
         )}
       >
         {title}

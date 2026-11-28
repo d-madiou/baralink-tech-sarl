@@ -12,14 +12,17 @@ const items = [
 export async function TrustStrip() {
   const t = await getTranslations("home.trust");
   return (
-    <section aria-label={t("label")} className="border-b bg-background">
-      <ul className="container-site grid grid-cols-2 gap-x-6 gap-y-5 py-8 sm:grid-cols-3 lg:flex lg:justify-between">
+    <section
+      aria-label={t("label")}
+      className="border-y bg-white/60 backdrop-blur"
+    >
+      <ul className="container-site grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 lg:divide-x">
         {items.map(({ key, icon }) => (
           <li
             key={key}
-            className="flex items-center gap-3 text-sm font-medium text-foreground last:col-span-2 sm:last:col-span-1"
+            className="flex items-center gap-3 py-5 text-sm text-navy/75 last:col-span-2 sm:last:col-span-1 lg:justify-center lg:px-4"
           >
-            <ServiceIcon name={icon} className="size-6" />
+            <ServiceIcon name={icon} className="size-5" />
             {t(key)}
           </li>
         ))}

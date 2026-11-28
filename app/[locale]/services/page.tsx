@@ -40,7 +40,7 @@ export default async function ServicesPage({ params }: LocaleParams) {
         subtitle={t("servicesPage.hero.subtitle")}
       />
 
-      <section className="bg-background section-y">
+      <section className="section-y">
         <div className="container-site space-y-20 lg:space-y-28">
           {serviceSlugs.map((slug, i) => (
             <Reveal key={slug}>
@@ -100,7 +100,7 @@ export default async function ServicesPage({ params }: LocaleParams) {
         </div>
       </section>
 
-      <section className="border-t bg-background section-y">
+      <section className="border-t section-y">
         <div className="container-site grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
           <div className="lg:col-span-5">
             <SectionHeading
@@ -125,7 +125,7 @@ export default async function ServicesPage({ params }: LocaleParams) {
                   delay={i * 0.06}
                   className="h-full rounded-2xl border bg-card p-7 sm:p-8"
                 >
-                  <p className="font-heading text-sm font-semibold text-sky">
+                  <p className="font-mono text-xs font-medium text-muted-foreground">
                     0{i + 1}
                   </p>
                   <h3 className="mt-3 text-xl font-semibold">

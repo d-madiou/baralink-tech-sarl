@@ -129,7 +129,9 @@
       "titleAccent": "Built to last.",
       "subtitle": "A Conakry-based team that designs, builds and maintains your digital tools to international standards.",
       "ctaPrimary": "Explore our services",
-      "ctaSecondary": "Start a project"
+      "ctaSecondary": "Start a project",
+      "announcementBadge": "New",
+      "announcement": "The BaraLink app is coming soon to iOS"
     },
     "trust": {
       "label": "What we bring",

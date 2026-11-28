@@ -34,7 +34,7 @@ export default async function Page({ params }: LocaleParams) {
         subtitle={t("subtitle")}
         image="/images/hero-west-africa.webp"
       />
-      <section className="bg-background section-y">
+      <section className="section-y">
         <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
           <SectionHeading
             eyebrow={tt("eyebrow")}

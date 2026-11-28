@@ -7,7 +7,14 @@ import { cn } from "cn";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
-export function LanguageSwitcher({ className }: { className?: string }) {
+export function LanguageSwitcher({
+  className,
+  onDark = false,
+}: {
+  className?: string;
+  /** White styling for use over a dark background */
+  onDark?: boolean;
+}) {
   const t = useTranslations("nav");
   const locale = useLocale();
   const router = useRouter();
@@ -20,7 +27,8 @@ export function LanguageSwitcher({ className }: { className?: string }) {
       role="group"
       aria-label={t("language")}
       className={cn(
-        "inline-flex items-center rounded-full border border-white/15 p-0.5 text-xs font-semibold",
+        "inline-flex items-center rounded-full border p-0.5 font-mono text-[0.7rem] font-medium",
+        onDark && "border-white/20",
         pending && "opacity-70",
         className,
       )}
@@ -45,7 +53,13 @@ export function LanguageSwitcher({ className }: { className?: string }) {
             }
             className={cn(
               "rounded-full px-2.5 py-1 uppercase transition-colors",
-              active ? "bg-white text-navy" : "text-grey hover:text-white",
+              active
+                ? onDark
+                  ? "bg-white text-navy"
+                  : "bg-navy text-white"
+                : onDark
+                  ? "text-white/70 hover:text-white"
+                  : "text-muted-foreground hover:text-navy",
             )}
           >
             {l}
