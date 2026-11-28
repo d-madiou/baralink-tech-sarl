@@ -16,10 +16,7 @@ export default function NotFound() {
       <div className="container-site py-16">
         <Link
           href="/"
-          className={cn(
-            buttonVariants(),
-            "h-11 rounded-full px-6 font-semibold",
-          )}
+          className={cn(buttonVariants(), "h-11 rounded-md px-6 font-semibold")}
         >
           {t("backHome")}
         </Link>

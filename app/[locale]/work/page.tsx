@@ -48,7 +48,7 @@ export default async function WorkPage({ params }: LocaleParams) {
               href="/contact"
               className={cn(
                 buttonVariants(),
-                "mt-8 h-11 rounded-full px-6 font-semibold",
+                "mt-8 h-11 rounded-md px-6 font-semibold",
               )}
             >
               {t("nav.cta")}

@@ -30,7 +30,7 @@ export async function CtaBanner() {
             href="/contact"
             className={cn(
               buttonVariants(),
-              "h-12 rounded-full px-7 font-semibold",
+              "h-12 rounded-md px-7 font-semibold",
             )}
           >
             {t("button")}{" "}
@@ -40,7 +40,7 @@ export async function CtaBanner() {
             href="/services"
             className={cn(
               buttonVariants({ variant: "outline" }),
-              "h-12 rounded-full border-white/25 bg-transparent px-7 font-semibold text-white hover:bg-white/10",
+              "h-12 rounded-md border-white/60 bg-transparent px-7 font-semibold text-white hover:bg-white/10 dark:border-white/60 dark:bg-transparent dark:hover:bg-white/10",
             )}
           >
             {t("secondary")}

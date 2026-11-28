@@ -15,7 +15,7 @@ export async function ProductShowcase({
   const t = await getTranslations();
   const points = [1, 2, 3] as const;
   return (
-    <section className="dark relative overflow-hidden bg-gradient-to-br from-navy to-midnight section-y">
+    <section className="dark relative overflow-hidden bg-linear-to-br from-navy to-midnight section-y">
       <div className="container-site grid items-center gap-14 lg:grid-cols-2">
         <Reveal>
           <p className="mb-4 flex items-center gap-3 eyebrow text-cyan">

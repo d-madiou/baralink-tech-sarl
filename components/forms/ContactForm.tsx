@@ -97,7 +97,7 @@ export function ContactForm() {
         <p className="mt-3 text-muted-foreground">{t("form.successBody")}</p>
         <Button
           variant="outline"
-          className="mt-8 h-11 rounded-full px-6"
+          className="mt-8 h-11 rounded-md px-6"
           onClick={() => setStatus("idle")}
         >
           {t("form.successAgain")}
@@ -347,7 +347,7 @@ export function ContactForm() {
       <Button
         type="submit"
         disabled={isSubmitting}
-        className="mt-8 h-12 w-full rounded-full px-8 text-[0.95rem] font-semibold sm:w-auto"
+        className="mt-8 h-12 w-full rounded-md px-8 text-[0.95rem] font-semibold sm:w-auto"
       >
         {isSubmitting ? (
           <>

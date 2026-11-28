@@ -21,11 +21,20 @@ export function PageHero({
         fill
         priority
         sizes="100vw"
-        className="-z-20 object-cover opacity-60"
+        className="-z-20 object-cover object-right"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/85 to-navy/40"
+        className="absolute inset-0 -z-10 bg-linear-to-r from-navy from-25% via-navy/80 via-55% to-navy/10"
+      />
+      <div
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 -z-10 h-28 bg-linear-to-b from-navy/80 to-transparent"
+      />
+      {/* Phones/tablets: the visual sits behind the text, so dim it further */}
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-10 bg-navy/60 lg:hidden"
       />
       <Reveal className="container-site pt-36 pb-20 sm:pt-40 lg:pb-24">
         <p className="mb-4 eyebrow text-cyan">{eyebrow}</p>

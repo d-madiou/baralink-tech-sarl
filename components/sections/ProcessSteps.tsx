@@ -18,7 +18,7 @@ export async function ProcessSteps() {
         <ol className="relative mt-14 grid gap-8 md:grid-cols-5 md:gap-5">
           <span
             aria-hidden="true"
-            className="absolute top-6 right-[10%] left-[10%] hidden h-px bg-gradient-to-r from-sky/0 via-sky/50 to-sky/0 md:block"
+            className="absolute top-6 right-[10%] left-[10%] hidden h-px bg-linear-to-r from-sky/0 via-sky/50 to-sky/0 md:block"
           />
           {steps.map((s, i) => (
             <li key={s}>

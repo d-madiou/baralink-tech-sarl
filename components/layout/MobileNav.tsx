@@ -103,10 +103,7 @@ export function MobileNav() {
             <Link
               href="/contact"
               onClick={close}
-              className={cn(
-                buttonVariants(),
-                "h-11 rounded-full font-semibold",
-              )}
+              className={cn(buttonVariants(), "h-11 rounded-md font-semibold")}
             >
               {t("nav.cta")}
             </Link>

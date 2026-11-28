@@ -31,7 +31,7 @@ export async function ComingSoon({
               href="/contact"
               className={cn(
                 buttonVariants(),
-                "h-11 rounded-full px-6 font-semibold",
+                "h-11 rounded-md px-6 font-semibold",
               )}
             >
               {t("contactUs")}
@@ -40,7 +40,7 @@ export async function ComingSoon({
               href="/"
               className={cn(
                 buttonVariants({ variant: "outline" }),
-                "h-11 rounded-full bg-card px-6 font-semibold",
+                "h-11 rounded-md bg-card px-6 font-semibold",
               )}
             >
               {t("backHome")}

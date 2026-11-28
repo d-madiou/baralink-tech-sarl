@@ -18,15 +18,15 @@ export async function Hero() {
         fill
         priority
         sizes="100vw"
-        className="-z-20 object-cover object-center opacity-90"
+        className="-z-20 object-cover object-center"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-10 bg-gradient-to-r from-navy via-navy/80 to-navy/20"
+        className="absolute inset-0 -z-10 bg-linear-to-r from-navy/95 via-navy/55 to-transparent"
       />
       <div
         aria-hidden="true"
-        className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-gradient-to-t from-navy to-transparent"
+        className="absolute inset-x-0 bottom-0 -z-10 h-32 bg-linear-to-t from-navy to-transparent"
       />
 
       <div className="container-site grid min-h-[min(100svh,960px)] items-center gap-12 pt-32 pb-20 lg:grid-cols-12 lg:pt-36 lg:pb-28">
@@ -50,7 +50,7 @@ export async function Hero() {
                 href="/services"
                 className={cn(
                   buttonVariants(),
-                  "h-12 rounded-full px-7 text-[0.95rem] font-semibold",
+                  "h-12 rounded-md px-7 text-[0.95rem] font-semibold",
                 )}
               >
                 {t("ctaPrimary")}
@@ -60,7 +60,7 @@ export async function Hero() {
                 href="/contact"
                 className={cn(
                   buttonVariants({ variant: "outline" }),
-                  "h-12 rounded-full border-white/25 bg-transparent px-7 text-[0.95rem] font-semibold text-white hover:bg-white/10",
+                  "h-12 rounded-md border-white/60 bg-transparent px-7 text-[0.95rem] font-semibold text-white hover:bg-white/10 dark:border-white/60 dark:bg-transparent dark:hover:bg-white/10",
                 )}
               >
                 {t("ctaSecondary")}

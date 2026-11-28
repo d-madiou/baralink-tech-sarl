@@ -163,7 +163,7 @@ export function SiteHeader() {
             href="/contact"
             className={cn(
               buttonVariants(),
-              "hidden h-10 rounded-full px-5 font-semibold lg:inline-flex",
+              "hidden h-10 rounded-md px-5 font-semibold lg:inline-flex",
             )}
           >
             {t("nav.cta")}
