@@ -60,16 +60,24 @@ export default async function ServicePage({ params }: Props) {
       />
       <section className="section-y">
         <div className="container-site">
+          <p className="mb-10 inline-flex flex-wrap items-center gap-x-3 gap-y-1 rounded-full border bg-white px-4 py-2 text-sm">
+            <span className="eyebrow text-muted-foreground">
+              {t("servicesPage.forWho")}
+            </span>
+            <span className="font-medium text-navy">
+              {t(`services.items.${slug}.forWho`)}
+            </span>
+          </p>
           <h2 className="text-2xl font-semibold sm:text-3xl">
             {t("serviceDetail.capabilitiesTitle")}
           </h2>
           <ul className="mt-10 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
-            {serviceCapabilities[slug].map((icon, i) => (
-              <li key={icon}>
+            {serviceCapabilities[slug].map(({ key, icon }, i) => (
+              <li key={key}>
                 <Reveal delay={i * 0.05}>
                   <ServiceIcon name={icon} className="size-14" />
                   <p className="mt-4 font-heading font-semibold">
-                    {t(`capabilities.${icon}`)}
+                    {t(`capabilities.${key}`)}
                   </p>
                 </Reveal>
               </li>

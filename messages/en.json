@@ -2,7 +2,7 @@
   "meta": {
     "siteTitle": "BaraLink Technologies SARL: digital engineering in Conakry",
     "titleTemplate": "%s · BaraLink Tech",
-    "siteDescription": "BaraLink Technologies builds websites, mobile apps, AI solutions, data platforms and cloud infrastructure for organisations in Guinea and West Africa.",
+    "siteDescription": "BaraLink Technologies digitalises organisations in Guinea and West Africa: AI and automation, software development, ERP, data and hosting.",
     "ogTagline": "Digital engineering · Conakry, Guinea"
   },
   "a11y": {
@@ -24,8 +24,8 @@
     "insights": "Insights",
     "contact": "Contact",
     "cta": "Start a project",
-    "allServices": "All services",
-    "servicesMenuIntro": "From strategy to operations: teams that design, build and maintain your digital tools.",
+    "allServices": "All offers",
+    "servicesMenuIntro": "Five practical offers to digitalise your business, with one point of contact from launch to support.",
     "solutionsMenuIntro": "An approach suited to the size, constraints and ambitions of each organisation.",
     "language": "Language",
     "languages": {
@@ -45,53 +45,50 @@
   },
   "services": {
     "items": {
-      "web-development": {
-        "title": "Web development",
-        "short": "Fast, secure websites, web apps and e-commerce that are easy to evolve.",
-        "description": "We build corporate websites, business portals and online stores designed for performance, search visibility and simple day-to-day administration.",
-        "d1": "Corporate and institutional websites",
-        "d2": "Web applications and business portals",
-        "d3": "E-commerce and online payments"
+      "ai-automation": {
+        "title": "AI & Automation",
+        "short": "AI-powered WhatsApp assistants and automation of repetitive tasks.",
+        "description": "We set up AI-powered WhatsApp assistants that answer your customers, book appointments, take orders and send reminders, and we automate your repetitive tasks.",
+        "forWho": "Clinics, schools, hotels, shops, NGOs",
+        "d1": "AI WhatsApp assistant",
+        "d2": "Replies, appointments, orders and reminders",
+        "d3": "Task automation"
       },
-      "mobile-apps": {
-        "title": "Mobile apps",
-        "short": "Reliable iOS and Android apps, from first mock-up to store release.",
-        "description": "We build mobile apps that keep working on unstable connections, publish them on the App Store and Google Play, and maintain them over time.",
-        "d1": "iOS and Android applications",
-        "d2": "Offline mode and synchronisation",
-        "d3": "Store release and monitoring"
+      "software-development": {
+        "title": "Software Development",
+        "short": "Websites, web and mobile apps, with mobile money payments.",
+        "description": "We design and build your websites, web applications and mobile apps, with mobile money payment integration.",
+        "forWho": "SMEs, NGOs, schools, institutions",
+        "d1": "Websites",
+        "d2": "Web and mobile applications",
+        "d3": "Mobile money payment integration"
       },
-      "ai-integration": {
-        "title": "AI integration",
-        "short": "Assistants, automation and document processing, built into your existing systems.",
-        "description": "We identify the tasks where AI delivers a measurable gain, then integrate it into your tools with clear safeguards on quality, privacy and cost.",
-        "d1": "Assistants and conversational agents",
-        "d2": "Process automation",
-        "d3": "Document extraction and analysis"
+      "business-digitalisation": {
+        "title": "Business Digitalisation",
+        "short": "An open-source ERP for invoicing, stock, purchasing and HR.",
+        "description": "We deploy an open-source ERP suited to your business (invoicing, stock, purchasing, HR), train your teams and provide IT support.",
+        "forWho": "Wholesalers, pharmacies, schools, clinics",
+        "d1": "Open-source ERP: invoicing, stock, purchasing, HR",
+        "d2": "Team training",
+        "d3": "IT support"
       },
-      "data-analytics": {
-        "title": "Data & analytics",
-        "short": "Dashboards, data engineering and reporting to decide on facts.",
-        "description": "We bring scattered data together, make it reliable and turn it into dashboards and reports that your teams actually use.",
-        "d1": "Dashboards and KPIs",
-        "d2": "Data pipelines and warehouses",
-        "d3": "Automated reporting"
+      "data-business-intelligence": {
+        "title": "Data & Business Intelligence",
+        "short": "Mobile data collection, databases, dashboards and automated reports.",
+        "description": "We set up mobile data collection, a reliable database, dashboards and automatically generated reports.",
+        "forWho": "NGOs and donor-funded projects, SMEs",
+        "d1": "Mobile data collection",
+        "d2": "Database and dashboards",
+        "d3": "Automated reports"
       },
-      "cloud-devops": {
-        "title": "Cloud & DevOps",
-        "short": "Hosting, migration, security and maintenance of reliable infrastructure.",
-        "description": "We set up secure, monitored infrastructure, automate deployments and handle maintenance so your services stay available.",
-        "d1": "Cloud hosting and migration",
-        "d2": "Security and backups",
-        "d3": "Monitoring and maintenance"
-      },
-      "design-consulting": {
-        "title": "UI/UX design & consulting",
-        "short": "Clear interfaces and strategic guidance for your digital projects.",
-        "description": "We clarify your needs, prioritise the work and design interfaces that are easy to use, tested with real users before development starts.",
-        "d1": "User research and prototyping",
-        "d2": "Interface design and design systems",
-        "d3": "Roadmaps and digital consulting"
+      "hosting-maintenance": {
+        "title": "Hosting & Maintenance",
+        "short": "Hosting, backups, updates and support within 24 hours.",
+        "description": "We host and maintain your tools: backups, updates, Google Workspace or Microsoft 365, with support within 24 hours. This service is required with every one of our offers.",
+        "forWho": "All our clients (required with every offer)",
+        "d1": "Hosting and backups",
+        "d2": "Updates, Google Workspace / Microsoft 365",
+        "d3": "Support within 24 hours"
       }
     }
   },
@@ -122,7 +119,7 @@
   "home": {
     "meta": {
       "title": "Digital engineering, AI and data in Conakry",
-      "description": "Web and mobile development, AI integration, data, cloud and design: BaraLink Technologies supports organisations in Guinea and West Africa."
+      "description": "AI WhatsApp assistants, websites and apps, ERP, data and hosting: BaraLink Technologies digitalises organisations in Guinea and West Africa."
     },
     "hero": {
       "title": "Web, mobile, AI and data.",
@@ -142,10 +139,10 @@
       "region": "Guinea and West Africa"
     },
     "services": {
-      "eyebrow": "Services",
-      "title": "Six areas of expertise, one team",
-      "subtitle": "We cover the full digital lifecycle, so your projects move forward without juggling multiple vendors.",
-      "cta": "See all services"
+      "eyebrow": "Our offers",
+      "title": "Five offers, one team",
+      "subtitle": "Practical solutions to digitalise your organisation, from automation to hosting, with a single point of contact.",
+      "cta": "See all offers"
     },
     "audiences": {
       "eyebrow": "Who we serve",
@@ -223,12 +220,12 @@
   "servicesPage": {
     "meta": {
       "title": "Services",
-      "description": "Web development, mobile apps, AI integration, data, cloud and DevOps, UI/UX design and consulting: explore BaraLink Technologies' services."
+      "description": "AI & Automation, Software Development, Business Digitalisation, Data & Business Intelligence, Hosting & Maintenance: explore BaraLink Technologies' offers."
     },
     "hero": {
       "eyebrow": "Services",
-      "title": "Designing, building and running your digital tools",
-      "subtitle": "Six complementary areas of expertise in one team, so there are fewer hand-offs and less lost information."
+      "title": "Five offers to digitalise your organisation",
+      "subtitle": "From WhatsApp assistants to hosting: clear offers designed for businesses, institutions and NGOs across West Africa."
     },
     "deliverables": "What we deliver",
     "engagement": {
@@ -246,7 +243,8 @@
         "title": "Maintenance & support",
         "body": "A service agreement covering monitoring, security updates and regular improvements."
       }
-    }
+    },
+    "forWho": "Who it's for"
   },
   "serviceDetail": {
     "metaSuffix": "A BaraLink Technologies service in Conakry.",
@@ -410,18 +408,25 @@
     "rights": "All rights reserved."
   },
   "capabilities": {
-    "ecommerce": "E-commerce & online payments",
-    "performance": "Performance & speed",
-    "security": "Access & data security",
-    "support-tools": "Maintenance & support",
-    "api": "Integrations & APIs",
-    "automation": "Task automation",
-    "database": "Databases",
-    "dashboard": "Dashboards",
-    "devops": "Continuous deployment",
-    "consulting": "Digital roadmap",
-    "discover": "User research",
-    "design": "Prototypes & design systems",
-    "speed": "Fast scoping workshops"
+    "whatsappAssistant": "AI WhatsApp assistant",
+    "ordersAppointments": "Orders and appointments",
+    "reminders": "Automatic reminders",
+    "taskAutomation": "Task automation",
+    "websites": "Websites",
+    "webApps": "Web applications",
+    "mobileApps": "Mobile apps",
+    "mobileMoney": "Mobile money payments",
+    "erp": "Open-source ERP",
+    "invoicingStock": "Invoicing, stock and purchasing",
+    "training": "Team training",
+    "itSupport": "IT support",
+    "mobileCollection": "Mobile data collection",
+    "database": "Database",
+    "dashboards": "Dashboards",
+    "autoReports": "Automated reports",
+    "hosting": "Hosting",
+    "backups": "Backups and security",
+    "workspace": "Google Workspace / Microsoft 365",
+    "support24": "Support within 24 hours"
   }
 }

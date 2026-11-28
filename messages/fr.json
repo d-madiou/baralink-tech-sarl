@@ -2,7 +2,7 @@
   "meta": {
     "siteTitle": "BaraLink Technologies SARL : ingénierie numérique à Conakry",
     "titleTemplate": "%s · BaraLink Tech",
-    "siteDescription": "BaraLink Technologies conçoit des sites, applications mobiles, solutions d'IA, plateformes de données et infrastructures cloud pour les organisations de Guinée et d'Afrique de l'Ouest.",
+    "siteDescription": "BaraLink Technologies digitalise les organisations de Guinée et d'Afrique de l'Ouest : IA et automatisation, développement logiciel, ERP, données et hébergement.",
     "ogTagline": "Ingénierie numérique · Conakry, Guinée"
   },
   "a11y": {
@@ -24,8 +24,8 @@
     "insights": "Ressources",
     "contact": "Contact",
     "cta": "Démarrer un projet",
-    "allServices": "Tous nos services",
-    "servicesMenuIntro": "De la stratégie à l'exploitation : des équipes qui conçoivent, construisent et maintiennent vos outils numériques.",
+    "allServices": "Toutes nos offres",
+    "servicesMenuIntro": "Cinq offres concrètes pour digitaliser votre activité, avec un seul interlocuteur du lancement au support.",
     "solutionsMenuIntro": "Une approche adaptée à la taille, aux contraintes et aux ambitions de chaque organisation.",
     "language": "Langue",
     "languages": {
@@ -45,53 +45,50 @@
   },
   "services": {
     "items": {
-      "web-development": {
-        "title": "Développement web",
-        "short": "Sites, applications web et e-commerce rapides, sécurisés et faciles à faire évoluer.",
-        "description": "Nous concevons des sites institutionnels, des portails métiers et des boutiques en ligne pensés pour la performance, le référencement et une administration simple au quotidien.",
-        "d1": "Sites vitrines et institutionnels",
-        "d2": "Applications web et portails métiers",
-        "d3": "E-commerce et paiements en ligne"
+      "ai-automation": {
+        "title": "AI & Automation",
+        "short": "Assistants WhatsApp avec IA et automatisation des tâches répétitives.",
+        "description": "Nous mettons en place des assistants WhatsApp dotés d'IA qui répondent à vos clients, prennent les rendez-vous, enregistrent les commandes et envoient les relances, et nous automatisons vos tâches répétitives.",
+        "forWho": "Cliniques, écoles, hôtels, commerces, ONG",
+        "d1": "Assistant WhatsApp avec IA",
+        "d2": "Réponses, rendez-vous, commandes et relances",
+        "d3": "Automatisation des tâches"
       },
-      "mobile-apps": {
-        "title": "Applications mobiles",
-        "short": "Applications iOS et Android fiables, de la maquette à la publication sur les stores.",
-        "description": "Nous développons des applications mobiles qui fonctionnent bien même avec une connexion instable, publiées sur l'App Store et Google Play et maintenues dans la durée.",
-        "d1": "Applications iOS et Android",
-        "d2": "Mode hors ligne et synchronisation",
-        "d3": "Publication et suivi sur les stores"
+      "software-development": {
+        "title": "Software Development",
+        "short": "Sites, applications web et mobiles, avec paiement mobile money.",
+        "description": "Nous concevons et développons vos sites, applications web et applications mobiles, avec l'intégration du paiement mobile money.",
+        "forWho": "PME, ONG, écoles, institutions",
+        "d1": "Sites web",
+        "d2": "Applications web et mobiles",
+        "d3": "Intégration du paiement mobile money"
       },
-      "ai-integration": {
-        "title": "Intégration de l'IA",
-        "short": "Assistants, automatisation et traitement de documents, intégrés à vos systèmes existants.",
-        "description": "Nous identifions les tâches où l'IA apporte un gain mesurable, puis nous l'intégrons à vos outils avec des garde-fous clairs sur la qualité, la confidentialité et les coûts.",
-        "d1": "Assistants et agents conversationnels",
-        "d2": "Automatisation des processus",
-        "d3": "Extraction et analyse de documents"
+      "business-digitalisation": {
+        "title": "Business Digitalisation",
+        "short": "Un ERP open source pour la facturation, le stock, les achats et les RH.",
+        "description": "Nous déployons un ERP open source adapté à votre activité (facturation, stock, achats, RH), formons vos équipes et assurons le support informatique.",
+        "forWho": "Grossistes, pharmacies, écoles, cliniques",
+        "d1": "ERP open source : facturation, stock, achats, RH",
+        "d2": "Formation de vos équipes",
+        "d3": "Support informatique"
       },
-      "data-analytics": {
-        "title": "Données et analyse",
-        "short": "Tableaux de bord, ingénierie des données et reporting pour décider sur des faits.",
-        "description": "Nous rassemblons vos données dispersées, fiabilisons leur qualité et les rendons lisibles grâce à des tableaux de bord et des rapports utilisés par vos équipes.",
-        "d1": "Tableaux de bord et indicateurs",
-        "d2": "Pipelines et entrepôts de données",
-        "d3": "Reporting automatisé"
+      "data-business-intelligence": {
+        "title": "Data & Business Intelligence",
+        "short": "Collecte mobile, base de données, tableaux de bord et rapports automatiques.",
+        "description": "Nous mettons en place la collecte de données sur mobile, une base de données fiable, des tableaux de bord et des rapports générés automatiquement.",
+        "forWho": "ONG et projets de bailleurs, PME",
+        "d1": "Collecte de données sur mobile",
+        "d2": "Base de données et tableaux de bord",
+        "d3": "Rapports automatiques"
       },
-      "cloud-devops": {
-        "title": "Cloud et DevOps",
-        "short": "Hébergement, migration, sécurité et maintenance d'infrastructures fiables.",
-        "description": "Nous mettons en place des infrastructures sécurisées et surveillées, automatisons les déploiements et assurons la maintenance pour que vos services restent disponibles.",
-        "d1": "Hébergement et migration cloud",
-        "d2": "Sécurité et sauvegardes",
-        "d3": "Supervision et maintenance"
-      },
-      "design-consulting": {
-        "title": "Design UI/UX et conseil",
-        "short": "Interfaces claires et accompagnement stratégique pour vos projets numériques.",
-        "description": "Nous clarifions vos besoins, priorisons les chantiers et concevons des interfaces simples à utiliser, testées avec de vrais utilisateurs avant le développement.",
-        "d1": "Recherche utilisateur et prototypage",
-        "d2": "Design d'interfaces et systèmes de design",
-        "d3": "Feuille de route et conseil numérique"
+      "hosting-maintenance": {
+        "title": "Hosting & Maintenance",
+        "short": "Hébergement, sauvegardes, mises à jour et support en moins de 24 h.",
+        "description": "Nous hébergeons et maintenons vos outils : sauvegardes, mises à jour, Google Workspace ou Microsoft 365, avec un support en moins de 24 h. Ce service est obligatoire avec chacune de nos offres.",
+        "forWho": "Tous nos clients (obligatoire avec chaque offre)",
+        "d1": "Hébergement et sauvegardes",
+        "d2": "Mises à jour, Google Workspace / Microsoft 365",
+        "d3": "Support en moins de 24 h"
       }
     }
   },
@@ -122,7 +119,7 @@
   "home": {
     "meta": {
       "title": "Ingénierie numérique, IA et données à Conakry",
-      "description": "Développement web et mobile, intégration de l'IA, données, cloud et design : BaraLink Technologies accompagne les organisations de Guinée et d'Afrique de l'Ouest."
+      "description": "Assistants WhatsApp avec IA, sites et applications, ERP, données et hébergement : BaraLink Technologies digitalise les organisations de Guinée et d'Afrique de l'Ouest."
     },
     "hero": {
       "title": "Web, mobile, IA et données.",
@@ -142,10 +139,10 @@
       "region": "Guinée et Afrique de l'Ouest"
     },
     "services": {
-      "eyebrow": "Services",
-      "title": "Six expertises, une seule équipe",
-      "subtitle": "Nous couvrons l'ensemble du cycle numérique, pour que vos projets avancent sans multiplier les prestataires.",
-      "cta": "Voir tous nos services"
+      "eyebrow": "Nos offres",
+      "title": "Cinq offres, une seule équipe",
+      "subtitle": "Des solutions concrètes pour digitaliser votre activité, de l'automatisation à l'hébergement, avec un seul interlocuteur.",
+      "cta": "Voir toutes nos offres"
     },
     "audiences": {
       "eyebrow": "Pour qui",
@@ -223,12 +220,12 @@
   "servicesPage": {
     "meta": {
       "title": "Services",
-      "description": "Développement web, applications mobiles, intégration de l'IA, données, cloud et DevOps, design UI/UX et conseil : découvrez les services de BaraLink Technologies."
+      "description": "AI & Automation, Software Development, Business Digitalisation, Data & Business Intelligence, Hosting & Maintenance : découvrez les offres de BaraLink Technologies."
     },
     "hero": {
       "eyebrow": "Services",
-      "title": "Concevoir, construire et faire fonctionner vos outils numériques",
-      "subtitle": "Six domaines d'expertise complémentaires, réunis dans une même équipe pour réduire les intermédiaires et les pertes d'information."
+      "title": "Cinq offres pour digitaliser votre organisation",
+      "subtitle": "De l'assistant WhatsApp à l'hébergement, des offres claires, pensées pour les entreprises, institutions et ONG d'Afrique de l'Ouest."
     },
     "deliverables": "Ce que nous livrons",
     "engagement": {
@@ -246,7 +243,8 @@
         "title": "Maintenance et support",
         "body": "Un contrat de service pour la supervision, les mises à jour de sécurité et les évolutions régulières."
       }
-    }
+    },
+    "forWho": "Pour qui"
   },
   "serviceDetail": {
     "metaSuffix": "Service de BaraLink Technologies à Conakry.",
@@ -410,18 +408,25 @@
     "rights": "Tous droits réservés."
   },
   "capabilities": {
-    "ecommerce": "E-commerce et paiements en ligne",
-    "performance": "Performance et rapidité",
-    "security": "Sécurité des accès et des données",
-    "support-tools": "Maintenance et support",
-    "api": "Intégrations et API",
-    "automation": "Automatisation des tâches",
-    "database": "Bases de données",
-    "dashboard": "Tableaux de bord",
-    "devops": "Déploiement continu",
-    "consulting": "Feuille de route numérique",
-    "discover": "Recherche utilisateur",
-    "design": "Prototypes et design system",
-    "speed": "Ateliers de cadrage rapides"
+    "whatsappAssistant": "Assistant WhatsApp avec IA",
+    "ordersAppointments": "Commandes et rendez-vous",
+    "reminders": "Relances automatiques",
+    "taskAutomation": "Automatisation des tâches",
+    "websites": "Sites web",
+    "webApps": "Applications web",
+    "mobileApps": "Applications mobiles",
+    "mobileMoney": "Paiement mobile money",
+    "erp": "ERP open source",
+    "invoicingStock": "Facturation, stock et achats",
+    "training": "Formation de vos équipes",
+    "itSupport": "Support informatique",
+    "mobileCollection": "Collecte de données sur mobile",
+    "database": "Base de données",
+    "dashboards": "Tableaux de bord",
+    "autoReports": "Rapports automatiques",
+    "hosting": "Hébergement",
+    "backups": "Sauvegardes et sécurité",
+    "workspace": "Google Workspace / Microsoft 365",
+    "support24": "Support en moins de 24 h"
   }
 }

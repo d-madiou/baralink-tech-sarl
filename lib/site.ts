@@ -28,34 +28,64 @@ export const siteConfig = {
   },
 } as const;
 
+/** The five BaraLink Technologies offers (order = display order). */
 export const serviceSlugs = [
-  "web-development",
-  "mobile-apps",
-  "ai-integration",
-  "data-analytics",
-  "cloud-devops",
-  "design-consulting",
+  "ai-automation",
+  "software-development",
+  "business-digitalisation",
+  "data-business-intelligence",
+  "hosting-maintenance",
 ] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
 export const serviceImages: Record<ServiceSlug, string> = {
-  "web-development": "/images/service-web.webp",
-  "mobile-apps": "/images/service-mobile.webp",
-  "ai-integration": "/images/service-ai.webp",
-  "data-analytics": "/images/service-data.webp",
-  "cloud-devops": "/images/service-cloud.webp",
-  "design-consulting": "/images/service-design-consulting.webp",
+  "ai-automation": "/images/service-ai.webp",
+  "software-development": "/images/service-web.webp",
+  // TODO(image): a dedicated ERP / business-tools visual would fit better
+  "business-digitalisation": "/images/service-design-consulting.webp",
+  "data-business-intelligence": "/images/service-data.webp",
+  "hosting-maintenance": "/images/service-cloud.webp",
 };
 
-/** Capability icons shown on each service page (file names in public/icons). */
+/**
+ * "What we put in place" items on each offer page: icon file (public/icons)
+ * + label key under `capabilities` in the message files.
+ */
 export const serviceCapabilities = {
-  "web-development": ["ecommerce", "performance", "security", "support-tools"],
-  "mobile-apps": ["api", "performance", "security", "support-tools"],
-  "ai-integration": ["automation", "api", "database", "security"],
-  "data-analytics": ["dashboard", "database", "automation", "performance"],
-  "cloud-devops": ["devops", "security", "performance", "support-tools"],
-  "design-consulting": ["consulting", "discover", "design", "speed"],
-} as const satisfies Record<ServiceSlug, readonly string[]>;
+  "ai-automation": [
+    { key: "whatsappAssistant", icon: "ai" },
+    { key: "ordersAppointments", icon: "ecommerce" },
+    { key: "reminders", icon: "email" },
+    { key: "taskAutomation", icon: "automation" },
+  ],
+  "software-development": [
+    { key: "websites", icon: "web" },
+    { key: "webApps", icon: "build" },
+    { key: "mobileApps", icon: "mobile" },
+    { key: "mobileMoney", icon: "ecommerce" },
+  ],
+  "business-digitalisation": [
+    { key: "erp", icon: "dashboard" },
+    { key: "invoicingStock", icon: "database" },
+    { key: "training", icon: "discover" },
+    { key: "itSupport", icon: "support" },
+  ],
+  "data-business-intelligence": [
+    { key: "mobileCollection", icon: "mobile" },
+    { key: "database", icon: "database" },
+    { key: "dashboards", icon: "data" },
+    { key: "autoReports", icon: "automation" },
+  ],
+  "hosting-maintenance": [
+    { key: "hosting", icon: "cloud" },
+    { key: "backups", icon: "security" },
+    { key: "workspace", icon: "email" },
+    { key: "support24", icon: "support-tools" },
+  ],
+} as const satisfies Record<
+  ServiceSlug,
+  readonly { key: string; icon: string }[]
+>;
 
 export const audienceSlugs = [
   "enterprises",

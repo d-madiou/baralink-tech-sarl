@@ -67,6 +67,14 @@ export default async function ServicesPage({ params }: LocaleParams) {
                   <p className="mt-4 text-base leading-relaxed text-muted-foreground sm:text-lg">
                     {t(`services.items.${slug}.description`)}
                   </p>
+                  <p className="mt-5 text-sm">
+                    <span className="mr-2 eyebrow text-muted-foreground">
+                      {t("servicesPage.forWho")}
+                    </span>
+                    <span className="font-medium text-navy">
+                      {t(`services.items.${slug}.forWho`)}
+                    </span>
+                  </p>
                   <h3 className="mt-8 eyebrow text-muted-foreground">
                     {t("servicesPage.deliverables")}
                   </h3>

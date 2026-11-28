@@ -85,7 +85,7 @@ export async function Hero() {
         <Reveal delay={0.15} className="mt-16 lg:mt-24">
           <ul
             aria-label={t("nav.services")}
-            className="grid grid-cols-2 overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] backdrop-blur-md sm:grid-cols-3 lg:grid-cols-6 lg:divide-x lg:divide-white/10"
+            className="grid grid-cols-2 overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] backdrop-blur-md sm:grid-cols-3 lg:grid-cols-5 lg:divide-x lg:divide-white/10"
           >
             {serviceSlugs.map((slug) => (
               <li key={slug}>

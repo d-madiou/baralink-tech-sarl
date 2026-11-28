@@ -51,12 +51,11 @@ export type BrandIconFile = (typeof brandIconFiles)[number];
 
 /** Semantic names used across the site → icon file. */
 const aliases = {
-  "web-development": "web",
-  "mobile-apps": "mobile",
-  "ai-integration": "ai",
-  "data-analytics": "data",
-  "cloud-devops": "cloud",
-  "design-consulting": "uiux",
+  "ai-automation": "ai",
+  "software-development": "web",
+  "business-digitalisation": "dashboard",
+  "data-business-intelligence": "data",
+  "hosting-maintenance": "cloud",
   enterprises: "enterprise",
   agencies: "agency",
   smes: "sme",

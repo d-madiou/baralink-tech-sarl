@@ -34,9 +34,9 @@ const rings: Ring[] = [
     direction: "cw",
     duration: 80,
     nodes: [
-      { slug: "web-development", angle: -135 },
-      { slug: "ai-integration", angle: -15 },
-      { slug: "cloud-devops", angle: 105 },
+      { slug: "ai-automation", angle: -140 },
+      { slug: "data-business-intelligence", angle: -20 },
+      { slug: "hosting-maintenance", angle: 100 },
     ],
     dots: [
       { angle: 165, className: "size-3.5 bg-gold" },
@@ -48,9 +48,8 @@ const rings: Ring[] = [
     direction: "cw",
     duration: 80,
     nodes: [
-      { slug: "mobile-apps", angle: -75 },
-      { slug: "data-analytics", angle: 45 },
-      { slug: "design-consulting", angle: 165 },
+      { slug: "software-development", angle: -80 },
+      { slug: "business-digitalisation", angle: 140 },
     ],
     dots: [
       { angle: -15, className: "size-3 bg-sky" },
@@ -176,7 +175,7 @@ export async function ServicesGrid() {
 
           <ul className="grid gap-3 sm:grid-cols-2">
             {serviceSlugs.map((slug, i) => (
-              <li key={slug}>
+              <li key={slug} className="sm:last:odd:col-span-2">
                 <Reveal delay={i * 0.05} className="h-full">
                   <Link
                     href={`/services/${slug}`}
