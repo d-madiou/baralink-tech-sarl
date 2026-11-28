@@ -97,22 +97,26 @@
       "enterprises": {
         "title": "Enterprises & institutions",
         "short": "Robust, documented and secure systems that meet your governance requirements.",
-        "description": "Banks, operators, ministries and international organisations: we work alongside your internal teams, your approval processes and your security constraints."
+        "description": "Banks, operators, ministries and international organisations: we work alongside your internal teams, your approval processes and your security constraints.",
+        "code": "ENTERPRISE"
       },
       "agencies": {
         "title": "Agencies",
         "short": "A white-label engineering team to deliver your clients' projects.",
-        "description": "Communication and consulting agencies: we handle development, integration and maintenance while you keep the client relationship."
+        "description": "Communication and consulting agencies: we handle development, integration and maintenance while you keep the client relationship.",
+        "code": "AGENCY"
       },
       "smes": {
         "title": "SMEs",
         "short": "Digital tools sized to your business and your budget.",
-        "description": "Website, online store, internal tools or dashboards: we move step by step, with a clear scope and a controlled cost."
+        "description": "Website, online store, internal tools or dashboards: we move step by step, with a clear scope and a controlled cost.",
+        "code": "SME"
       },
       "individuals": {
         "title": "Entrepreneurs & individuals",
         "short": "Straightforward support to launch your digital project.",
-        "description": "Founders, freelancers, members of the diaspora: we help you go from idea to a live product, and explain every choice along the way."
+        "description": "Founders, freelancers, members of the diaspora: we help you go from idea to a live product, and explain every choice along the way.",
+        "code": "INDIVIDUAL"
       }
     }
   },
@@ -263,7 +267,8 @@
       "title": "Products designed for how people live here",
       "subtitle": "Alongside client work, we build our own applications. They let us test our methods in the field."
     },
-    "mockupAlt": "Preview of the BaraLink app on a phone"
+    "mockupAlt": "Preview of the BaraLink app on a phone",
+    "screenAlt": "BaraLink app home screen: search for services and talent, trade categories and featured talent"
   },
   "workPage": {
     "meta": {
@@ -341,7 +346,8 @@
     "hero": {
       "eyebrow": "Contact",
       "title": "Let's start your project",
-      "subtitle": "A few details are enough to begin. We will reply with focused questions and a proposed approach."
+      "subtitle": "A few details are enough to begin. We will reply with focused questions and a proposed approach.",
+      "cta": "Describe my project"
     },
     "info": {
       "title": "Contact details",

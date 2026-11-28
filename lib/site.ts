@@ -38,6 +38,15 @@ export const serviceSlugs = [
 ] as const;
 export type ServiceSlug = (typeof serviceSlugs)[number];
 
+/** Short codes shown on the offer thumbnails in the Services menu (same in FR/EN). */
+export const serviceCodes: Record<ServiceSlug, string> = {
+  "ai-automation": "AI",
+  "software-development": "DEV",
+  "business-digitalisation": "ERP",
+  "data-business-intelligence": "DATA",
+  "hosting-maintenance": "HOST",
+};
+
 export const serviceImages: Record<ServiceSlug, string> = {
   "ai-automation": "/images/service-ai.webp",
   "software-development": "/images/service-web.webp",

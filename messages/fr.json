@@ -97,22 +97,26 @@
       "enterprises": {
         "title": "Grandes entreprises et institutions",
         "short": "Des systèmes robustes, documentés et sécurisés, conformes à vos exigences de gouvernance.",
-        "description": "Banques, opérateurs, ministères et organisations internationales : nous travaillons avec vos équipes internes, vos processus de validation et vos contraintes de sécurité."
+        "description": "Banques, opérateurs, ministères et organisations internationales : nous travaillons avec vos équipes internes, vos processus de validation et vos contraintes de sécurité.",
+        "code": "ENTREPRISE"
       },
       "agencies": {
         "title": "Agences",
         "short": "Une équipe technique en marque blanche pour livrer les projets de vos clients.",
-        "description": "Agences de communication et de conseil : nous prenons en charge le développement, l'intégration et la maintenance pendant que vous gardez la relation client."
+        "description": "Agences de communication et de conseil : nous prenons en charge le développement, l'intégration et la maintenance pendant que vous gardez la relation client.",
+        "code": "AGENCE"
       },
       "smes": {
         "title": "PME",
         "short": "Des outils numériques à la mesure de votre activité et de votre budget.",
-        "description": "Site, boutique en ligne, gestion interne ou tableau de bord : nous avançons par étapes, avec un périmètre clair et un coût maîtrisé."
+        "description": "Site, boutique en ligne, gestion interne ou tableau de bord : nous avançons par étapes, avec un périmètre clair et un coût maîtrisé.",
+        "code": "PME"
       },
       "individuals": {
         "title": "Entrepreneurs et particuliers",
         "short": "Un accompagnement simple pour lancer votre projet numérique.",
-        "description": "Porteurs de projet, indépendants, membres de la diaspora : nous vous aidons à passer de l'idée à un produit en ligne, en vous expliquant chaque choix."
+        "description": "Porteurs de projet, indépendants, membres de la diaspora : nous vous aidons à passer de l'idée à un produit en ligne, en vous expliquant chaque choix.",
+        "code": "PARTICULIER"
       }
     }
   },
@@ -263,7 +267,8 @@
       "title": "Des produits conçus pour les usages d'ici",
       "subtitle": "En parallèle de nos projets clients, nous développons nos propres applications. Elles nous permettent d'éprouver nos méthodes sur le terrain."
     },
-    "mockupAlt": "Aperçu de l'application BaraLink sur un téléphone"
+    "mockupAlt": "Aperçu de l'application BaraLink sur un téléphone",
+    "screenAlt": "Écran d'accueil de l'application BaraLink : recherche de services et de talents, catégories de métiers et talents en vedette"
   },
   "workPage": {
     "meta": {
@@ -341,7 +346,8 @@
     "hero": {
       "eyebrow": "Contact",
       "title": "Démarrons votre projet",
-      "subtitle": "Quelques informations suffisent pour commencer. Nous vous répondons avec des questions précises et une proposition de démarche."
+      "subtitle": "Quelques informations suffisent pour commencer. Nous vous répondons avec des questions précises et une proposition de démarche.",
+      "cta": "Décrire mon projet"
     },
     "info": {
       "title": "Nos coordonnées",

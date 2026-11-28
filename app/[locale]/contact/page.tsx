@@ -64,8 +64,13 @@ export default async function ContactPage({ params }: LocaleParams) {
         title={t("hero.title")}
         subtitle={t("hero.subtitle")}
         image="/images/contact-office.webp"
+        variant="background"
+        cta={{ label: t("hero.cta"), href: "#project-form" }}
       />
-      <section className="section-y">
+      <section
+        id="project-form"
+        className="scroll-mt-24 pt-12 pb-20 sm:pt-16 sm:pb-24 lg:pb-28"
+      >
         <div className="container-site grid gap-12 lg:grid-cols-12">
           <div className="lg:col-span-7 xl:col-span-8">
             <ContactForm />

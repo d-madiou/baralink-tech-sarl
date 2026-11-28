@@ -5,7 +5,8 @@ export function hasDarkHero(pathname: string) {
   return (
     pathname === "/" ||
     pathname.startsWith("/services/") ||
-    pathname.startsWith("/solutions/")
+    pathname.startsWith("/solutions/") ||
+    pathname === "/contact"
   );
 }
 

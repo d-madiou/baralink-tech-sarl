@@ -69,45 +69,16 @@ export async function ProductShowcase({
               aria-hidden="true"
               className="absolute inset-[10%] rounded-full bg-sky/10 blur-3xl"
             />
+            {/* The app screenshot is composited into the phone's screen by
+                scripts/compose-product-phone.mjs (masked to the real screen shape). */}
             <div className="relative aspect-[3/2] overflow-hidden rounded-3xl bg-navy shadow-xl shadow-midnight/10">
               <Image
                 src="/images/product-phone.webp"
-                alt={t("productsPage.mockupAlt")}
+                alt={t("productsPage.screenAlt")}
                 fill
                 sizes="(min-width: 1024px) 45vw, 90vw"
                 className="object-cover"
               />
-              {/*
-              App screen slot, positioned over the phone's blank white display
-              (measured on product-phone.webp: x 59.57%, y 7.71%, w 21.61%, h 69.63%).
-              TODO(image): replace this placeholder with a real app screenshot
-              (<Image fill className="object-cover" /> inside this same box).
-            */}
-              <div
-                aria-hidden="true"
-                className="absolute flex flex-col items-center justify-center gap-[6%] overflow-hidden bg-linear-to-b from-midnight to-navy"
-                style={{
-                  left: "59.57%",
-                  top: "7.71%",
-                  width: "21.61%",
-                  height: "69.63%",
-                  borderRadius: "11% / 5%",
-                }}
-              >
-                <Image
-                  src="/brand/symbol-white.png"
-                  alt=""
-                  width={381}
-                  height={256}
-                  className="w-[46%]"
-                />
-                <span className="font-heading text-[clamp(0.55rem,1.1vw,0.9rem)] font-bold text-white">
-                  BaraLink
-                </span>
-                <span className="rounded-full bg-gold px-[8%] py-[2%] text-[clamp(0.4rem,0.7vw,0.6rem)] font-semibold tracking-wider text-navy uppercase">
-                  {t("home.product.badgeSoon")}
-                </span>
-              </div>
             </div>
           </Reveal>
         </div>

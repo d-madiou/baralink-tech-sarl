@@ -1,6 +1,9 @@
 import Image from "next/image";
 import type { ReactNode } from "react";
+import { ArrowRight } from "lucide-react";
+import { cn } from "cn";
 import { Reveal } from "@/components/motion/Reveal";
+import { buttonVariants } from "@/components/ui/button";
 
 /**
  * Light page header used by every inner page: title on the left, the page's
@@ -13,6 +16,7 @@ export function PageHero({
   image = "/images/hero-particles.webp",
   icon,
   variant = "framed",
+  cta,
 }: {
   eyebrow: string;
   title: string;
@@ -26,6 +30,8 @@ export function PageHero({
    * (service and solution pages; the site header turns transparent over it).
    */
   variant?: "framed" | "background";
+  /** Optional call to action (background variant); href may be an in-page anchor */
+  cta?: { label: string; href: string };
 }) {
   if (variant === "background") {
     return (
@@ -68,6 +74,18 @@ export function PageHero({
               <p className="mt-5 max-w-xl text-base leading-relaxed text-grey sm:text-lg">
                 {subtitle}
               </p>
+            )}
+            {cta && (
+              <a
+                href={cta.href}
+                className={cn(
+                  buttonVariants(),
+                  "mt-8 h-12 rounded-lg bg-gold px-6 text-[0.95rem] font-semibold text-navy hover:bg-gold/90",
+                )}
+              >
+                {cta.label}
+                <ArrowRight aria-hidden="true" data-icon="inline-end" />
+              </a>
             )}
           </Reveal>
         </div>

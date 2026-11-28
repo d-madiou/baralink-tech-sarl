@@ -17,7 +17,7 @@ import {
 import { Link, usePathname } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
 import { MobileNav } from "./MobileNav";
-import { audienceImages, serviceImages } from "@/lib/site";
+import { audienceImages, serviceCodes, serviceImages } from "@/lib/site";
 import {
   audienceSlugs,
   hasDarkHero,
@@ -109,6 +109,12 @@ export function SiteHeader() {
                               sizes="64px"
                               className="object-cover object-[78%_center] transition-transform duration-300 group-hover/svc:scale-105"
                             />
+                            <span
+                              aria-hidden="true"
+                              className="absolute inset-0 grid place-items-center bg-navy/45 font-mono text-[0.8rem] font-semibold tracking-wider text-white"
+                            >
+                              {serviceCodes[slug]}
+                            </span>
                           </span>
                           <span>
                             <span className="block font-medium text-foreground">
@@ -150,6 +156,12 @@ export function SiteHeader() {
                               sizes="96px"
                               className="object-cover transition-transform duration-300 group-hover/sol:scale-105"
                             />
+                            <span
+                              aria-hidden="true"
+                              className="absolute inset-0 grid place-items-center bg-navy/45 px-1 font-mono text-[0.62rem] font-semibold tracking-wider text-white"
+                            >
+                              {t(`audiences.items.${slug}.code`)}
+                            </span>
                           </span>
                           <span>
                             <span className="block font-medium text-foreground">
