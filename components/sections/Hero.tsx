@@ -3,11 +3,35 @@ import Image from "next/image";
 import { getTranslations } from "next-intl/server";
 import { cn } from "cn";
 import { ServiceIcon } from "@/components/brand/ServiceIcon";
-import { Reveal } from "@/components/motion/Reveal";
 import { buttonVariants } from "@/components/ui/button";
 import { Link } from "@/i18n/navigation";
 import { serviceSlugs } from "@/lib/site";
 import { HeroWave } from "./HeroWave";
+
+/**
+ * Words that slide up from behind a mask, one after another (CSS only, so the
+ * entrance plays immediately on load; disabled with reduced motion).
+ */
+function MaskedWords({ text, start }: { text: string; start: number }) {
+  const words = text.split(" ");
+  return (
+    <>
+      {words.map((word, i) => (
+        <span key={`${word}-${i}`}>
+          <span className="-mb-[0.14em] inline-block overflow-hidden pb-[0.14em] align-top">
+            <span
+              className="inline-block animate-rise motion-reduce:animate-none"
+              style={{ animationDelay: `${start + i * 0.06}s` }}
+            >
+              {word}
+            </span>
+          </span>
+          {i < words.length - 1 ? " " : null}
+        </span>
+      ))}
+    </>
+  );
+}
 
 /** Full-bleed corporate hero with a moving particle-wave background. */
 export async function Hero() {
@@ -33,11 +57,12 @@ export async function Hero() {
       </div>
 
       <div className="container-site flex min-h-[min(100svh,940px)] flex-col justify-center pt-32 pb-10">
-        <Reveal className="max-w-4xl">
+        <div className="max-w-4xl">
           {/* Announcement pill */}
           <Link
             href="/products"
-            className="group inline-flex items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.06] py-1 pr-3.5 pl-1 text-sm text-white/80 backdrop-blur transition-colors hover:border-white/30 hover:text-white"
+            style={{ animationDelay: "0.05s" }}
+            className="group inline-flex animate-fade-up items-center gap-2.5 rounded-full border border-white/15 bg-white/[0.06] py-1 pr-3.5 pl-1 text-sm text-white/80 backdrop-blur transition-colors hover:border-white/30 hover:text-white motion-reduce:animate-none"
           >
             <span className="rounded-full bg-gold px-2.5 py-0.5 font-mono text-[0.65rem] font-medium tracking-wider text-navy uppercase">
               {t("home.hero.announcementBadge")}
@@ -50,15 +75,21 @@ export async function Hero() {
           </Link>
 
           <h1 className="mt-8 text-[2.75rem] leading-[1.02] font-semibold tracking-[-0.045em] text-white sm:text-6xl lg:text-[5.25rem]">
-            {t("home.hero.title")}
+            <MaskedWords text={t("home.hero.title")} start={0.15} />
             <span className="block text-cyan">
-              {t("home.hero.titleAccent")}
+              <MaskedWords text={t("home.hero.titleAccent")} start={0.45} />
             </span>
           </h1>
-          <p className="mt-6 max-w-xl text-lg leading-relaxed text-grey sm:text-xl">
+          <p
+            style={{ animationDelay: "0.75s" }}
+            className="mt-6 max-w-xl animate-fade-up text-lg leading-relaxed text-grey motion-reduce:animate-none sm:text-xl"
+          >
             {t("home.hero.subtitle")}
           </p>
-          <div className="mt-10 flex flex-col gap-3 sm:flex-row">
+          <div
+            style={{ animationDelay: "0.9s" }}
+            className="mt-10 flex animate-fade-up flex-col gap-3 motion-reduce:animate-none sm:flex-row"
+          >
             <Link
               href="/services"
               className={cn(
@@ -79,10 +110,13 @@ export async function Hero() {
               {t("home.hero.ctaSecondary")}
             </Link>
           </div>
-        </Reveal>
+        </div>
 
         {/* Services quick links */}
-        <Reveal delay={0.15} className="mt-16 lg:mt-24">
+        <div
+          style={{ animationDelay: "1.05s" }}
+          className="mt-16 animate-fade-up motion-reduce:animate-none lg:mt-24"
+        >
           <ul
             aria-label={t("nav.services")}
             className="grid grid-cols-2 overflow-hidden rounded-xl border border-white/10 bg-white/[0.04] backdrop-blur-md sm:grid-cols-3 lg:grid-cols-5 lg:divide-x lg:divide-white/10"
@@ -101,7 +135,7 @@ export async function Hero() {
               </li>
             ))}
           </ul>
-        </Reveal>
+        </div>
       </div>
     </section>
   );

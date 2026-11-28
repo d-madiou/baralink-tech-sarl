@@ -1,7 +1,7 @@
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
-import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { Reveal } from "@/components/motion/Reveal";
+import { ProcessTimeline } from "./ProcessTimeline";
 
 const steps = ["discover", "design", "build", "launch", "support"] as const;
 
@@ -43,36 +43,13 @@ export async function ProcessSteps() {
           </p>
         </Reveal>
 
-        <ol className="relative mt-14 grid gap-3 sm:grid-cols-2 lg:mt-40 lg:grid-cols-5">
-          {/* connecting line behind the icons (desktop) */}
-          <span
-            aria-hidden="true"
-            className="absolute top-[2.6rem] right-[10%] left-[10%] hidden h-px bg-linear-to-r from-sky/0 via-sky/60 to-sky/0 lg:block"
-          />
-          {steps.map((s, i) => (
-            <li key={s} className="relative">
-              <Reveal
-                delay={i * 0.07}
-                className="h-full rounded-2xl border border-white/10 bg-navy/55 p-5 backdrop-blur-md"
-              >
-                <div className="flex items-center justify-between">
-                  <span className="grid size-11 place-items-center rounded-full border border-white/10 bg-navy">
-                    <ServiceIcon name={s} className="size-7" />
-                  </span>
-                  <span className="font-mono text-xs text-white/50">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                </div>
-                <h3 className="mt-5 text-lg font-semibold text-white">
-                  {t(`steps.${s}.title`)}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/70">
-                  {t(`steps.${s}.body`)}
-                </p>
-              </Reveal>
-            </li>
-          ))}
-        </ol>
+        <ProcessTimeline
+          steps={steps.map((key) => ({
+            key,
+            title: t(`steps.${key}.title`),
+            body: t(`steps.${key}.body`),
+          }))}
+        />
       </div>
     </section>
   );

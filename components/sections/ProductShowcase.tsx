@@ -72,13 +72,30 @@ export async function ProductShowcase({
             {/* The app screenshot is composited into the phone's screen by
                 scripts/compose-product-phone.mjs (masked to the real screen shape). */}
             <div className="relative aspect-[3/2] overflow-hidden rounded-3xl bg-navy shadow-xl shadow-midnight/10">
-              <Image
-                src="/images/product-phone.webp"
-                alt={t("productsPage.screenAlt")}
-                fill
-                sizes="(min-width: 1024px) 45vw, 90vw"
-                className="object-cover"
-              />
+              {/* Phone floats gently; slightly enlarged so the card edges never show */}
+              <div className="absolute inset-0 scale-[1.04] animate-float motion-reduce:animate-none">
+                <Image
+                  src="/images/product-phone.webp"
+                  alt={t("productsPage.screenAlt")}
+                  fill
+                  sizes="(min-width: 1024px) 45vw, 90vw"
+                  className="object-cover"
+                />
+                {/* Light sweep across the phone screen (screen box measured on the image) */}
+                <div
+                  aria-hidden="true"
+                  className="absolute overflow-hidden"
+                  style={{
+                    left: "59.9%",
+                    top: "8%",
+                    width: "21.2%",
+                    height: "69.3%",
+                    borderRadius: "14% / 6.5%",
+                  }}
+                >
+                  <div className="absolute inset-y-0 left-0 w-1/2 animate-glare bg-linear-to-r from-white/0 via-white/25 to-white/0 motion-reduce:hidden" />
+                </div>
+              </div>
             </div>
           </Reveal>
         </div>

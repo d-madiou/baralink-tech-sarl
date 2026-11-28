@@ -111,6 +111,7 @@ async function Orbit() {
           return (
             <div
               key={ring.radius}
+              data-ring
               className={cn("absolute inset-0", spin[ring.direction])}
               style={{ animationDuration: `${ring.duration}s` }}
             >
@@ -134,6 +135,8 @@ async function Orbit() {
                   style={at(ring.radius, angle)}
                 >
                   <span
+                    data-ring
+                    data-node={slug}
                     className={cn(
                       "flex size-full flex-col items-center justify-center gap-1.5 rounded-full border border-midnight/8 bg-white px-2 text-center shadow-lg shadow-midnight/8",
                       counter,
@@ -158,7 +161,7 @@ async function Orbit() {
 export async function ServicesGrid() {
   const t = await getTranslations();
   return (
-    <section className="py-16 sm:py-20">
+    <section className="orbit-link py-16 sm:py-20">
       <div className="container-site">
         <SectionHeading
           align="center"
@@ -178,6 +181,7 @@ export async function ServicesGrid() {
               <li key={slug} className="sm:last:odd:col-span-2">
                 <Reveal delay={i * 0.05} className="h-full">
                   <Link
+                    data-card={slug}
                     href={`/services/${slug}`}
                     className="group flex h-full flex-col justify-between gap-5 rounded-xl border bg-card p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-navy/20 hover:shadow-[0_12px_40px_-16px_rgba(10,26,47,0.25)]"
                   >

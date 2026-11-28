@@ -230,3 +230,87 @@
     }
   }
 }
+
+/* ─── Entrance & ambient animations (all disabled with prefers-reduced-motion in components) ─── */
+@theme {
+  --animate-rise: rise 0.9s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-fade-up: fade-up 0.8s cubic-bezier(0.22, 1, 0.36, 1) both;
+  --animate-float: float 7s ease-in-out infinite;
+  --animate-glare: glare 7s ease-in-out infinite;
+
+  @keyframes rise {
+    from {
+      transform: translateY(110%);
+    }
+    to {
+      transform: translateY(0);
+    }
+  }
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(14px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  @keyframes float {
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+    50% {
+      transform: translateY(-9px);
+    }
+  }
+  @keyframes glare {
+    0%,
+    55% {
+      transform: translateX(-160%) skewX(-18deg);
+    }
+    85%,
+    100% {
+      transform: translateX(260%) skewX(-18deg);
+    }
+  }
+}
+
+/*
+ * Services section: hovering/focusing an offer card pauses the orbit and
+ * highlights the matching bubble. Selectors list the five offer slugs
+ * (keep in sync with serviceSlugs in lib/site.ts).
+ */
+@layer components {
+  /* !important: the animate-orbit utility's shorthand (utilities layer) would reset it */
+  .orbit-link:has([data-card]:is(:hover, :focus-visible)) [data-ring] {
+    animation-play-state: paused !important;
+  }
+  .orbit-link [data-node] {
+    transition:
+      scale 0.35s ease,
+      box-shadow 0.35s ease,
+      border-color 0.35s ease;
+  }
+  .orbit-link:has([data-card="ai-automation"]:is(:hover, :focus-visible))
+    [data-node="ai-automation"],
+  .orbit-link:has([data-card="software-development"]:is(:hover, :focus-visible))
+    [data-node="software-development"],
+  .orbit-link:has(
+      [data-card="business-digitalisation"]:is(:hover, :focus-visible)
+    )
+    [data-node="business-digitalisation"],
+  .orbit-link:has(
+      [data-card="data-business-intelligence"]:is(:hover, :focus-visible)
+    )
+    [data-node="data-business-intelligence"],
+  .orbit-link:has([data-card="hosting-maintenance"]:is(:hover, :focus-visible))
+    [data-node="hosting-maintenance"] {
+    scale: 1.14;
+    border-color: var(--brand-sky);
+    box-shadow:
+      0 0 0 6px color-mix(in srgb, var(--brand-sky) 20%, transparent),
+      0 14px 30px -10px color-mix(in srgb, var(--brand-sky) 60%, transparent);
+  }
+}
