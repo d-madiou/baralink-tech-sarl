@@ -1,0 +1,409 @@
+{
+  "meta": {
+    "siteTitle": "BaraLink Technologies SARL: digital engineering in Conakry",
+    "titleTemplate": "%s · BaraLink Tech",
+    "siteDescription": "BaraLink Technologies builds websites, mobile apps, AI solutions, data platforms and cloud infrastructure for organisations in Guinea and West Africa.",
+    "ogTagline": "Digital engineering · Conakry, Guinea"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "mainNav": "Main navigation",
+    "footerNav": "Footer links",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "home": "BaraLink Technologies, home",
+    "imagePlaceholder": "Visual coming soon"
+  },
+  "nav": {
+    "services": "Services",
+    "solutions": "Solutions",
+    "products": "Products",
+    "work": "Work",
+    "about": "About",
+    "careers": "Careers",
+    "insights": "Insights",
+    "contact": "Contact",
+    "cta": "Start a project",
+    "allServices": "All services",
+    "servicesMenuIntro": "From strategy to operations: teams that design, build and maintain your digital tools.",
+    "solutionsMenuIntro": "An approach suited to the size, constraints and ambitions of each organisation.",
+    "language": "Language",
+    "languages": {
+      "fr": "Français",
+      "en": "English"
+    }
+  },
+  "common": {
+    "learnMore": "Learn more",
+    "discover": "Discover",
+    "comingSoon": "Coming soon",
+    "comingSoonBody": "This page is being written. In the meantime, our team is happy to answer your questions.",
+    "contactUs": "Contact us",
+    "backHome": "Back to home",
+    "notFoundTitle": "Page not found",
+    "notFoundBody": "The page you are looking for does not exist or has moved."
+  },
+  "services": {
+    "items": {
+      "web-development": {
+        "title": "Web development",
+        "short": "Fast, secure websites, web apps and e-commerce that are easy to evolve.",
+        "description": "We build corporate websites, business portals and online stores designed for performance, search visibility and simple day-to-day administration.",
+        "d1": "Corporate and institutional websites",
+        "d2": "Web applications and business portals",
+        "d3": "E-commerce and online payments"
+      },
+      "mobile-apps": {
+        "title": "Mobile apps",
+        "short": "Reliable iOS and Android apps, from first mock-up to store release.",
+        "description": "We build mobile apps that keep working on unstable connections, publish them on the App Store and Google Play, and maintain them over time.",
+        "d1": "iOS and Android applications",
+        "d2": "Offline mode and synchronisation",
+        "d3": "Store release and monitoring"
+      },
+      "ai-integration": {
+        "title": "AI integration",
+        "short": "Assistants, automation and document processing, built into your existing systems.",
+        "description": "We identify the tasks where AI delivers a measurable gain, then integrate it into your tools with clear safeguards on quality, privacy and cost.",
+        "d1": "Assistants and conversational agents",
+        "d2": "Process automation",
+        "d3": "Document extraction and analysis"
+      },
+      "data-analytics": {
+        "title": "Data & analytics",
+        "short": "Dashboards, data engineering and reporting to decide on facts.",
+        "description": "We bring scattered data together, make it reliable and turn it into dashboards and reports that your teams actually use.",
+        "d1": "Dashboards and KPIs",
+        "d2": "Data pipelines and warehouses",
+        "d3": "Automated reporting"
+      },
+      "cloud-devops": {
+        "title": "Cloud & DevOps",
+        "short": "Hosting, migration, security and maintenance of reliable infrastructure.",
+        "description": "We set up secure, monitored infrastructure, automate deployments and handle maintenance so your services stay available.",
+        "d1": "Cloud hosting and migration",
+        "d2": "Security and backups",
+        "d3": "Monitoring and maintenance"
+      },
+      "design-consulting": {
+        "title": "UI/UX design & consulting",
+        "short": "Clear interfaces and strategic guidance for your digital projects.",
+        "description": "We clarify your needs, prioritise the work and design interfaces that are easy to use, tested with real users before development starts.",
+        "d1": "User research and prototyping",
+        "d2": "Interface design and design systems",
+        "d3": "Roadmaps and digital consulting"
+      }
+    }
+  },
+  "audiences": {
+    "items": {
+      "enterprises": {
+        "title": "Enterprises & institutions",
+        "short": "Robust, documented and secure systems that meet your governance requirements.",
+        "description": "Banks, operators, ministries and international organisations: we work alongside your internal teams, your approval processes and your security constraints."
+      },
+      "agencies": {
+        "title": "Agencies",
+        "short": "A white-label engineering team to deliver your clients' projects.",
+        "description": "Communication and consulting agencies: we handle development, integration and maintenance while you keep the client relationship."
+      },
+      "smes": {
+        "title": "SMEs",
+        "short": "Digital tools sized to your business and your budget.",
+        "description": "Website, online store, internal tools or dashboards: we move step by step, with a clear scope and a controlled cost."
+      },
+      "individuals": {
+        "title": "Entrepreneurs & individuals",
+        "short": "Straightforward support to launch your digital project.",
+        "description": "Founders, freelancers, members of the diaspora: we help you go from idea to a live product, and explain every choice along the way."
+      }
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Digital engineering, AI and data in Conakry",
+      "description": "Web and mobile development, AI integration, data, cloud and design: BaraLink Technologies supports organisations in Guinea and West Africa."
+    },
+    "hero": {
+      "eyebrow": "Technology · Conakry, Guinea",
+      "title": "Solid digital solutions for organisations that move forward.",
+      "subtitle": "BaraLink Technologies designs, builds and maintains websites, apps, AI solutions and data platforms for businesses, institutions and entrepreneurs across West Africa.",
+      "ctaPrimary": "Explore our services",
+      "ctaSecondary": "Start a project",
+      "cardTitle": "Our approach",
+      "proof1Title": "A clear scope from day one",
+      "proof1Body": "Goals, deliverables, timeline and budget are written down and agreed before any development starts.",
+      "proof2Title": "International engineering standards",
+      "proof2Body": "Code review, testing, documentation and security built into every delivery.",
+      "proof3Title": "A team on the ground",
+      "proof3Body": "Based in Conakry, available in French and English, from scoping to support."
+    },
+    "trust": {
+      "label": "What we bring",
+      "local": "Team based in Conakry",
+      "standards": "International standards",
+      "bilingual": "French and English",
+      "endToEnd": "From scoping to maintenance",
+      "region": "Guinea and West Africa"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Six areas of expertise, one team",
+      "subtitle": "We cover the full digital lifecycle, so your projects move forward without juggling multiple vendors."
+    },
+    "audiences": {
+      "eyebrow": "Who we serve",
+      "title": "An approach suited to each organisation",
+      "subtitle": "The standard stays the same; the method adapts to your size and constraints."
+    },
+    "process": {
+      "eyebrow": "Method",
+      "title": "How we work",
+      "subtitle": "Five simple steps, with a sign-off at each stage.",
+      "steps": {
+        "discover": {
+          "title": "Discover",
+          "body": "Workshops with your teams to pin down goals, users and constraints."
+        },
+        "design": {
+          "title": "Design",
+          "body": "Architecture, mock-ups and a delivery plan, agreed with you before coding."
+        },
+        "build": {
+          "title": "Build",
+          "body": "Development in short iterations, with regular demos."
+        },
+        "launch": {
+          "title": "Launch",
+          "body": "Testing, go-live, training for your teams and a documented handover."
+        },
+        "support": {
+          "title": "Support",
+          "body": "Maintenance, monitoring and improvements under an agreed service level."
+        }
+      }
+    },
+    "product": {
+      "eyebrow": "Our products",
+      "title": "BaraLink, the app that connects clients with local workers",
+      "body": "We also build our own products. BaraLink, the first, helps people quickly find a trusted craftsperson or service provider nearby, and helps independent workers grow their business.",
+      "point1": "Find providers by trade and by neighbourhood",
+      "point2": "Profiles, reviews and direct messaging in the app",
+      "point3": "Coming soon on iOS",
+      "cta": "Discover the app",
+      "badgeSoon": "Soon",
+      "badgeTop": "Coming soon on the",
+      "badgeStore": "App Store"
+    },
+    "why": {
+      "eyebrow": "Why BaraLink Tech",
+      "title": "A technical partner you can rely on",
+      "items": {
+        "clarity": {
+          "title": "Transparency",
+          "body": "Detailed quotes, regular updates and documented decisions. You always know where your project stands."
+        },
+        "quality": {
+          "title": "Engineering rigour",
+          "body": "Recognised engineering practices: code review, automated testing, security and performance by design."
+        },
+        "context": {
+          "title": "Local insight",
+          "body": "Solutions designed for local realities: connectivity, mobile payments, usage patterns and languages."
+        },
+        "ownership": {
+          "title": "You own it",
+          "body": "Source code, data and access belong to you. We hand over the documentation so you stay independent."
+        }
+      }
+    },
+    "cta": {
+      "title": "Let's talk about your project",
+      "body": "Tell us what you need. We will come back with focused questions and a first proposal for how to approach it.",
+      "button": "Start a project",
+      "secondary": "Explore our services"
+    }
+  },
+  "servicesPage": {
+    "meta": {
+      "title": "Services",
+      "description": "Web development, mobile apps, AI integration, data, cloud and DevOps, UI/UX design and consulting: explore BaraLink Technologies' services."
+    },
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Designing, building and running your digital tools",
+      "subtitle": "Six complementary areas of expertise in one team, so there are fewer hand-offs and less lost information."
+    },
+    "deliverables": "What we deliver",
+    "engagement": {
+      "eyebrow": "Engagement models",
+      "title": "Three ways to work together",
+      "project": {
+        "title": "Fixed-scope project",
+        "body": "Scope, timeline and price agreed upfront. Ideal for a website, an app or a specific tool."
+      },
+      "team": {
+        "title": "Dedicated team",
+        "body": "Developers and designers who join your organisation for the long run, under your direction."
+      },
+      "support": {
+        "title": "Maintenance & support",
+        "body": "A service agreement covering monitoring, security updates and regular improvements."
+      }
+    }
+  },
+  "serviceDetail": {
+    "metaSuffix": "A BaraLink Technologies service in Conakry."
+  },
+  "solutions": {
+    "eyebrow": "Solutions"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Products",
+      "description": "BaraLink Technologies builds its own digital products, including the BaraLink app that connects clients with local workers."
+    },
+    "hero": {
+      "eyebrow": "Products",
+      "title": "Products designed for how people live here",
+      "subtitle": "Alongside client work, we build our own applications. They let us test our methods in the field."
+    },
+    "mockupAlt": "Preview of the BaraLink app on a phone"
+  },
+  "workPage": {
+    "meta": {
+      "title": "Work",
+      "description": "Case studies and projects delivered by BaraLink Technologies."
+    },
+    "hero": {
+      "eyebrow": "Work",
+      "title": "Our case studies",
+      "subtitle": "We will publish our projects here in detail, with our clients' approval."
+    },
+    "emptyTitle": "Our first case studies are on their way",
+    "emptyBody": "We are just getting started. Projects will appear here once they are delivered and our clients have approved their publication."
+  },
+  "aboutPage": {
+    "meta": {
+      "title": "About",
+      "description": "BaraLink Technologies SARL is a technology company based in Conakry, Guinea."
+    },
+    "hero": {
+      "eyebrow": "About",
+      "title": "A Guinean technology company with international standards",
+      "subtitle": "BaraLink Technologies SARL is based in Conakry. We help organisations across West Africa design and run reliable digital tools."
+    }
+  },
+  "careersPage": {
+    "meta": {
+      "title": "Careers",
+      "description": "Join BaraLink Technologies in Conakry: development, data, AI, cloud and design."
+    },
+    "hero": {
+      "eyebrow": "Careers",
+      "title": "Let's build West Africa's digital future together",
+      "subtitle": "We are looking for rigorous, curious people. Openings will be posted here."
+    }
+  },
+  "insightsPage": {
+    "meta": {
+      "title": "Insights",
+      "description": "Articles and analysis from BaraLink Technologies on digital, AI, data and cloud."
+    },
+    "hero": {
+      "eyebrow": "Insights",
+      "title": "Analysis and lessons learned",
+      "subtitle": "Practical articles on digital, AI and data, written by our team."
+    }
+  },
+  "legal": {
+    "eyebrow": "Legal information",
+    "legal-notice": {
+      "title": "Legal notice",
+      "description": "Legal notice for the BaraLink Technologies SARL website."
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "description": "How BaraLink Technologies collects, uses and protects your personal data."
+    },
+    "cookies": {
+      "title": "Cookie policy",
+      "description": "The cookies used on the BaraLink Technologies website and how to manage them."
+    },
+    "draft": "This document is being drafted and will be published before the site launches."
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contact",
+      "description": "Tell BaraLink Technologies about your project. Our team in Conakry replies in French or English."
+    },
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Let's start your project",
+      "subtitle": "A few details are enough to begin. We will reply with focused questions and a proposed approach."
+    },
+    "info": {
+      "title": "Contact details",
+      "email": "Email",
+      "phone": "Phone",
+      "address": "Address",
+      "hours": "Hours",
+      "hoursValue": "Monday to Friday, 9 am – 6 pm (GMT)",
+      "next": "What happens next",
+      "step1": "We review your request and get back to you promptly.",
+      "step2": "A first conversation helps us clarify your needs.",
+      "step3": "You receive a written proposal: approach, timeline and budget."
+    },
+    "form": {
+      "title": "Your project",
+      "required": "Required fields",
+      "name": "Full name",
+      "company": "Organisation",
+      "companyHint": "Optional",
+      "email": "Work email",
+      "phone": "Phone",
+      "phoneHint": "Optional",
+      "service": "Service",
+      "servicePlaceholder": "Choose a service",
+      "serviceOther": "Other / not sure yet",
+      "budget": "Indicative budget",
+      "budgetPlaceholder": "Choose a range",
+      "budgets": {
+        "lt10": "Under USD 10,000",
+        "10to25": "USD 10,000 – 25,000",
+        "25to50": "USD 25,000 – 50,000",
+        "50to100": "USD 50,000 – 100,000",
+        "gt100": "Over USD 100,000",
+        "unknown": "To be defined together"
+      },
+      "message": "What you need",
+      "messagePlaceholder": "Context, goals, timeline, known constraints…",
+      "consent": "I agree that BaraLink Technologies may use this information to respond to my request, in line with the privacy policy.",
+      "privacyLink": "Read the privacy policy",
+      "submit": "Send request",
+      "submitting": "Sending…",
+      "errorGeneric": "Your request could not be sent. Please check the form or email us directly.",
+      "successTitle": "Thank you, your request has been sent.",
+      "successBody": "We will get back to you shortly at the address you provided.",
+      "successAgain": "Send another request"
+    },
+    "errors": {
+      "nameRequired": "Please enter your name.",
+      "emailInvalid": "Please enter a valid email address.",
+      "phoneInvalid": "Please enter a valid phone number.",
+      "serviceRequired": "Please choose a service.",
+      "budgetRequired": "Please choose a budget range.",
+      "messageMin": "Please describe your needs in at least 20 characters.",
+      "messageMax": "Your message is too long (2,000 characters maximum).",
+      "consentRequired": "We need your consent to be able to reply."
+    }
+  },
+  "footer": {
+    "pitch": "A technology company based in Conakry. We design, build and maintain digital solutions for organisations across West Africa.",
+    "company": "Company",
+    "contact": "Contact",
+    "legalTitle": "Legal",
+    "social": "Social media",
+    "rights": "All rights reserved."
+  }
+}

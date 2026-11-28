@@ -1,0 +1,409 @@
+{
+  "meta": {
+    "siteTitle": "BaraLink Technologies SARL : ingénierie numérique à Conakry",
+    "titleTemplate": "%s · BaraLink Tech",
+    "siteDescription": "BaraLink Technologies conçoit des sites, applications mobiles, solutions d'IA, plateformes de données et infrastructures cloud pour les organisations de Guinée et d'Afrique de l'Ouest.",
+    "ogTagline": "Ingénierie numérique · Conakry, Guinée"
+  },
+  "a11y": {
+    "skipToContent": "Aller au contenu principal",
+    "mainNav": "Navigation principale",
+    "footerNav": "Liens du pied de page",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu",
+    "home": "BaraLink Technologies, accueil",
+    "imagePlaceholder": "Visuel à venir"
+  },
+  "nav": {
+    "services": "Services",
+    "solutions": "Solutions",
+    "products": "Produits",
+    "work": "Réalisations",
+    "about": "À propos",
+    "careers": "Carrières",
+    "insights": "Ressources",
+    "contact": "Contact",
+    "cta": "Démarrer un projet",
+    "allServices": "Tous nos services",
+    "servicesMenuIntro": "De la stratégie à l'exploitation : des équipes qui conçoivent, construisent et maintiennent vos outils numériques.",
+    "solutionsMenuIntro": "Une approche adaptée à la taille, aux contraintes et aux ambitions de chaque organisation.",
+    "language": "Langue",
+    "languages": {
+      "fr": "Français",
+      "en": "English"
+    }
+  },
+  "common": {
+    "learnMore": "En savoir plus",
+    "discover": "Découvrir",
+    "comingSoon": "Bientôt disponible",
+    "comingSoonBody": "Cette page est en cours de rédaction. En attendant, notre équipe répond à toutes vos questions.",
+    "contactUs": "Nous contacter",
+    "backHome": "Retour à l'accueil",
+    "notFoundTitle": "Page introuvable",
+    "notFoundBody": "La page que vous cherchez n'existe pas ou a été déplacée."
+  },
+  "services": {
+    "items": {
+      "web-development": {
+        "title": "Développement web",
+        "short": "Sites, applications web et e-commerce rapides, sécurisés et faciles à faire évoluer.",
+        "description": "Nous concevons des sites institutionnels, des portails métiers et des boutiques en ligne pensés pour la performance, le référencement et une administration simple au quotidien.",
+        "d1": "Sites vitrines et institutionnels",
+        "d2": "Applications web et portails métiers",
+        "d3": "E-commerce et paiements en ligne"
+      },
+      "mobile-apps": {
+        "title": "Applications mobiles",
+        "short": "Applications iOS et Android fiables, de la maquette à la publication sur les stores.",
+        "description": "Nous développons des applications mobiles qui fonctionnent bien même avec une connexion instable, publiées sur l'App Store et Google Play et maintenues dans la durée.",
+        "d1": "Applications iOS et Android",
+        "d2": "Mode hors ligne et synchronisation",
+        "d3": "Publication et suivi sur les stores"
+      },
+      "ai-integration": {
+        "title": "Intégration de l'IA",
+        "short": "Assistants, automatisation et traitement de documents, intégrés à vos systèmes existants.",
+        "description": "Nous identifions les tâches où l'IA apporte un gain mesurable, puis nous l'intégrons à vos outils avec des garde-fous clairs sur la qualité, la confidentialité et les coûts.",
+        "d1": "Assistants et agents conversationnels",
+        "d2": "Automatisation des processus",
+        "d3": "Extraction et analyse de documents"
+      },
+      "data-analytics": {
+        "title": "Données et analyse",
+        "short": "Tableaux de bord, ingénierie des données et reporting pour décider sur des faits.",
+        "description": "Nous rassemblons vos données dispersées, fiabilisons leur qualité et les rendons lisibles grâce à des tableaux de bord et des rapports utilisés par vos équipes.",
+        "d1": "Tableaux de bord et indicateurs",
+        "d2": "Pipelines et entrepôts de données",
+        "d3": "Reporting automatisé"
+      },
+      "cloud-devops": {
+        "title": "Cloud et DevOps",
+        "short": "Hébergement, migration, sécurité et maintenance d'infrastructures fiables.",
+        "description": "Nous mettons en place des infrastructures sécurisées et surveillées, automatisons les déploiements et assurons la maintenance pour que vos services restent disponibles.",
+        "d1": "Hébergement et migration cloud",
+        "d2": "Sécurité et sauvegardes",
+        "d3": "Supervision et maintenance"
+      },
+      "design-consulting": {
+        "title": "Design UI/UX et conseil",
+        "short": "Interfaces claires et accompagnement stratégique pour vos projets numériques.",
+        "description": "Nous clarifions vos besoins, priorisons les chantiers et concevons des interfaces simples à utiliser, testées avec de vrais utilisateurs avant le développement.",
+        "d1": "Recherche utilisateur et prototypage",
+        "d2": "Design d'interfaces et systèmes de design",
+        "d3": "Feuille de route et conseil numérique"
+      }
+    }
+  },
+  "audiences": {
+    "items": {
+      "enterprises": {
+        "title": "Grandes entreprises et institutions",
+        "short": "Des systèmes robustes, documentés et sécurisés, conformes à vos exigences de gouvernance.",
+        "description": "Banques, opérateurs, ministères et organisations internationales : nous travaillons avec vos équipes internes, vos processus de validation et vos contraintes de sécurité."
+      },
+      "agencies": {
+        "title": "Agences",
+        "short": "Une équipe technique en marque blanche pour livrer les projets de vos clients.",
+        "description": "Agences de communication et de conseil : nous prenons en charge le développement, l'intégration et la maintenance pendant que vous gardez la relation client."
+      },
+      "smes": {
+        "title": "PME",
+        "short": "Des outils numériques à la mesure de votre activité et de votre budget.",
+        "description": "Site, boutique en ligne, gestion interne ou tableau de bord : nous avançons par étapes, avec un périmètre clair et un coût maîtrisé."
+      },
+      "individuals": {
+        "title": "Entrepreneurs et particuliers",
+        "short": "Un accompagnement simple pour lancer votre projet numérique.",
+        "description": "Porteurs de projet, indépendants, membres de la diaspora : nous vous aidons à passer de l'idée à un produit en ligne, en vous expliquant chaque choix."
+      }
+    }
+  },
+  "home": {
+    "meta": {
+      "title": "Ingénierie numérique, IA et données à Conakry",
+      "description": "Développement web et mobile, intégration de l'IA, données, cloud et design : BaraLink Technologies accompagne les organisations de Guinée et d'Afrique de l'Ouest."
+    },
+    "hero": {
+      "eyebrow": "Technologie · Conakry, Guinée",
+      "title": "Des solutions numériques solides pour les organisations qui avancent.",
+      "subtitle": "BaraLink Technologies conçoit, développe et maintient des sites, des applications, des solutions d'IA et des plateformes de données pour les entreprises, les institutions et les entrepreneurs d'Afrique de l'Ouest.",
+      "ctaPrimary": "Voir nos services",
+      "ctaSecondary": "Démarrer un projet",
+      "cardTitle": "Notre approche",
+      "proof1Title": "Un périmètre clair dès le départ",
+      "proof1Body": "Objectifs, livrables, calendrier et budget sont écrits et validés avant le premier développement.",
+      "proof2Title": "Des standards d'ingénierie internationaux",
+      "proof2Body": "Code revu, tests, documentation et sécurité intégrés à chaque livraison.",
+      "proof3Title": "Un interlocuteur sur place",
+      "proof3Body": "Une équipe à Conakry, joignable en français et en anglais, du cadrage au support."
+    },
+    "trust": {
+      "label": "Ce que nous apportons",
+      "local": "Équipe basée à Conakry",
+      "standards": "Standards internationaux",
+      "bilingual": "Français et anglais",
+      "endToEnd": "Du cadrage à la maintenance",
+      "region": "Guinée et Afrique de l'Ouest"
+    },
+    "services": {
+      "eyebrow": "Services",
+      "title": "Six expertises, une seule équipe",
+      "subtitle": "Nous couvrons l'ensemble du cycle numérique, pour que vos projets avancent sans multiplier les prestataires."
+    },
+    "audiences": {
+      "eyebrow": "Pour qui",
+      "title": "Une approche adaptée à chaque organisation",
+      "subtitle": "Le niveau d'exigence reste le même ; la méthode s'ajuste à votre taille et à vos contraintes."
+    },
+    "process": {
+      "eyebrow": "Méthode",
+      "title": "Comment nous travaillons",
+      "subtitle": "Cinq étapes simples, avec un point de validation à chaque passage.",
+      "steps": {
+        "discover": {
+          "title": "Comprendre",
+          "body": "Ateliers avec vos équipes pour cerner les objectifs, les utilisateurs et les contraintes."
+        },
+        "design": {
+          "title": "Concevoir",
+          "body": "Architecture, maquettes et plan de livraison, validés avec vous avant de coder."
+        },
+        "build": {
+          "title": "Construire",
+          "body": "Développement par itérations courtes, avec des démonstrations régulières."
+        },
+        "launch": {
+          "title": "Lancer",
+          "body": "Tests, mise en production, formation de vos équipes et passation documentée."
+        },
+        "support": {
+          "title": "Accompagner",
+          "body": "Maintenance, supervision et évolutions selon un niveau de service convenu."
+        }
+      }
+    },
+    "product": {
+      "eyebrow": "Nos produits",
+      "title": "BaraLink, l'application qui relie clients et prestataires locaux",
+      "body": "Nous construisons aussi nos propres produits. BaraLink, le premier, permet de trouver rapidement un artisan ou un prestataire de confiance près de chez soi, et aide les travailleurs indépendants à développer leur activité.",
+      "point1": "Recherche de prestataires par métier et par quartier",
+      "point2": "Profils, avis et échanges directs dans l'application",
+      "point3": "Bientôt disponible sur iOS",
+      "cta": "Découvrir l'application",
+      "badgeSoon": "Bientôt",
+      "badgeTop": "Bientôt sur",
+      "badgeStore": "l'App Store"
+    },
+    "why": {
+      "eyebrow": "Pourquoi BaraLink Tech",
+      "title": "Un partenaire technique sur lequel compter",
+      "items": {
+        "clarity": {
+          "title": "Transparence",
+          "body": "Des devis détaillés, un suivi régulier et des décisions documentées. Vous savez toujours où en est votre projet."
+        },
+        "quality": {
+          "title": "Exigence technique",
+          "body": "Des pratiques d'ingénierie reconnues : revue de code, tests automatisés, sécurité et performance dès la conception."
+        },
+        "context": {
+          "title": "Connaissance du terrain",
+          "body": "Des solutions pensées pour les réalités locales : connectivité, paiements mobiles, usages et langues."
+        },
+        "ownership": {
+          "title": "Vous restez propriétaire",
+          "body": "Code source, données et accès vous appartiennent. Nous livrons la documentation pour que vous restiez autonome."
+        }
+      }
+    },
+    "cta": {
+      "title": "Parlons de votre projet",
+      "body": "Décrivez-nous votre besoin. Nous revenons vers vous avec des questions précises et une première proposition de démarche.",
+      "button": "Démarrer un projet",
+      "secondary": "Voir nos services"
+    }
+  },
+  "servicesPage": {
+    "meta": {
+      "title": "Services",
+      "description": "Développement web, applications mobiles, intégration de l'IA, données, cloud et DevOps, design UI/UX et conseil : découvrez les services de BaraLink Technologies."
+    },
+    "hero": {
+      "eyebrow": "Services",
+      "title": "Concevoir, construire et faire fonctionner vos outils numériques",
+      "subtitle": "Six domaines d'expertise complémentaires, réunis dans une même équipe pour réduire les intermédiaires et les pertes d'information."
+    },
+    "deliverables": "Ce que nous livrons",
+    "engagement": {
+      "eyebrow": "Modes d'engagement",
+      "title": "Trois façons de travailler ensemble",
+      "project": {
+        "title": "Projet au forfait",
+        "body": "Un périmètre, un calendrier et un prix définis à l'avance. Idéal pour un site, une application ou un outil précis."
+      },
+      "team": {
+        "title": "Équipe dédiée",
+        "body": "Des développeurs et designers qui rejoignent votre organisation sur la durée, sous votre pilotage."
+      },
+      "support": {
+        "title": "Maintenance et support",
+        "body": "Un contrat de service pour la supervision, les mises à jour de sécurité et les évolutions régulières."
+      }
+    }
+  },
+  "serviceDetail": {
+    "metaSuffix": "Service de BaraLink Technologies à Conakry."
+  },
+  "solutions": {
+    "eyebrow": "Solutions"
+  },
+  "productsPage": {
+    "meta": {
+      "title": "Produits",
+      "description": "BaraLink Technologies développe ses propres produits numériques, dont l'application BaraLink qui relie clients et prestataires locaux."
+    },
+    "hero": {
+      "eyebrow": "Produits",
+      "title": "Des produits conçus pour les usages d'ici",
+      "subtitle": "En parallèle de nos projets clients, nous développons nos propres applications. Elles nous permettent d'éprouver nos méthodes sur le terrain."
+    },
+    "mockupAlt": "Aperçu de l'application BaraLink sur un téléphone"
+  },
+  "workPage": {
+    "meta": {
+      "title": "Réalisations",
+      "description": "Études de cas et projets réalisés par BaraLink Technologies."
+    },
+    "hero": {
+      "eyebrow": "Réalisations",
+      "title": "Nos études de cas",
+      "subtitle": "Nous publierons ici le détail de nos projets, avec l'accord de nos clients."
+    },
+    "emptyTitle": "Les premières études de cas arrivent",
+    "emptyBody": "Nous démarrons notre activité. Les projets seront présentés ici dès qu'ils seront livrés et que nos clients auront validé leur publication."
+  },
+  "aboutPage": {
+    "meta": {
+      "title": "À propos",
+      "description": "BaraLink Technologies SARL est une entreprise technologique basée à Conakry, en Guinée."
+    },
+    "hero": {
+      "eyebrow": "À propos",
+      "title": "Une entreprise technologique guinéenne, aux standards internationaux",
+      "subtitle": "BaraLink Technologies SARL est basée à Conakry. Nous aidons les organisations d'Afrique de l'Ouest à concevoir et exploiter des outils numériques fiables."
+    }
+  },
+  "careersPage": {
+    "meta": {
+      "title": "Carrières",
+      "description": "Rejoignez BaraLink Technologies à Conakry : développement, données, IA, cloud et design."
+    },
+    "hero": {
+      "eyebrow": "Carrières",
+      "title": "Construisons ensemble le numérique en Afrique de l'Ouest",
+      "subtitle": "Nous recherchons des profils rigoureux et curieux. Les offres seront publiées ici."
+    }
+  },
+  "insightsPage": {
+    "meta": {
+      "title": "Ressources",
+      "description": "Articles et analyses de BaraLink Technologies sur le numérique, l'IA, les données et le cloud."
+    },
+    "hero": {
+      "eyebrow": "Ressources",
+      "title": "Analyses et retours d'expérience",
+      "subtitle": "Des articles pratiques sur le numérique, l'IA et les données, rédigés par notre équipe."
+    }
+  },
+  "legal": {
+    "eyebrow": "Informations légales",
+    "legal-notice": {
+      "title": "Mentions légales",
+      "description": "Mentions légales du site de BaraLink Technologies SARL."
+    },
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "description": "Comment BaraLink Technologies collecte, utilise et protège vos données personnelles."
+    },
+    "cookies": {
+      "title": "Politique de cookies",
+      "description": "Les cookies utilisés sur le site de BaraLink Technologies et comment les gérer."
+    },
+    "draft": "Ce document est en cours de rédaction et sera publié avant le lancement du site."
+  },
+  "contactPage": {
+    "meta": {
+      "title": "Contact",
+      "description": "Présentez votre projet à BaraLink Technologies. Notre équipe à Conakry vous répond en français ou en anglais."
+    },
+    "hero": {
+      "eyebrow": "Contact",
+      "title": "Démarrons votre projet",
+      "subtitle": "Quelques informations suffisent pour commencer. Nous vous répondons avec des questions précises et une proposition de démarche."
+    },
+    "info": {
+      "title": "Nos coordonnées",
+      "email": "E-mail",
+      "phone": "Téléphone",
+      "address": "Adresse",
+      "hours": "Horaires",
+      "hoursValue": "Du lundi au vendredi, 9 h – 18 h (GMT)",
+      "next": "Ce qui se passe ensuite",
+      "step1": "Nous étudions votre demande et revenons vers vous rapidement.",
+      "step2": "Un premier échange permet de préciser vos besoins.",
+      "step3": "Vous recevez une proposition écrite : démarche, calendrier et budget."
+    },
+    "form": {
+      "title": "Votre projet",
+      "required": "Champs obligatoires",
+      "name": "Nom complet",
+      "company": "Organisation",
+      "companyHint": "Facultatif",
+      "email": "E-mail professionnel",
+      "phone": "Téléphone",
+      "phoneHint": "Facultatif",
+      "service": "Service concerné",
+      "servicePlaceholder": "Choisissez un service",
+      "serviceOther": "Autre / je ne sais pas encore",
+      "budget": "Budget indicatif",
+      "budgetPlaceholder": "Choisissez une fourchette",
+      "budgets": {
+        "lt10": "Moins de 10 000 USD",
+        "10to25": "10 000 – 25 000 USD",
+        "25to50": "25 000 – 50 000 USD",
+        "50to100": "50 000 – 100 000 USD",
+        "gt100": "Plus de 100 000 USD",
+        "unknown": "À définir ensemble"
+      },
+      "message": "Votre besoin",
+      "messagePlaceholder": "Contexte, objectifs, délais, contraintes connues…",
+      "consent": "J'accepte que BaraLink Technologies utilise ces informations pour répondre à ma demande, conformément à la politique de confidentialité.",
+      "privacyLink": "Lire la politique de confidentialité",
+      "submit": "Envoyer la demande",
+      "submitting": "Envoi en cours…",
+      "errorGeneric": "L'envoi n'a pas abouti. Vérifiez le formulaire ou écrivez-nous directement par e-mail.",
+      "successTitle": "Merci, votre demande a bien été envoyée.",
+      "successBody": "Nous revenons vers vous rapidement à l'adresse indiquée.",
+      "successAgain": "Envoyer une autre demande"
+    },
+    "errors": {
+      "nameRequired": "Indiquez votre nom.",
+      "emailInvalid": "Indiquez une adresse e-mail valide.",
+      "phoneInvalid": "Indiquez un numéro de téléphone valide.",
+      "serviceRequired": "Choisissez un service.",
+      "budgetRequired": "Choisissez une fourchette de budget.",
+      "messageMin": "Décrivez votre besoin en au moins 20 caractères.",
+      "messageMax": "Votre message est trop long (2 000 caractères maximum).",
+      "consentRequired": "Votre accord est nécessaire pour que nous puissions vous répondre."
+    }
+  },
+  "footer": {
+    "pitch": "Entreprise technologique basée à Conakry. Nous concevons, développons et maintenons des solutions numériques pour les organisations d'Afrique de l'Ouest.",
+    "company": "Entreprise",
+    "contact": "Contact",
+    "legalTitle": "Légal",
+    "social": "Réseaux sociaux",
+    "rights": "Tous droits réservés."
+  }
+}

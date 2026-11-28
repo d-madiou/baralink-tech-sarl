@@ -1,0 +1,160 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+/*
+ * Dark sections opt in with the `dark` class on any wrapper element.
+ * shadcn's `dark:` variants then apply inside that subtree only.
+ */
+@custom-variant dark (&:is(.dark *, .dark));
+
+/* ─── Brand palette: the only raw colours used in the project ─── */
+:root {
+  --brand-navy: #0a1a2f;
+  --brand-midnight: #10284a;
+  --brand-sky: #3da5f4;
+  --brand-cyan: #7fd3ff;
+  --brand-gold: #f2b33d;
+  --brand-white: #ffffff;
+  --brand-grey: #a9b6c8;
+  --brand-mist: #f5f8fc;
+
+  --radius: 0.75rem;
+
+  /* Light sections (default) */
+  --background: var(--brand-mist);
+  --foreground: var(--brand-navy);
+  --card: var(--brand-white);
+  --card-foreground: var(--brand-navy);
+  --popover: var(--brand-white);
+  --popover-foreground: var(--brand-navy);
+  --primary: var(--brand-sky);
+  --primary-foreground: var(--brand-navy); /* navy on sky = 6.7:1 (AA) */
+  --secondary: color-mix(in srgb, var(--brand-midnight) 6%, var(--brand-white));
+  --secondary-foreground: var(--brand-navy);
+  /* muted text: navy tint ≈ #4b5d77, ≥ 6:1 on mist and white (AA) */
+  --muted: color-mix(in srgb, var(--brand-midnight) 5%, var(--brand-mist));
+  --muted-foreground: color-mix(
+    in srgb,
+    var(--brand-midnight) 75%,
+    var(--brand-mist)
+  );
+  --accent: color-mix(in srgb, var(--brand-sky) 12%, var(--brand-white));
+  --accent-foreground: var(--brand-navy);
+  --destructive: #c62828; /* functional error colour (form validation only) */
+  --border: color-mix(in srgb, var(--brand-midnight) 12%, var(--brand-white));
+  --input: color-mix(in srgb, var(--brand-midnight) 22%, var(--brand-white));
+  --ring: var(--brand-sky);
+  --highlight: var(--brand-midnight);
+  --gold: var(--brand-gold);
+}
+
+/* Dark sections */
+.dark {
+  --background: var(--brand-navy);
+  --foreground: var(--brand-white);
+  --card: color-mix(in srgb, var(--brand-midnight) 55%, transparent);
+  --card-foreground: var(--brand-white);
+  --popover: var(--brand-midnight);
+  --popover-foreground: var(--brand-white);
+  --primary: var(--brand-sky);
+  --primary-foreground: var(--brand-navy);
+  --secondary: var(--brand-midnight);
+  --secondary-foreground: var(--brand-white);
+  --muted: var(--brand-midnight);
+  --muted-foreground: var(--brand-grey); /* grey on navy = 8.5:1 (AA) */
+  --accent: color-mix(in srgb, var(--brand-sky) 14%, var(--brand-midnight));
+  --accent-foreground: var(--brand-white);
+  --destructive: #ff8a80;
+  --border: color-mix(in srgb, var(--brand-white) 10%, transparent);
+  --input: color-mix(in srgb, var(--brand-white) 18%, transparent);
+  --ring: var(--brand-sky);
+  --highlight: var(--brand-cyan);
+  --gold: var(--brand-gold);
+}
+
+@theme inline {
+  --color-navy: var(--brand-navy);
+  --color-midnight: var(--brand-midnight);
+  --color-sky: var(--brand-sky);
+  --color-cyan: var(--brand-cyan);
+  --color-gold: var(--brand-gold);
+  --color-grey: var(--brand-grey);
+  --color-mist: var(--brand-mist);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-highlight: var(--highlight);
+
+  --font-sans: var(--font-body);
+  --font-heading: var(--font-display);
+
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    @apply bg-background font-sans text-foreground antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-heading tracking-tight text-balance;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-ring;
+  }
+}
+
+/* ─── Shared utilities ─── */
+@utility container-site {
+  @apply mx-auto w-full max-w-7xl px-5 sm:px-8 lg:px-10;
+}
+
+@utility section-y {
+  @apply py-20 sm:py-24 lg:py-28;
+}
+
+/* Glassy dark card */
+@utility glass {
+  background: color-mix(in srgb, var(--brand-midnight) 45%, transparent);
+  border: 1px solid color-mix(in srgb, var(--brand-white) 10%, transparent);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+}
+
+@utility eyebrow {
+  @apply font-heading text-xs font-semibold tracking-[0.18em] uppercase;
+}
