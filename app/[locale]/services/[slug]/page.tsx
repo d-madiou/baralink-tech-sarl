@@ -2,11 +2,18 @@ import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { ServiceIcon } from "@/components/brand/ServiceIcon";
+import { Reveal } from "@/components/motion/Reveal";
 import { ComingSoon } from "@/components/sections/ComingSoon";
 import { PageHero } from "@/components/sections/PageHero";
 import { routing } from "@/i18n/routing";
 import { pageMetadata } from "@/lib/seo";
-import { serviceImages, serviceSlugs, type ServiceSlug } from "@/lib/site";
+import {
+  serviceCapabilities,
+  serviceImages,
+  serviceSlugs,
+  type ServiceSlug,
+} from "@/lib/site";
 
 type Props = { params: Promise<{ locale: string; slug: string }> };
 
@@ -50,6 +57,25 @@ export default async function ServicePage({ params }: Props) {
         subtitle={t(`services.items.${slug}.description`)}
         image={serviceImages[slug]}
       />
+      <section className="bg-background section-y">
+        <div className="container-site">
+          <h2 className="text-2xl font-semibold sm:text-3xl">
+            {t("serviceDetail.capabilitiesTitle")}
+          </h2>
+          <ul className="mt-10 grid grid-cols-2 gap-x-6 gap-y-10 lg:grid-cols-4">
+            {serviceCapabilities[slug].map((icon, i) => (
+              <li key={icon}>
+                <Reveal delay={i * 0.05}>
+                  <ServiceIcon name={icon} className="size-14" />
+                  <p className="mt-4 font-heading font-semibold">
+                    {t(`capabilities.${icon}`)}
+                  </p>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
       <ComingSoon />
     </>
   );

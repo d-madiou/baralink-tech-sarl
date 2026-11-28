@@ -1,6 +1,7 @@
 import { ArrowRight } from "lucide-react";
 import Image from "next/image";
 import { getTranslations } from "next-intl/server";
+import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { Reveal } from "@/components/motion/Reveal";
 import { Link } from "@/i18n/navigation";
 import { audienceImages, audienceSlugs } from "@/lib/site";
@@ -34,6 +35,7 @@ export async function AudienceGrid() {
                     />
                   </div>
                   <div className="flex flex-1 flex-col p-6">
+                    <ServiceIcon name={slug} className="mb-4 size-11" />
                     <h3 className="text-lg font-semibold">
                       {t(`audiences.items.${slug}.title`)}
                     </h3>

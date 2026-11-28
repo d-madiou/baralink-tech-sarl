@@ -247,7 +247,8 @@
     }
   },
   "serviceDetail": {
-    "metaSuffix": "A BaraLink Technologies service in Conakry."
+    "metaSuffix": "A BaraLink Technologies service in Conakry.",
+    "capabilitiesTitle": "What we put in place"
   },
   "solutions": {
     "eyebrow": "Solutions"
@@ -286,6 +287,12 @@
       "eyebrow": "About",
       "title": "A Guinean technology company with international standards",
       "subtitle": "BaraLink Technologies SARL is based in Conakry. We help organisations across West Africa design and run reliable digital tools."
+    },
+    "team": {
+      "eyebrow": "Our team",
+      "title": "A multidisciplinary team in Conakry",
+      "body": "Developers, designers and data and cloud specialists work together on every project, from scoping to maintenance, in French and in English.",
+      "alt": "A team gathered around a laptop in a bright office"
     }
   },
   "careersPage": {
@@ -399,5 +406,20 @@
     "legalTitle": "Legal",
     "social": "Social media",
     "rights": "All rights reserved."
+  },
+  "capabilities": {
+    "ecommerce": "E-commerce & online payments",
+    "performance": "Performance & speed",
+    "security": "Access & data security",
+    "support-tools": "Maintenance & support",
+    "api": "Integrations & APIs",
+    "automation": "Task automation",
+    "database": "Databases",
+    "dashboard": "Dashboards",
+    "devops": "Continuous deployment",
+    "consulting": "Digital roadmap",
+    "discover": "User research",
+    "design": "Prototypes & design systems",
+    "speed": "Fast scoping workshops"
   }
 }

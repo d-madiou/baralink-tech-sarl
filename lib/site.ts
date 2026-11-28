@@ -47,6 +47,16 @@ export const serviceImages: Record<ServiceSlug, string> = {
   "design-consulting": "/images/service-design-consulting.webp",
 };
 
+/** Capability icons shown on each service page (file names in public/icons). */
+export const serviceCapabilities = {
+  "web-development": ["ecommerce", "performance", "security", "support-tools"],
+  "mobile-apps": ["api", "performance", "security", "support-tools"],
+  "ai-integration": ["automation", "api", "database", "security"],
+  "data-analytics": ["dashboard", "database", "automation", "performance"],
+  "cloud-devops": ["devops", "security", "performance", "support-tools"],
+  "design-consulting": ["consulting", "discover", "design", "speed"],
+} as const satisfies Record<ServiceSlug, readonly string[]>;
+
 export const audienceSlugs = [
   "enterprises",
   "agencies",

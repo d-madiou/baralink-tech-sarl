@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
+import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { ComingSoon } from "@/components/sections/ComingSoon";
 import { PageHero } from "@/components/sections/PageHero";
 import { routing } from "@/i18n/routing";
@@ -49,6 +50,7 @@ export default async function SolutionPage({ params }: Props) {
         title={t(`audiences.items.${slug}.title`)}
         subtitle={t(`audiences.items.${slug}.description`)}
         image={audienceImages[slug]}
+        icon={<ServiceIcon name={slug} className="size-14" />}
       />
       <ComingSoon />
     </>

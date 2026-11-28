@@ -160,3 +160,20 @@
 @utility eyebrow {
   @apply font-heading text-xs font-semibold tracking-[0.18em] uppercase;
 }
+
+/* ─── Services orbit: rings turn, node content counter-turns to stay upright ─── */
+@theme {
+  --animate-orbit-cw: orbit-cw 80s linear infinite;
+  --animate-orbit-ccw: orbit-ccw 80s linear infinite;
+
+  @keyframes orbit-cw {
+    to {
+      transform: rotate(360deg);
+    }
+  }
+  @keyframes orbit-ccw {
+    to {
+      transform: rotate(-360deg);
+    }
+  }
+}

@@ -6,6 +6,7 @@ export function SectionHeading({
   subtitle,
   align = "left",
   as: Tag = "h2",
+  compact = false,
   className,
 }: {
   eyebrow?: string;
@@ -13,6 +14,8 @@ export function SectionHeading({
   subtitle?: string;
   align?: "left" | "center";
   as?: "h1" | "h2";
+  /** Smaller title and subtitle */
+  compact?: boolean;
   className?: string;
 }) {
   return (
@@ -29,13 +32,20 @@ export function SectionHeading({
           "font-semibold text-foreground",
           Tag === "h1"
             ? "text-4xl leading-[1.08] sm:text-5xl lg:text-6xl"
-            : "text-3xl leading-tight sm:text-4xl",
+            : compact
+              ? "text-2xl leading-tight sm:text-3xl"
+              : "text-3xl leading-tight sm:text-4xl",
         )}
       >
         {title}
       </Tag>
       {subtitle && (
-        <p className="mt-5 text-base leading-relaxed text-muted-foreground sm:text-lg">
+        <p
+          className={cn(
+            "leading-relaxed text-muted-foreground",
+            compact ? "mt-3 text-sm sm:text-base" : "mt-5 text-base sm:text-lg",
+          )}
+        >
           {subtitle}
         </p>
       )}
