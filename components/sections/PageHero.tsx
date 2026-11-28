@@ -58,7 +58,7 @@ export function PageHero({
           className="absolute inset-0 -z-10 bg-navy/55 lg:hidden"
         />
         <div className="container-site flex min-h-[420px] flex-col justify-end pt-32 pb-14 sm:min-h-[460px] lg:pb-16">
-          <Reveal className="max-w-2xl">
+          <Reveal className="max-w-3xl">
             {icon && <div className="mb-5">{icon}</div>}
             <p className="mb-4 inline-flex items-center gap-2 eyebrow text-white/70">
               <span

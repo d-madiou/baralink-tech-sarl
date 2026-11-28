@@ -33,6 +33,7 @@ export default async function Page({ params }: LocaleParams) {
         title={t("title")}
         subtitle={t("subtitle")}
         image="/images/hero-west-africa.webp"
+        variant="background"
       />
       <section className="section-y">
         <div className="container-site grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
