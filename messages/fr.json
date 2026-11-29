@@ -52,7 +52,11 @@
         "forWho": "Cliniques, écoles, hôtels, commerces, ONG",
         "d1": "Assistant WhatsApp avec IA",
         "d2": "Réponses, rendez-vous, commandes et relances",
-        "d3": "Automatisation des tâches"
+        "d3": "Automatisation des tâches",
+        "delay": "14 jours maximum",
+        "problem": "Une clinique, une école ou un commerce perd des clients parce que personne ne répond aux messages le soir ou le week-end.",
+        "answer": "Un assistant WhatsApp qui répond aux questions, prend les rendez-vous et les commandes et relance vos clients, 24 h sur 24. Nous automatisons aussi vos tâches répétitives : rappels, rapports, saisie.",
+        "example": "Une clinique reçoit ses demandes de rendez-vous la nuit et les retrouve classées le matin."
       },
       "software-development": {
         "title": "Software Development",
@@ -61,7 +65,11 @@
         "forWho": "PME, ONG, écoles, institutions",
         "d1": "Sites web",
         "d2": "Applications web et mobiles",
-        "d3": "Intégration du paiement mobile money"
+        "d3": "Intégration du paiement mobile money",
+        "delay": "3 à 6 semaines",
+        "problem": "Votre entreprise ou votre ONG n'a pas de site fiable, ni d'application pour ses clients ou ses équipes.",
+        "answer": "Des sites, applications web et mobiles, avec paiement Orange Money, MTN ou LengoPay intégré, comme nous l'avons fait pour notre propre application BaraLink.",
+        "example": "Un restaurant reçoit ses commandes et ses paiements en ligne."
       },
       "business-digitalisation": {
         "title": "Business Digitalisation",
@@ -70,7 +78,11 @@
         "forWho": "Grossistes, pharmacies, écoles, cliniques",
         "d1": "ERP open source : facturation, stock, achats, RH",
         "d2": "Formation de vos équipes",
-        "d3": "Support informatique"
+        "d3": "Support informatique",
+        "delay": "4 à 8 semaines",
+        "problem": "Factures, stock et salaires sont gérés sur papier ou dans Excel, avec des erreurs et des pertes.",
+        "answer": "Un logiciel de gestion (ERP open source Odoo : facturation, stock, achats, RH) installé et paramétré pour vous, avec la formation de votre personnel et le support informatique.",
+        "example": "Une pharmacie connaît son stock exact et ses ventes du jour."
       },
       "data-business-intelligence": {
         "title": "Data & Business Intelligence",
@@ -79,16 +91,24 @@
         "forWho": "ONG et projets de bailleurs, PME",
         "d1": "Collecte de données sur mobile",
         "d2": "Base de données et tableaux de bord",
-        "d3": "Rapports automatiques"
+        "d3": "Rapports automatiques",
+        "delay": "3 à 6 semaines",
+        "problem": "Votre ONG ou votre PME collecte ses données sur papier et passe des jours à préparer ses rapports.",
+        "answer": "La collecte sur téléphone, une base de données propre, des tableaux de bord et des rapports produits automatiquement.",
+        "example": "Un projet financé par un bailleur envoie son rapport mensuel en un clic."
       },
       "hosting-maintenance": {
         "title": "Hosting & Maintenance",
         "short": "Hébergement, sauvegardes, mises à jour et support en moins de 24 h.",
-        "description": "Nous hébergeons et maintenons vos outils : sauvegardes, mises à jour, Google Workspace ou Microsoft 365, avec un support en moins de 24 h. Ce service est obligatoire avec chacune de nos offres.",
-        "forWho": "Tous nos clients (obligatoire avec chaque offre)",
+        "description": "Nous hébergeons et maintenons vos outils : sauvegardes, mises à jour, Google Workspace ou Microsoft 365, avec un support en moins de 24 h. Ce service est proposé avec chacune de nos offres, et vous restez libre de le prendre.",
+        "forWho": "Tous nos clients (facultatif, proposé avec chaque projet)",
         "d1": "Hébergement et sauvegardes",
         "d2": "Mises à jour, Google Workspace / Microsoft 365",
-        "d3": "Support en moins de 24 h"
+        "d3": "Support en moins de 24 h",
+        "delay": "1 semaine",
+        "problem": "Beaucoup de solutions cessent de fonctionner après la livraison, parce que personne ne les entretient.",
+        "answer": "Hébergement, sauvegardes quotidiennes, mises à jour, Google Workspace ou Microsoft 365 et support. Ce service est proposé avec chaque projet ; vous choisissez de le prendre ou non. Sans maintenance, vous recevez votre code et vos accès, et chaque intervention est facturée à part, sans délai garanti.",
+        "example": "Un incident critique est pris en charge en 2 heures, avec une correction visée sous 3 jours ouvrés."
       }
     }
   },
@@ -156,27 +176,27 @@
     "process": {
       "eyebrow": "Méthode",
       "title": "Comment nous travaillons",
-      "subtitle": "Cinq étapes simples, avec un point de validation à chaque passage.",
+      "subtitle": "Cinq étapes, avec un document signé à chaque passage.",
       "steps": {
         "discover": {
-          "title": "Comprendre",
-          "body": "Ateliers avec vos équipes pour cerner les objectifs, les utilisateurs et les contraintes."
+          "title": "Démonstration",
+          "body": "Une démonstration de 10 minutes sur votre téléphone, sous 3 jours après votre premier contact."
         },
         "design": {
-          "title": "Concevoir",
-          "body": "Architecture, maquettes et plan de livraison, validés avec vous avant de coder."
+          "title": "Diagnostic",
+          "body": "Nous étudions votre besoin, vos volumes et votre budget, puis vérifions notre disponibilité."
         },
         "build": {
-          "title": "Construire",
-          "body": "Développement par itérations courtes, avec des démonstrations régulières."
+          "title": "Proposition",
+          "body": "Périmètre, prix, délai et maintenance écrits noir sur blanc. Le travail démarre à l'acompte."
         },
         "launch": {
-          "title": "Lancer",
-          "body": "Tests, mise en production, formation de vos équipes et passation documentée."
+          "title": "Réalisation et recette",
+          "body": "Itérations, un point chaque semaine, puis une recette signée et 3 mois de garantie."
         },
         "support": {
-          "title": "Accompagner",
-          "body": "Maintenance, supervision et évolutions selon un niveau de service convenu."
+          "title": "Maintenance",
+          "body": "Hébergement, mises à jour et support en moins de 24 h, si vous choisissez de la prendre."
         }
       }
     },
@@ -194,23 +214,23 @@
     },
     "why": {
       "eyebrow": "Pourquoi BaraLink Tech",
-      "title": "Un partenaire technique sur lequel compter",
+      "title": "Ce que nous promettons",
       "items": {
         "clarity": {
-          "title": "Transparence",
-          "body": "Des devis détaillés, un suivi régulier et des décisions documentées. Vous savez toujours où en est votre projet."
+          "title": "Facturer clairement",
+          "body": "Un prix forfaitaire et un devis détaillé. Rien ne change sans avenant chiffré et signé."
         },
         "quality": {
-          "title": "Exigence technique",
-          "body": "Des pratiques d'ingénierie reconnues : revue de code, tests automatisés, sécurité et performance dès la conception."
+          "title": "Livrer ce qui est promis",
+          "body": "Spécification validée avant de coder, tests avant chaque livraison, recette signée."
         },
         "context": {
-          "title": "Connaissance du terrain",
-          "body": "Des solutions pensées pour les réalités locales : connectivité, paiements mobiles, usages et langues."
+          "title": "Rester joignable",
+          "body": "Après la livraison, nous restons là : support en moins de 24 h et rapport trimestriel."
         },
         "ownership": {
           "title": "Vous restez propriétaire",
-          "body": "Code source, données et accès vous appartiennent. Nous livrons la documentation pour que vous restiez autonome."
+          "body": "Code, documentation et accès vous sont remis. Nous l'avons déjà fait avec paiement mobile pour BaraLink."
         }
       }
     },
@@ -234,25 +254,38 @@
     "deliverables": "Ce que nous livrons",
     "engagement": {
       "eyebrow": "Modes d'engagement",
-      "title": "Trois façons de travailler ensemble",
+      "title": "Comment nous travaillons ensemble",
       "project": {
         "title": "Projet au forfait",
-        "body": "Un périmètre, un calendrier et un prix définis à l'avance. Idéal pour un site, une application ou un outil précis."
+        "body": "Un périmètre, un délai et un prix fixés à l'avance. Acompte de 50 % à la signature, solde à la recette."
       },
       "team": {
-        "title": "Équipe dédiée",
-        "body": "Des développeurs et designers qui rejoignent votre organisation sur la durée, sous votre pilotage."
+        "title": "Maintenance mensuelle",
+        "body": "Facultative et proposée dans chaque devis : hébergement, sauvegardes, mises à jour et support en moins de 24 h, avec un rapport chaque trimestre."
       },
       "support": {
-        "title": "Maintenance et support",
-        "body": "Un contrat de service pour la supervision, les mises à jour de sécurité et les évolutions régulières."
+        "title": "Intervention à la demande",
+        "body": "Sans contrat de maintenance, vous gardez votre code et vos accès ; chaque intervention est chiffrée et facturée à part."
       }
     },
     "forWho": "Pour qui"
   },
   "serviceDetail": {
     "metaSuffix": "Service de BaraLink Technologies à Conakry.",
-    "capabilitiesTitle": "Ce que nous mettons en place"
+    "capabilitiesTitle": "Ce que nous mettons en place",
+    "problemLabel": "Le problème",
+    "answerLabel": "Notre réponse",
+    "exampleLabel": "Exemple",
+    "delayLabel": "Délai de mise en service",
+    "termsTitle": "Nos engagements",
+    "terms": {
+      "t1": "Un prix forfaitaire et un périmètre écrits avant de commencer.",
+      "t2": "Écrans et fonctions validés avec vous avant la première ligne de code.",
+      "t3": "Une recette signée, puis 3 mois de garantie : corrections gratuites.",
+      "t4": "Le code, la documentation et les accès vous sont remis au paiement complet."
+    },
+    "ctaTitle": "Un projet de ce type ?",
+    "ctaBody": "Une démonstration de 10 minutes sur votre téléphone, puis un diagnostic de votre besoin."
   },
   "solutions": {
     "eyebrow": "Solutions"
@@ -298,6 +331,22 @@
       "title": "Une équipe pluridisciplinaire à Conakry",
       "body": "Développeurs, designers et spécialistes des données et du cloud travaillent ensemble sur chaque projet, du cadrage à la maintenance, en français comme en anglais.",
       "alt": "Une équipe réunie autour d'un ordinateur portable dans un bureau lumineux"
+    },
+    "pillars": {
+      "eyebrow": "Qui nous sommes",
+      "title": "Vision, mission et valeurs",
+      "vision": {
+        "title": "Notre vision",
+        "body": "Être le partenaire technologique de confiance des entreprises et organisations guinéennes, avec des solutions simples, livrées à temps et maintenues dans la durée."
+      },
+      "mission": {
+        "title": "Notre mission",
+        "body": "Rendre les outils numériques utiles et accessibles : ils répondent à vos clients, vous font gagner du temps et montrent les chiffres justes."
+      },
+      "values": {
+        "title": "Nos valeurs",
+        "body": "Livrer ce qui est promis ; rester joignable après la livraison ; facturer clairement."
+      }
     }
   },
   "careersPage": {
@@ -357,9 +406,9 @@
       "hours": "Horaires",
       "hoursValue": "Du lundi au vendredi, 9 h – 18 h (GMT)",
       "next": "Ce qui se passe ensuite",
-      "step1": "Nous étudions votre demande et revenons vers vous rapidement.",
-      "step2": "Un premier échange permet de préciser vos besoins.",
-      "step3": "Vous recevez une proposition écrite : démarche, calendrier et budget."
+      "step1": "Nous vous répondons en moins de 24 h.",
+      "step2": "Une démonstration de 10 minutes, puis un diagnostic de votre besoin.",
+      "step3": "Vous recevez une proposition écrite : périmètre, délai, prix et maintenance, valable 30 jours."
     },
     "form": {
       "title": "Votre projet",
@@ -376,11 +425,11 @@
       "budget": "Budget indicatif",
       "budgetPlaceholder": "Choisissez une fourchette",
       "budgets": {
-        "lt10": "Moins de 10 000 USD",
-        "10to25": "10 000 – 25 000 USD",
-        "25to50": "25 000 – 50 000 USD",
-        "50to100": "50 000 – 100 000 USD",
-        "gt100": "Plus de 100 000 USD",
+        "lt5": "Moins de 5 000 000 GNF",
+        "5to10": "5 – 10 000 000 GNF",
+        "10to25": "10 – 25 000 000 GNF",
+        "gt25": "Plus de 25 000 000 GNF",
+        "intl": "International (en USD)",
         "unknown": "À définir ensemble"
       },
       "message": "Votre besoin",

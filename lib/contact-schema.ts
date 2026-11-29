@@ -2,11 +2,11 @@ import { z } from "zod";
 import { serviceSlugs } from "@/lib/site";
 
 export const budgetOptions = [
-  "lt10",
+  "lt5",
+  "5to10",
   "10to25",
-  "25to50",
-  "50to100",
-  "gt100",
+  "gt25",
+  "intl",
   "unknown",
 ] as const;
 export const serviceOptions = [...serviceSlugs, "other"] as const;

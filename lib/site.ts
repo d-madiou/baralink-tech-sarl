@@ -48,12 +48,12 @@ export const serviceCodes: Record<ServiceSlug, string> = {
 };
 
 export const serviceImages: Record<ServiceSlug, string> = {
-  "ai-automation": "/images/service-ai.webp",
-  "software-development": "/images/service-web.webp",
-  // TODO(image): a dedicated ERP / business-tools visual would fit better
-  "business-digitalisation": "/images/service-design-consulting.webp",
-  "data-business-intelligence": "/images/service-data.webp",
-  "hosting-maintenance": "/images/service-cloud.webp",
+  "ai-automation": "/images/service-ai-automation.webp",
+  "software-development": "/images/service-software-development.webp",
+  "business-digitalisation": "/images/service-business-digitalisation.webp",
+  "data-business-intelligence":
+    "/images/service-data-business-intelligence.webp",
+  "hosting-maintenance": "/images/service-hosting-maintenance.webp",
 };
 
 /**

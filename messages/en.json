@@ -52,7 +52,11 @@
         "forWho": "Clinics, schools, hotels, shops, NGOs",
         "d1": "AI WhatsApp assistant",
         "d2": "Replies, appointments, orders and reminders",
-        "d3": "Task automation"
+        "d3": "Task automation",
+        "delay": "14 days maximum",
+        "problem": "A clinic, school or shop loses customers because nobody answers messages in the evening or at the weekend.",
+        "answer": "A WhatsApp assistant that answers questions, books appointments, takes orders and follows up with your customers, 24/7. We also automate your repetitive tasks: reminders, reports, data entry.",
+        "example": "A clinic receives appointment requests overnight and finds them sorted in the morning."
       },
       "software-development": {
         "title": "Software Development",
@@ -61,7 +65,11 @@
         "forWho": "SMEs, NGOs, schools, institutions",
         "d1": "Websites",
         "d2": "Web and mobile applications",
-        "d3": "Mobile money payment integration"
+        "d3": "Mobile money payment integration",
+        "delay": "3 to 6 weeks",
+        "problem": "Your company or NGO has no reliable website, and no app for its customers or teams.",
+        "answer": "Websites, web and mobile apps with Orange Money, MTN or LengoPay payments built in, as we did for our own BaraLink app.",
+        "example": "A restaurant receives its orders and payments online."
       },
       "business-digitalisation": {
         "title": "Business Digitalisation",
@@ -70,7 +78,11 @@
         "forWho": "Wholesalers, pharmacies, schools, clinics",
         "d1": "Open-source ERP: invoicing, stock, purchasing, HR",
         "d2": "Team training",
-        "d3": "IT support"
+        "d3": "IT support",
+        "delay": "4 to 8 weeks",
+        "problem": "Invoices, stock and payroll are handled on paper or in Excel, with errors and losses.",
+        "answer": "Management software (open-source Odoo ERP: invoicing, stock, purchasing, HR) installed and configured for you, with staff training and IT support.",
+        "example": "A pharmacy knows its exact stock and today's sales."
       },
       "data-business-intelligence": {
         "title": "Data & Business Intelligence",
@@ -79,16 +91,24 @@
         "forWho": "NGOs and donor-funded projects, SMEs",
         "d1": "Mobile data collection",
         "d2": "Database and dashboards",
-        "d3": "Automated reports"
+        "d3": "Automated reports",
+        "delay": "3 to 6 weeks",
+        "problem": "Your NGO or SME collects data on paper and spends days preparing reports.",
+        "answer": "Mobile data collection, a clean database, dashboards and reports produced automatically.",
+        "example": "A donor-funded project sends its monthly report in one click."
       },
       "hosting-maintenance": {
         "title": "Hosting & Maintenance",
         "short": "Hosting, backups, updates and support within 24 hours.",
-        "description": "We host and maintain your tools: backups, updates, Google Workspace or Microsoft 365, with support within 24 hours. This service is required with every one of our offers.",
-        "forWho": "All our clients (required with every offer)",
+        "description": "We host and maintain your tools: backups, updates, Google Workspace or Microsoft 365, with support in under 24 hours. It is offered with every one of our services, and taking it is your choice.",
+        "forWho": "All our clients (optional, offered with every project)",
         "d1": "Hosting and backups",
         "d2": "Updates, Google Workspace / Microsoft 365",
-        "d3": "Support within 24 hours"
+        "d3": "Support within 24 hours",
+        "delay": "1 week",
+        "problem": "Many solutions stop working after delivery because nobody looks after them.",
+        "answer": "Hosting, daily backups, updates, Google Workspace or Microsoft 365, and support. It is offered with every project and you decide whether to take it. Without maintenance, you receive your code and access, and each intervention is billed separately with no guaranteed turnaround.",
+        "example": "A critical incident is picked up within 2 hours, with a fix targeted within 3 working days."
       }
     }
   },
@@ -156,27 +176,27 @@
     "process": {
       "eyebrow": "Method",
       "title": "How we work",
-      "subtitle": "Five simple steps, with a sign-off at each stage.",
+      "subtitle": "Five steps, with a signed document at each one.",
       "steps": {
         "discover": {
-          "title": "Discover",
-          "body": "Workshops with your teams to pin down goals, users and constraints."
+          "title": "Demo",
+          "body": "A 10-minute demo on your phone, within 3 days of your first message."
         },
         "design": {
-          "title": "Design",
-          "body": "Architecture, mock-ups and a delivery plan, agreed with you before coding."
+          "title": "Assessment",
+          "body": "We review your needs, volumes and budget, then confirm our availability."
         },
         "build": {
-          "title": "Build",
-          "body": "Development in short iterations, with regular demos."
+          "title": "Proposal",
+          "body": "Scope, price, timeline and maintenance in writing. Work starts on the deposit."
         },
         "launch": {
-          "title": "Launch",
-          "body": "Testing, go-live, training for your teams and a documented handover."
+          "title": "Build and acceptance",
+          "body": "Iterations, a weekly check-in, then signed acceptance and a 3-month warranty."
         },
         "support": {
-          "title": "Support",
-          "body": "Maintenance, monitoring and improvements under an agreed service level."
+          "title": "Maintenance",
+          "body": "Hosting, updates and support in under 24 hours, if you choose to take it."
         }
       }
     },
@@ -194,23 +214,23 @@
     },
     "why": {
       "eyebrow": "Why BaraLink Tech",
-      "title": "A technical partner you can rely on",
+      "title": "What we promise",
       "items": {
         "clarity": {
-          "title": "Transparency",
-          "body": "Detailed quotes, regular updates and documented decisions. You always know where your project stands."
+          "title": "Clear billing",
+          "body": "A fixed price and a detailed quote. Nothing changes without a priced, signed amendment."
         },
         "quality": {
-          "title": "Engineering rigour",
-          "body": "Recognised engineering practices: code review, automated testing, security and performance by design."
+          "title": "Deliver what we promise",
+          "body": "Specs approved before coding, tests before every release, signed acceptance."
         },
         "context": {
-          "title": "Local insight",
-          "body": "Solutions designed for local realities: connectivity, mobile payments, usage patterns and languages."
+          "title": "Stay reachable",
+          "body": "We are still here after delivery: support in under 24 hours and a quarterly report."
         },
         "ownership": {
           "title": "You own it",
-          "body": "Source code, data and access belong to you. We hand over the documentation so you stay independent."
+          "body": "Code, documentation and access are handed over. We have already shipped an app with mobile payments: BaraLink."
         }
       }
     },
@@ -234,25 +254,38 @@
     "deliverables": "What we deliver",
     "engagement": {
       "eyebrow": "Engagement models",
-      "title": "Three ways to work together",
+      "title": "How we work together",
       "project": {
-        "title": "Fixed-scope project",
-        "body": "Scope, timeline and price agreed upfront. Ideal for a website, an app or a specific tool."
+        "title": "Fixed-price project",
+        "body": "Scope, timeline and price agreed in advance. 50% deposit on signature, balance on acceptance."
       },
       "team": {
-        "title": "Dedicated team",
-        "body": "Developers and designers who join your organisation for the long run, under your direction."
+        "title": "Monthly maintenance",
+        "body": "Optional and included in every quote: hosting, backups, updates and support in under 24 hours, with a quarterly report."
       },
       "support": {
-        "title": "Maintenance & support",
-        "body": "A service agreement covering monitoring, security updates and regular improvements."
+        "title": "On-demand work",
+        "body": "Without a maintenance plan, you keep your code and access; each intervention is quoted and billed separately."
       }
     },
     "forWho": "Who it's for"
   },
   "serviceDetail": {
     "metaSuffix": "A BaraLink Technologies service in Conakry.",
-    "capabilitiesTitle": "What we put in place"
+    "capabilitiesTitle": "What we put in place",
+    "problemLabel": "The problem",
+    "answerLabel": "Our answer",
+    "exampleLabel": "Example",
+    "delayLabel": "Time to go live",
+    "termsTitle": "Our commitments",
+    "terms": {
+      "t1": "A fixed price and a written scope before we start.",
+      "t2": "Screens and features approved with you before the first line of code.",
+      "t3": "Signed acceptance, then a 3-month warranty with free fixes.",
+      "t4": "Code, documentation and access handed over on full payment."
+    },
+    "ctaTitle": "Have a project like this?",
+    "ctaBody": "A 10-minute demo on your phone, then an assessment of your needs."
   },
   "solutions": {
     "eyebrow": "Solutions"
@@ -298,6 +331,22 @@
       "title": "A multidisciplinary team in Conakry",
       "body": "Developers, designers and data and cloud specialists work together on every project, from scoping to maintenance, in French and in English.",
       "alt": "A team gathered around a laptop in a bright office"
+    },
+    "pillars": {
+      "eyebrow": "Who we are",
+      "title": "Vision, mission and values",
+      "vision": {
+        "title": "Our vision",
+        "body": "To be the trusted technology partner of Guinean companies and organisations, with simple solutions delivered on time and maintained over time."
+      },
+      "mission": {
+        "title": "Our mission",
+        "body": "To make digital tools useful and accessible: they answer your customers, save you time and show the right numbers."
+      },
+      "values": {
+        "title": "Our values",
+        "body": "Deliver what we promise; stay reachable after delivery; bill clearly."
+      }
     }
   },
   "careersPage": {
@@ -357,9 +406,9 @@
       "hours": "Hours",
       "hoursValue": "Monday to Friday, 9 am – 6 pm (GMT)",
       "next": "What happens next",
-      "step1": "We review your request and get back to you promptly.",
-      "step2": "A first conversation helps us clarify your needs.",
-      "step3": "You receive a written proposal: approach, timeline and budget."
+      "step1": "We reply within 24 hours.",
+      "step2": "A 10-minute demo, then an assessment of your needs.",
+      "step3": "You receive a written proposal: scope, timeline, price and maintenance, valid for 30 days."
     },
     "form": {
       "title": "Your project",
@@ -376,11 +425,11 @@
       "budget": "Indicative budget",
       "budgetPlaceholder": "Choose a range",
       "budgets": {
-        "lt10": "Under USD 10,000",
-        "10to25": "USD 10,000 – 25,000",
-        "25to50": "USD 25,000 – 50,000",
-        "50to100": "USD 50,000 – 100,000",
-        "gt100": "Over USD 100,000",
+        "lt5": "Under 5,000,000 GNF",
+        "5to10": "5 – 10,000,000 GNF",
+        "10to25": "10 – 25,000,000 GNF",
+        "gt25": "Over 25,000,000 GNF",
+        "intl": "International (USD)",
         "unknown": "To be defined together"
       },
       "message": "What you need",

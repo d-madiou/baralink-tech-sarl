@@ -7,7 +7,20 @@ import {
   type ServiceIconName,
 } from "@/components/brand/ServiceIcon";
 
-export type ProcessStep = { key: ServiceIconName; title: string; body: string };
+export type ProcessStep = {
+  key: "discover" | "design" | "build" | "launch" | "support";
+  title: string;
+  body: string;
+};
+
+/** 3D icon per step (Demo, Assessment, Proposal, Build & acceptance, Maintenance). */
+const stepIcons = {
+  discover: "step-demo",
+  design: "step-assessment",
+  build: "step-proposal",
+  launch: "step-build",
+  support: "step-maintenance",
+} as const satisfies Record<ProcessStep["key"], ServiceIconName>;
 
 const STEP = 0.32; // seconds between steps (the line takes STEP × count to draw)
 
@@ -95,7 +108,7 @@ export function ProcessTimeline({ steps }: { steps: ProcessStep[] }) {
                 custom={i}
                 className="grid size-11 place-items-center rounded-full border bg-navy"
               >
-                <ServiceIcon name={s.key} className="size-7" />
+                <ServiceIcon name={stepIcons[s.key]} className="size-9" />
               </motion.span>
               <span className="font-mono text-xs text-white/50">
                 {String(i + 1).padStart(2, "0")}
