@@ -12,6 +12,7 @@ import {
   Store,
   UserRound,
 } from "lucide-react";
+import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 import { useEffect, useRef, useState } from "react";
 import { cn } from "cn";
@@ -55,9 +56,43 @@ export function SiteHeader() {
   const dark = hasDarkHero(pathname) && !scrolled;
   const active = (url: string) =>
     pathname === url || pathname.startsWith(url + "/");
+  const [hovered, setHovered] = useState<string | null>(null);
+  const [focused, setFocused] = useState<string | null>(null);
+  const [opened, setOpened] = useState<string | null>(null);
+  const reduceMotion = useReducedMotion();
+  const current =
+    navGroups.find(({ key }) => active("/" + key))?.key ??
+    primaryLinks.find(({ href }) => active(href))?.key;
+  const highlighted = hovered ?? focused ?? opened ?? current;
+  const highlight = (key: string) =>
+    highlighted === key && (
+      <motion.span
+        aria-hidden="true"
+        layoutId="site-navigation-pill"
+        initial={false}
+        transition={{
+          duration: reduceMotion ? 0 : 0.23,
+          ease: [0.22, 1, 0.36, 1],
+        }}
+        className={cn(
+          "pointer-events-none absolute inset-x-0 inset-y-1 rounded-full",
+          dark ? "bg-white/10" : "bg-sky/12",
+        )}
+      />
+    );
+  const interactions = (key: string) => ({
+    onPointerEnter: () => setHovered(key),
+    onFocus: () => {
+      setHovered(null);
+      setFocused(key);
+    },
+    onBlur: () => setFocused(null),
+  });
   const itemClass = cn(
-    "site-nav-item relative inline-flex h-11 items-center whitespace-nowrap rounded-md px-2.5 text-sm font-medium xl:px-3.5",
-    dark ? "text-white/85" : "text-midnight",
+    "site-nav-item relative inline-flex h-11 items-center whitespace-nowrap rounded-full px-2.5 text-sm font-medium xl:px-3.5",
+    dark
+      ? "text-white/85 hover:text-cyan focus-visible:text-cyan data-popup-open:text-cyan"
+      : "text-midnight hover:text-navy focus-visible:text-navy",
   );
   return (
     <header
@@ -82,14 +117,19 @@ export function SiteHeader() {
           className="hidden min-[1152px]:flex"
           align="center"
           anchor={header}
+          onValueChange={(value) =>
+            setOpened(typeof value === "string" ? value : null)
+          }
         >
-          <NavigationMenuList>
+          <NavigationMenuList onPointerLeave={() => setHovered(null)}>
             {navGroups.map(({ key, items }) => {
               const services = key === "services";
 
               return (
-                <NavigationMenuItem key={key}>
+                <NavigationMenuItem key={key} value={key}>
+                  {highlight(key)}
                   <NavigationMenuTrigger
+                    {...interactions(key)}
                     className={itemClass}
                     aria-current={active("/" + key) ? "location" : undefined}
                   >
@@ -105,7 +145,7 @@ export function SiteHeader() {
                         <svg
                           aria-hidden="true"
                           viewBox="0 0 235 180"
-                          className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 w-full text-sky [mask-image:linear-gradient(105deg,transparent_10%,black_95%)]"
+                          className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 w-full [mask-image:linear-gradient(105deg,transparent_10%,black_95%)] text-sky"
                           fill="none"
                           stroke="currentColor"
                           strokeWidth="2"
@@ -149,11 +189,11 @@ export function SiteHeader() {
                               <NavigationMenuLink
                                 render={<Link href={href} />}
                                 aria-current={active(href) ? "page" : undefined}
-                                className="group/entry h-full items-start gap-3 rounded-lg p-3 hover:bg-mist focus:bg-mist"
+                                className="group/entry h-full items-start gap-3 rounded-xl p-3 hover:bg-sky/10 focus-visible:bg-sky/10 motion-reduce:transition-none"
                               >
                                 <Icon
                                   aria-hidden
-                                  className="mt-0.5 size-5 shrink-0 text-midnight group-hover/entry:text-sky"
+                                  className="mt-0.5 size-5 shrink-0 text-midnight group-hover/entry:text-sky group-focus-visible/entry:text-sky motion-safe:transition-colors"
                                   strokeWidth={1.6}
                                 />
                                 <span>
@@ -176,7 +216,9 @@ export function SiteHeader() {
             })}
             {primaryLinks.map(({ key, href }) => (
               <NavigationMenuItem key={key}>
+                {highlight(key)}
                 <NavigationMenuLink
+                  {...interactions(key)}
                   render={<Link href={href} />}
                   aria-current={active(href) ? "page" : undefined}
                   className={itemClass}

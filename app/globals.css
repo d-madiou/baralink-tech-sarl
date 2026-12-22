@@ -471,31 +471,6 @@
   }
 }
 
-/* Keep the menu triggers and page links visually aligned in both header themes. */
-header
-  .site-nav-item:is(
-    :hover,
-    :focus,
-    [data-open],
-    [data-popup-open],
-    [aria-current]
-  ) {
-  background: color-mix(in srgb, currentColor 7%, transparent);
-}
-header .site-nav-item::after {
-  content: "";
-  position: absolute;
-  inset: auto 14px 0;
-  height: 2px;
-  background: var(--brand-sky);
-  transform: scaleX(0);
-}
-header
-  .site-nav-item:is([aria-current], [data-popup-open], [data-open])::after {
-  transform: scaleX(1);
-}
-@media (prefers-reduced-motion: no-preference) {
-  header .site-nav-item::after {
-    transition: transform 0.2s ease;
-  }
+header .site-nav-item {
+  background: transparent;
 }
