@@ -34,7 +34,7 @@ export function SectionHeading({
       )}
       <Tag
         className={cn(
-          "font-semibold text-navy",
+          "font-semibold text-foreground",
           Tag === "h1"
             ? "text-4xl leading-[1.05] sm:text-5xl lg:text-6xl"
             : compact

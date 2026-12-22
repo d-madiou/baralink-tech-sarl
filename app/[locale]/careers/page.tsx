@@ -18,7 +18,6 @@ export async function generateMetadata({
   });
 }
 
-// TODO(content): build this page
 export default async function Page({ params }: LocaleParams) {
   const locale = await resolveLocale(params);
   const t = await getTranslations({ locale, namespace: "careersPage.hero" });

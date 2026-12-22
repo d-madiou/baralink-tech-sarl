@@ -152,7 +152,7 @@
       "ctaPrimary": "Explore our services",
       "ctaSecondary": "Start a project",
       "announcementBadge": "New",
-      "announcement": "The BaraLink app is coming soon to iOS"
+      "announcement": "BaraLink is live on iOS and Android"
     },
     "trust": {
       "label": "What we bring",
@@ -171,7 +171,26 @@
     "audiences": {
       "eyebrow": "Who we serve",
       "title": "An approach suited to each organisation",
-      "subtitle": "The standard stays the same; the method adapts to your size and constraints."
+      "subtitle": "We tailor each stage of the project to your team, budget and constraints.",
+      "diagram": {
+        "enterprises": [
+          "Teams",
+          "Access",
+          "Data",
+          "Security",
+          "Approval",
+          "Audit"
+        ],
+        "agencies": [
+          "Your agency",
+          "Your client",
+          "Development",
+          "Integration",
+          "Maintenance"
+        ],
+        "smes": ["Storefront", "Orders", "Inventory", "Dashboard"],
+        "individuals": ["Idea", "Prototype", "Launch"]
+      }
     },
     "process": {
       "eyebrow": "Method",
@@ -202,15 +221,10 @@
     },
     "product": {
       "eyebrow": "Our products",
-      "title": "BaraLink, the app that connects clients with local workers",
-      "body": "We also build our own products. BaraLink, the first, helps people quickly find a trusted craftsperson or service provider nearby, and helps independent workers grow their business.",
-      "point1": "Find providers by trade and by neighbourhood",
-      "point2": "Profiles, reviews and direct messaging in the app",
-      "point3": "Coming soon on iOS",
-      "cta": "Discover the app",
-      "badgeSoon": "Soon",
-      "badgeTop": "Coming soon on the",
-      "badgeStore": "App Store"
+      "title": "Find local talent with BaraLink",
+      "body": "Search by trade and neighbourhood, read reviews and message providers directly in the app. Offering a service? Help nearby clients find your work.",
+      "download": "Download BaraLink",
+      "cta": "Discover the app"
     },
     "why": {
       "eyebrow": "Why BaraLink Tech",
@@ -270,6 +284,34 @@
     },
     "forWho": "Who it's for"
   },
+  "automation": {
+    "title": "Your customers message. Your assistant replies.",
+    "intro": "On WhatsApp, your AI assistant answers questions, takes appointment requests and records orders, even when your team is offline.",
+    "demo": "Sample conversations",
+    "assistant": "AI assistant",
+    "customer": "Customer",
+    "clinic": {
+      "label": "Clinic",
+      "question": "Good evening, can I book an appointment tomorrow morning?",
+      "reply": "Good evening! I’ll pass your request to reception. What time would work for you?",
+      "followup": "Around 9 am, please.",
+      "outcome": "Request filed · 9 am pending confirmation"
+    },
+    "hotel": {
+      "label": "Hotel",
+      "question": "Hi, when can we check in?",
+      "reply": "Rooms are ready from 2 pm. Would you like a reminder on your arrival day?",
+      "followup": "Yes, in the morning, please.",
+      "outcome": "Reminder scheduled · Arrival day"
+    },
+    "shop": {
+      "label": "Shop",
+      "question": "Do you still have blue bags?",
+      "reply": "Yes, the blue model is available. How many would you like?",
+      "followup": "Two, for pickup in store.",
+      "outcome": "Order recorded · 2 blue bags"
+    }
+  },
   "serviceDetail": {
     "metaSuffix": "A BaraLink Technologies service in Conakry.",
     "capabilitiesTitle": "What we put in place",
@@ -285,7 +327,8 @@
       "t4": "Code, documentation and access handed over on full payment."
     },
     "ctaTitle": "Have a project like this?",
-    "ctaBody": "A 10-minute demo on your phone, then an assessment of your needs."
+    "ctaBody": "A 10-minute demo on your phone, then an assessment of your needs.",
+    "explore": "Explore features"
   },
   "solutions": {
     "eyebrow": "Solutions"
@@ -455,6 +498,8 @@
     }
   },
   "footer": {
+    "top": "Back to top",
+    "country": "Guinea",
     "pitch": "A technology company based in Conakry. We design, build and maintain digital solutions for organisations across West Africa.",
     "company": "Company",
     "contact": "Contact",
@@ -483,5 +528,196 @@
     "backups": "Backups and security",
     "workspace": "Google Workspace / Microsoft 365",
     "support24": "Support within 24 hours"
+  },
+  "serviceFeatures": {
+    "whatsappAssistant": "Answer common questions using your opening hours, prices and services.",
+    "ordersAppointments": "Collect the details of each request and route them to the right team.",
+    "reminders": "Schedule appointment reminders and order follow-ups.",
+    "taskAutomation": "Automate data entry, request sorting and reporting.",
+    "websites": "Showcase your business, catalogue and prices on a website that fits every screen.",
+    "webApps": "Manage orders, inventory and team access in one workspace.",
+    "mobileApps": "Give customers direct access to your services on iOS and Android.",
+    "mobileMoney": "Accept Orange Money, MTN or LengoPay payments and track each transaction.",
+    "erp": "We configure Odoo around your operations, team roles and HR processes.",
+    "invoicingStock": "Connect sales to invoices, update stock levels and plan purchases.",
+    "training": "Your team learns the tools using examples from their daily work.",
+    "itSupport": "After launch, we help resolve issues and adjust settings as your needs change.",
+    "hosting": "We host your website or application and install the updates it needs.",
+    "backups": "We back up your data every day so it can be restored after an incident.",
+    "workspace": "We set up your team’s accounts, email and file sharing tools.",
+    "support24": "Report an issue to our team and get a response in under 24 hours.",
+    "mobileCollection": "Your teams complete forms on their phones while working in the field.",
+    "database": "Bring responses into a shared database and flag duplicates before analysis.",
+    "dashboards": "Compare results across reporting periods and regions to track progress.",
+    "autoReports": "Generate monthly reports from collected data without retyping figures."
+  },
+  "software": {
+    "title": "From website to mobile app",
+    "intro": "We build tools that connect customers with your team. Try placing a restaurant order, from choosing a dish to paying with mobile money.",
+    "demo": "Interactive demo",
+    "order": "Order",
+    "pay": "Payment",
+    "dashboard": "Tracking",
+    "menu": "Menu",
+    "fish": "Grilled fish",
+    "rice": "Chicken and rice",
+    "juice": "Hibiscus juice",
+    "add": "Add",
+    "remove": "Remove",
+    "total": "Total",
+    "checkout": "Go to payment",
+    "method": "Choose a payment method",
+    "simulate": "Simulate payment",
+    "note": "Simulation only. No money will be charged.",
+    "paid": "Payment received",
+    "pending": "Awaiting payment",
+    "orders": "Today’s orders",
+    "restart": "New order",
+    "edit": "Edit order",
+    "empty": "Add an item to continue.",
+    "receipt": "Order #104"
+  },
+  "digitalisation": {
+    "title": "Live sales and inventory",
+    "intro": "We configure Odoo to bring invoicing, purchasing, inventory and HR together. Try recording a sale in the pharmacy demo.",
+    "pharmacy": "Pharmacy",
+    "demo": "Interactive demo",
+    "sales": "Today’s sales",
+    "units": "Units in stock",
+    "select": "Select a product",
+    "bandages": "Bandages",
+    "gel": "Hand sanitiser",
+    "gauze": "Gauze pads",
+    "low": "Low stock",
+    "out": "Sold out",
+    "sell": "Sell 1 unit",
+    "add": "Add 10 units",
+    "reset": "Reset demo",
+    "sold": "Sale recorded",
+    "restocked": "Stock updated",
+    "stock": "In stock"
+  },
+  "hosting": {
+    "title": "Keeping your site running after launch",
+    "intro": "We handle hosting, daily backups and updates. Simulate an outage to see how a backup can bring a site back online.",
+    "status": "Site status",
+    "demo": "Simulation",
+    "online": "Online",
+    "offline": "Site unavailable",
+    "restoring": "Restoring site",
+    "restored": "Site restored",
+    "response": "Response time",
+    "down": "Offline",
+    "backup": "Latest backup",
+    "time": "Today at 02:00",
+    "healthy": "No incidents detected",
+    "reported": "Support notified",
+    "working": "Restoring backup…",
+    "verified": "Backup restored and site verified",
+    "simulate": "Simulate outage",
+    "restore": "Restore site",
+    "replay": "Replay simulation",
+    "now": "Now",
+    "ago": "1 hour ago"
+  },
+  "analytics": {
+    "title": "From field surveys to monthly reports",
+    "intro": "Collect data on mobile and track results in one dashboard. Select a month to compare regions and download a report.",
+    "dashboard": "Survey dashboard",
+    "sample": "Sample data",
+    "surveys": "Completed surveys",
+    "select": "Select a month",
+    "region": "Region",
+    "month": "Month",
+    "total": "Total",
+    "download": "Download report",
+    "comparison": "compared with {month}",
+    "first": "First reporting month"
+  },
+  "enterprise": {
+    "explore": "See an example",
+    "title": "Who signs off on a launch?",
+    "intro": "Consider an internal purchasing portal. Each team checks a different part of the process before staff can start using it.",
+    "demo": "Simulation",
+    "project": "Purchasing portal",
+    "approve": "Approve this step",
+    "reset": "Start again",
+    "done": "Ready for rollout",
+    "summary": "All three teams have signed off. The project lead can now schedule the rollout.",
+    "roles": {
+      "business": "Business team",
+      "it": "IT department",
+      "security": "Security lead"
+    },
+    "checks": {
+      "business": "Test the approval process",
+      "it": "Verify integrations",
+      "security": "Check access controls"
+    },
+    "details": {
+      "business": "A branch submits a request. Check that the amount determines the right approval level and the requester can track progress.",
+      "it": "Compare the approved request with the record in the management system. The amount and reference must match.",
+      "security": "Check that employees cannot approve their own requests and that the activity log records each decision."
+    },
+    "services": "Tools for your teams",
+    "useCases": {
+      "first": "Bring branch requests together and track approvals in a portal connected to your existing software.",
+      "second": "Combine data from different locations in a single dashboard for management.",
+      "third": "Coordinate backups, updates and incident response with your IT department."
+    }
+  },
+  "sme": {
+    "headline": "Digital tools for your small business",
+    "explore": "Choose a priority",
+    "title": "Where should you start?",
+    "intro": "Choose your most pressing business need. See what to launch first and what can wait.",
+    "services": "Services for your business",
+    "goal": "My priority",
+    "sell": "Sell online",
+    "manage": "Manage stock",
+    "measure": "Track sales",
+    "start": "Start here",
+    "later": "Next step",
+    "link": "Explore this service",
+    "sellPlan": {
+      "start": "List your most popular products with prices and a simple order form.",
+      "later": "Add mobile money payments and delivery tracking."
+    },
+    "managePlan": {
+      "start": "Record products and quantities, then log incoming stock and sales.",
+      "later": "Connect invoices to stock levels and set reorder thresholds."
+    },
+    "measurePlan": {
+      "start": "Bring sales from each location into a weekly dashboard.",
+      "later": "Compare margins by product and automate monthly reporting."
+    },
+    "useCases": {
+      "first": "Build a shop where customers can place orders from their phones.",
+      "second": "Manage purchasing, inventory and invoices together in Odoo.",
+      "third": "Track sales and margins by product or location."
+    }
+  },
+  "agency": {
+    "headline": "Your white-label engineering team",
+    "explore": "Try the preview",
+    "title": "Your brand, client-facing",
+    "intro": "Customise a sample handoff. Your agency presents the work to the client and gathers feedback. BaraLink handles technical revisions.",
+    "services": "Support for your client projects",
+    "name": "Your agency name",
+    "color": "Colour",
+    "blue": "Blue",
+    "purple": "Purple",
+    "green": "Green",
+    "sample": "Client preview",
+    "report": "Business website",
+    "ready": "Ready for testing",
+    "body": "The homepage and contact form are ready. You can review them on desktop and mobile.",
+    "review": "Submitted for review",
+    "reset": "Reset",
+    "useCases": {
+      "first": "Turn your designs into websites and apps delivered under your brand.",
+      "second": "Show clients campaign results in a dedicated dashboard.",
+      "third": "Let us handle updates and backups for the websites you deliver."
+    }
   }
 }

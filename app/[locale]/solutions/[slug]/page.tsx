@@ -3,6 +3,7 @@ import { hasLocale } from "next-intl";
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { ServiceIcon } from "@/components/brand/ServiceIcon";
+import { AudienceSolution } from "@/components/sections/AudienceSolution";
 import { ComingSoon } from "@/components/sections/ComingSoon";
 import { PageHero } from "@/components/sections/PageHero";
 import { routing } from "@/i18n/routing";
@@ -39,9 +40,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   });
 }
 
-// TODO(content): full solution page per audience
 export default async function SolutionPage({ params }: Props) {
   const { locale, slug } = await resolve(params);
+  if (slug !== "individuals") return <AudienceSolution audience={slug} />;
   const t = await getTranslations({ locale });
   return (
     <>

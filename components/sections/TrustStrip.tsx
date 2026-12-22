@@ -14,13 +14,13 @@ export async function TrustStrip() {
   return (
     <section
       aria-label={t("label")}
-      className="border-y bg-white/60 backdrop-blur"
+      className="dark border-y bg-midnight/100"
     >
       <ul className="container-site grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 lg:divide-x">
         {items.map(({ key, icon }) => (
           <li
             key={key}
-            className="flex items-center gap-3 py-5 text-sm text-navy/75 last:col-span-2 sm:last:col-span-1 lg:justify-center lg:px-4"
+            className="flex items-center gap-3 py-5 text-sm text-white/85 last:col-span-2 sm:last:col-span-1 lg:justify-center lg:px-4"
           >
             <ServiceIcon name={icon} className="size-5" />
             {t(key)}

@@ -314,3 +314,188 @@
       0 14px 30px -10px color-mix(in srgb, var(--brand-sky) 60%, transparent);
   }
 }
+
+/* Homepage service map */
+.service-map {
+  position: relative;
+  isolation: isolate;
+  container-type: inline-size;
+  width: 100%;
+  max-width: 620px;
+  margin: auto;
+  aspect-ratio: 5/4;
+}
+.service-map::before {
+  content: "";
+  position: absolute;
+  inset: -28%;
+  background: radial-gradient(var(--brand-sky) 1px, transparent 1.3px) 0 0/14px
+    14px;
+  opacity: 0.38;
+  transform: skewX(-18deg);
+  mask-image: radial-gradient(
+    ellipse,
+    transparent 12%,
+    black 44%,
+    transparent 71%
+  );
+  pointer-events: none;
+}
+.service-core {
+  position: absolute;
+  left: 20%;
+  top: 50%;
+  translate: -50% -50%;
+  width: 24%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  z-index: 1;
+  background: radial-gradient(var(--brand-midnight) 46%, var(--brand-sky) 150%);
+  border: 1px solid var(--brand-cyan);
+  box-shadow:
+    0 0 6cqw color-mix(in srgb, var(--brand-sky) 50%, transparent),
+    inset 0 0 2cqw var(--brand-sky);
+}
+.service-core::before,
+.service-core::after {
+  content: "";
+  position: absolute;
+  inset: -12%;
+  border-radius: 50%;
+  background: repeating-conic-gradient(
+    var(--brand-cyan) 0 1deg,
+    transparent 1deg 6deg
+  );
+  mask-image: radial-gradient(closest-side, transparent 93%, black 94%);
+  opacity: 0.6;
+}
+.service-core::after {
+  inset: -23%;
+  background: conic-gradient(transparent 65%, var(--brand-gold));
+  mask-image: radial-gradient(closest-side, transparent 98%, black 99%);
+}
+.service-branch {
+  color: var(--brand-sky);
+}
+.service-branch > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  pointer-events: none;
+  animation-delay: inherit;
+}
+.service-node {
+  position: absolute;
+  translate: 0 -50%;
+  display: flex;
+  align-items: center;
+  gap: 1.6cqw;
+  width: 46%;
+  min-height: 12cqw;
+  padding: 1.4cqw 2cqw;
+  border: 1px solid color-mix(in srgb, var(--brand-sky) 45%, transparent);
+  border-radius: 2cqw;
+  background: linear-gradient(110deg, var(--brand-midnight), var(--brand-navy));
+  color: white;
+  font-size: clamp(11px, 2.45cqw, 16px);
+  line-height: 1.2;
+  font-weight: 500;
+}
+.service-branch:is(:hover, :focus-within) {
+  color: var(--brand-gold);
+}
+.service-branch:is(:hover, :focus-within) .service-node {
+  border-color: var(--brand-gold);
+  box-shadow: 0 0 3cqw color-mix(in srgb, var(--brand-gold) 20%, transparent);
+  animation: none;
+}
+.service-signal {
+  animation-delay: inherit;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .service-core::after {
+    animation: service-turn 9s linear infinite;
+  }
+  .service-signal {
+    animation: service-trace 7s ease-in-out infinite backwards;
+    animation-delay: inherit;
+  }
+  .service-node {
+    animation: service-light 7s infinite;
+    animation-delay: inherit;
+    transition: transform 0.25s;
+  }
+  .service-node:is(:hover, :focus-visible) {
+    transform: translateX(1cqw);
+  }
+  .service-map:has(a:is(:hover, :focus-visible)) .service-node {
+    animation: none;
+  }
+}
+@keyframes service-trace {
+  0% {
+    stroke-dashoffset: 7;
+  }
+  20%,
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+@keyframes service-light {
+  20%,
+  30% {
+    border-color: var(--brand-cyan);
+    box-shadow: 0 0 4cqw color-mix(in srgb, var(--brand-sky) 40%, transparent);
+  }
+  0%,
+  45%,
+  100% {
+    box-shadow: none;
+  }
+}
+@keyframes service-turn {
+  to {
+    rotate: 360deg;
+  }
+}
+
+@keyframes audience-flow {
+  from {
+    stroke-dashoffset: 10;
+  }
+  85%,
+  100% {
+    stroke-dashoffset: -100;
+  }
+}
+
+/* Keep the menu triggers and page links visually aligned in both header themes. */
+header
+  .site-nav-item:is(
+    :hover,
+    :focus,
+    [data-open],
+    [data-popup-open],
+    [aria-current]
+  ) {
+  background: color-mix(in srgb, currentColor 7%, transparent);
+}
+header .site-nav-item::after {
+  content: "";
+  position: absolute;
+  inset: auto 14px 0;
+  height: 2px;
+  background: var(--brand-sky);
+  transform: scaleX(0);
+}
+header
+  .site-nav-item:is([aria-current], [data-popup-open], [data-open])::after {
+  transform: scaleX(1);
+}
+@media (prefers-reduced-motion: no-preference) {
+  header .site-nav-item::after {
+    transition: transform 0.2s ease;
+  }
+}

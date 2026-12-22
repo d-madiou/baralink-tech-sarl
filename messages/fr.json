@@ -152,7 +152,7 @@
       "ctaPrimary": "Voir nos services",
       "ctaSecondary": "Démarrer un projet",
       "announcementBadge": "Nouveau",
-      "announcement": "L'application BaraLink arrive bientôt sur iOS"
+      "announcement": "BaraLink est disponible sur iOS et Android"
     },
     "trust": {
       "label": "Ce que nous apportons",
@@ -171,7 +171,26 @@
     "audiences": {
       "eyebrow": "Pour qui",
       "title": "Une approche adaptée à chaque organisation",
-      "subtitle": "Le niveau d'exigence reste le même ; la méthode s'ajuste à votre taille et à vos contraintes."
+      "subtitle": "Nous adaptons les étapes du projet à votre équipe, à votre budget et à vos contraintes.",
+      "diagram": {
+        "enterprises": [
+          "Équipes",
+          "Accès",
+          "Données",
+          "Sécurité",
+          "Validation",
+          "Audit"
+        ],
+        "agencies": [
+          "Votre agence",
+          "Votre client",
+          "Développement",
+          "Intégration",
+          "Maintenance"
+        ],
+        "smes": ["Boutique", "Commandes", "Stock", "Tableau de bord"],
+        "individuals": ["Idée", "Prototype", "Lancement"]
+      }
     },
     "process": {
       "eyebrow": "Méthode",
@@ -202,15 +221,10 @@
     },
     "product": {
       "eyebrow": "Nos produits",
-      "title": "BaraLink, l'application qui relie clients et prestataires locaux",
-      "body": "Nous construisons aussi nos propres produits. BaraLink, le premier, permet de trouver rapidement un artisan ou un prestataire de confiance près de chez soi, et aide les travailleurs indépendants à développer leur activité.",
-      "point1": "Recherche de prestataires par métier et par quartier",
-      "point2": "Profils, avis et échanges directs dans l'application",
-      "point3": "Bientôt disponible sur iOS",
-      "cta": "Découvrir l'application",
-      "badgeSoon": "Bientôt",
-      "badgeTop": "Bientôt sur",
-      "badgeStore": "l'App Store"
+      "title": "BaraLink, les talents de votre quartier",
+      "body": "Trouvez un prestataire près de chez vous, consultez les avis et échangez directement dans l’application. Vous proposez vos services ? Faites connaître votre métier aux clients du quartier.",
+      "download": "Télécharger BaraLink",
+      "cta": "Découvrir l'application"
     },
     "why": {
       "eyebrow": "Pourquoi BaraLink Tech",
@@ -226,7 +240,7 @@
         },
         "context": {
           "title": "Rester joignable",
-          "body": "Après la livraison, nous restons là : support en moins de 24 h et rapport trimestriel."
+          "body": "Après la livraison, nous restons là : support en moins de 24 h et rapport trimestriel."
         },
         "ownership": {
           "title": "Vous restez propriétaire",
@@ -270,6 +284,34 @@
     },
     "forWho": "Pour qui"
   },
+  "automation": {
+    "title": "Vos clients écrivent. Votre assistant répond.",
+    "intro": "Sur WhatsApp, votre assistant IA répond aux questions, prend les rendez-vous et enregistre les commandes, même quand votre équipe est hors ligne.",
+    "demo": "Exemples de conversations",
+    "assistant": "Assistant IA",
+    "customer": "Client",
+    "clinic": {
+      "label": "Clinique",
+      "question": "Bonsoir, je peux prendre rendez-vous demain matin ?",
+      "reply": "Bonsoir ! Je transmets votre demande à la réception. Quelle heure vous conviendrait ?",
+      "followup": "Vers 9 h, si possible.",
+      "outcome": "Demande classée · À confirmer à 9 h"
+    },
+    "hotel": {
+      "label": "Hôtel",
+      "question": "Bonjour, à quelle heure peut-on arriver ?",
+      "reply": "Les chambres sont disponibles dès 14 h. Souhaitez-vous un rappel le jour de votre arrivée ?",
+      "followup": "Oui, le matin, merci.",
+      "outcome": "Rappel programmé · Jour d’arrivée"
+    },
+    "shop": {
+      "label": "Commerce",
+      "question": "Il vous reste des sacs bleus ?",
+      "reply": "Oui, le modèle bleu est disponible. Combien en souhaitez-vous ?",
+      "followup": "Deux, à retirer en boutique.",
+      "outcome": "Commande enregistrée · 2 sacs bleus"
+    }
+  },
   "serviceDetail": {
     "metaSuffix": "Service de BaraLink Technologies à Conakry.",
     "capabilitiesTitle": "Ce que nous mettons en place",
@@ -285,7 +327,8 @@
       "t4": "Le code, la documentation et les accès vous sont remis au paiement complet."
     },
     "ctaTitle": "Un projet de ce type ?",
-    "ctaBody": "Une démonstration de 10 minutes sur votre téléphone, puis un diagnostic de votre besoin."
+    "ctaBody": "Une démonstration de 10 minutes sur votre téléphone, puis un diagnostic de votre besoin.",
+    "explore": "Voir les fonctionnalités"
   },
   "solutions": {
     "eyebrow": "Solutions"
@@ -455,6 +498,8 @@
     }
   },
   "footer": {
+    "top": "Haut de page",
+    "country": "Guinée",
     "pitch": "Entreprise technologique basée à Conakry. Nous concevons, développons et maintenons des solutions numériques pour les organisations d'Afrique de l'Ouest.",
     "company": "Entreprise",
     "contact": "Contact",
@@ -483,5 +528,196 @@
     "backups": "Sauvegardes et sécurité",
     "workspace": "Google Workspace / Microsoft 365",
     "support24": "Support en moins de 24 h"
+  },
+  "serviceFeatures": {
+    "whatsappAssistant": "Répondez aux questions fréquentes à partir de vos horaires, de vos tarifs et de vos services.",
+    "ordersAppointments": "Recueillez les détails de chaque demande et transmettez-les à la bonne équipe.",
+    "reminders": "Planifiez les rappels de rendez-vous et les suivis de commande.",
+    "taskAutomation": "Automatisez la saisie, le classement des demandes et la préparation de rapports.",
+    "websites": "Présentez votre activité, votre catalogue et vos tarifs sur un site adapté à tous les écrans.",
+    "webApps": "Centralisez les commandes, les stocks et les accès de votre équipe dans un espace de gestion.",
+    "mobileApps": "Donnez à vos clients un accès direct à vos services sur iOS et Android.",
+    "mobileMoney": "Acceptez les paiements Orange Money, MTN ou LengoPay et suivez chaque transaction.",
+    "erp": "Nous configurons Odoo selon vos métiers, les rôles de vos équipes et vos processus RH.",
+    "invoicingStock": "Reliez chaque vente à une facture, mettez à jour vos stocks et préparez vos achats.",
+    "training": "Vos équipes apprennent à utiliser les outils sur des cas concrets de leur quotidien.",
+    "itSupport": "Nous vous accompagnons après le démarrage pour résoudre les incidents et adapter les réglages.",
+    "hosting": "Nous hébergeons votre site ou votre application et installons les mises à jour nécessaires.",
+    "backups": "Nous sauvegardons vos données chaque jour pour pouvoir les restaurer en cas d’incident.",
+    "workspace": "Nous configurons les comptes de votre équipe, la messagerie et les outils de partage.",
+    "support24": "Signalez un problème à notre équipe. Nous vous répondons en moins de 24 heures.",
+    "mobileCollection": "Vos équipes remplissent leurs formulaires sur téléphone, directement sur le terrain.",
+    "database": "Regroupez les réponses dans une base commune et repérez les doublons avant l’analyse.",
+    "dashboards": "Comparez les résultats par période et par région pour suivre l’avancement de vos projets.",
+    "autoReports": "Générez vos rapports mensuels à partir des données collectées, sans ressaisir les chiffres."
+  },
+  "software": {
+    "title": "Du site web à l’application mobile",
+    "intro": "Nous développons les outils qui relient vos clients à votre équipe. Essayez un parcours de commande, du choix du plat au paiement mobile money.",
+    "demo": "Démo interactive",
+    "order": "Commande",
+    "pay": "Paiement",
+    "dashboard": "Suivi",
+    "menu": "À la carte",
+    "fish": "Poisson braisé",
+    "rice": "Riz au poulet",
+    "juice": "Jus de bissap",
+    "add": "Ajouter",
+    "remove": "Retirer",
+    "total": "Total",
+    "checkout": "Passer au paiement",
+    "method": "Choisissez un moyen de paiement",
+    "simulate": "Simuler le paiement",
+    "note": "Simulation uniquement. Aucun débit réel.",
+    "paid": "Paiement reçu",
+    "pending": "En attente de paiement",
+    "orders": "Commandes du jour",
+    "restart": "Nouvelle commande",
+    "edit": "Modifier la commande",
+    "empty": "Ajoutez un article pour continuer.",
+    "receipt": "Commande nº 104"
+  },
+  "digitalisation": {
+    "title": "Vos ventes et vos stocks en temps réel",
+    "intro": "Nous configurons Odoo pour réunir facturation, achats, stocks et ressources humaines. Essayez la gestion d’une pharmacie en enregistrant une vente.",
+    "pharmacy": "Pharmacie",
+    "demo": "Démo interactive",
+    "sales": "Ventes du jour",
+    "units": "Unités en stock",
+    "select": "Choisissez un produit",
+    "bandages": "Pansements",
+    "gel": "Gel hydroalcoolique",
+    "gauze": "Compresses",
+    "low": "Stock faible",
+    "out": "Épuisé",
+    "sell": "Vendre 1 unité",
+    "add": "Ajouter 10 unités",
+    "reset": "Réinitialiser la démo",
+    "sold": "Vente enregistrée",
+    "restocked": "Stock mis à jour",
+    "stock": "En stock"
+  },
+  "hosting": {
+    "title": "Votre site après la mise en ligne",
+    "intro": "Nous assurons l’hébergement, les sauvegardes quotidiennes et les mises à jour. Simulez une panne pour découvrir comment une sauvegarde permet de remettre un site en ligne.",
+    "status": "État du site",
+    "demo": "Simulation",
+    "online": "En ligne",
+    "offline": "Site indisponible",
+    "restoring": "Restauration en cours",
+    "restored": "Site rétabli",
+    "response": "Temps de réponse",
+    "down": "Hors ligne",
+    "backup": "Dernière sauvegarde",
+    "time": "Aujourd’hui à 02 h 00",
+    "healthy": "Aucun incident détecté",
+    "reported": "Incident signalé au support",
+    "working": "Restauration de la sauvegarde…",
+    "verified": "Sauvegarde restaurée et site vérifié",
+    "simulate": "Simuler une panne",
+    "restore": "Restaurer le site",
+    "replay": "Rejouer la simulation",
+    "now": "Maintenant",
+    "ago": "Il y a 1 h"
+  },
+  "analytics": {
+    "title": "Du terrain au rapport mensuel",
+    "intro": "Collectez les données sur mobile et suivez vos résultats dans un tableau de bord. Sélectionnez un mois pour comparer les régions et télécharger le rapport.",
+    "dashboard": "Suivi des enquêtes",
+    "sample": "Données fictives",
+    "surveys": "Enquêtes réalisées",
+    "select": "Choisir un mois",
+    "region": "Région",
+    "month": "Mois",
+    "total": "Total",
+    "download": "Télécharger le rapport",
+    "comparison": "par rapport à {month}",
+    "first": "Premier mois du suivi"
+  },
+  "enterprise": {
+    "explore": "Voir un exemple",
+    "title": "Qui valide la mise en service ?",
+    "intro": "Prenons le cas d’un portail interne de demandes d’achat. Chaque équipe vérifie un point précis avant l’ouverture aux utilisateurs.",
+    "demo": "Simulation",
+    "project": "Portail des achats",
+    "approve": "Valider cette étape",
+    "reset": "Recommencer",
+    "done": "Prêt pour la mise en service",
+    "summary": "Les trois équipes ont donné leur accord. Le responsable du projet peut planifier le déploiement.",
+    "roles": {
+      "business": "Équipe métier",
+      "it": "Direction informatique",
+      "security": "Responsable sécurité"
+    },
+    "checks": {
+      "business": "Tester le circuit de validation",
+      "it": "Vérifier les intégrations",
+      "security": "Contrôler les accès"
+    },
+    "details": {
+      "business": "Une agence saisit une demande. Vérifiez que le montant détermine le bon niveau de validation et que le demandeur peut suivre son dossier.",
+      "it": "Comparez la demande approuvée avec celle reçue dans le logiciel de gestion. Le montant et la référence doivent correspondre.",
+      "security": "Vérifiez qu’un agent ne peut pas approuver sa propre demande et que le journal conserve chaque décision."
+    },
+    "services": "Des outils pour vos équipes",
+    "useCases": {
+      "first": "Centraliser les demandes des agences et suivre les validations dans un portail relié à vos logiciels.",
+      "second": "Consolider les données de plusieurs sites dans un tableau de bord commun pour la direction.",
+      "third": "Organiser les sauvegardes, les mises à jour et la prise en charge des incidents avec votre équipe informatique."
+    }
+  },
+  "sme": {
+    "headline": "Des outils adaptés à votre PME",
+    "explore": "Choisir ma priorité",
+    "title": "Par où commencer ?",
+    "intro": "Choisissez le besoin le plus urgent pour votre entreprise. Découvrez ce que vous pouvez lancer en premier et ce qui peut attendre.",
+    "services": "Les services pour votre PME",
+    "goal": "Ma priorité",
+    "sell": "Vendre en ligne",
+    "manage": "Gérer le stock",
+    "measure": "Suivre les ventes",
+    "start": "Première étape",
+    "later": "Ensuite",
+    "link": "Découvrir le service",
+    "sellPlan": {
+      "start": "Publiez vos produits les plus demandés avec leurs prix et un formulaire de commande simple.",
+      "later": "Ajoutez le paiement mobile money et le suivi des livraisons."
+    },
+    "managePlan": {
+      "start": "Enregistrez vos articles et vos quantités, puis saisissez chaque entrée et sortie de stock.",
+      "later": "Reliez les factures au stock et définissez des seuils de réapprovisionnement."
+    },
+    "measurePlan": {
+      "start": "Rassemblez les ventes de vos points de vente dans un tableau de bord hebdomadaire.",
+      "later": "Comparez les marges par produit et automatisez le rapport mensuel."
+    },
+    "useCases": {
+      "first": "Créez une boutique où vos clients passent commande depuis leur téléphone.",
+      "second": "Réunissez les achats, les stocks et la facturation dans Odoo.",
+      "third": "Suivez les ventes et les marges par produit ou par point de vente."
+    }
+  },
+  "agency": {
+    "headline": "Votre équipe technique en marque blanche",
+    "explore": "Essayer la marque blanche",
+    "title": "Votre marque côté client",
+    "intro": "Personnalisez cet exemple de livraison. Votre agence présente le travail au client et recueille ses retours. BaraLink se charge des corrections techniques.",
+    "services": "Un renfort pour vos projets clients",
+    "name": "Nom de votre agence",
+    "color": "Couleur",
+    "blue": "Bleu",
+    "purple": "Violet",
+    "green": "Vert",
+    "sample": "Aperçu client",
+    "report": "Site vitrine",
+    "ready": "Version prête à tester",
+    "body": "La page d’accueil et le formulaire de contact sont prêts. Vous pouvez vérifier le rendu sur ordinateur et sur mobile.",
+    "review": "Livraison pour validation",
+    "reset": "Réinitialiser",
+    "useCases": {
+      "first": "Transformez vos maquettes en sites et applications livrés sous votre marque.",
+      "second": "Présentez les résultats de campagne à vos clients dans un tableau de bord dédié.",
+      "third": "Confiez-nous les mises à jour et les sauvegardes des sites que vous livrez."
+    }
   }
 }

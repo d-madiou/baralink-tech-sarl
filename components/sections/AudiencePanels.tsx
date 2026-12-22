@@ -1,160 +1,143 @@
 "use client";
 
-import { ArrowRight } from "lucide-react";
-import Image from "next/image";
-import { useState } from "react";
+import { ArrowUpRight } from "lucide-react";
+import { useEffect, useRef, useState } from "react";
 import { cn } from "cn";
-import { ServiceIcon } from "@/components/brand/ServiceIcon";
 import { Link } from "@/i18n/navigation";
 import type { AudienceSlug } from "@/lib/site";
+import { AudienceDiagram } from "./AudienceDiagram";
 
-export type AudiencePanel = {
+type AudiencePanel = {
   slug: AudienceSlug;
   title: string;
   description: string;
-  image: string;
+  labels: string[];
 };
 
-/**
- * Expanding image panels (desktop): the active panel opens wide with its full
- * text, the others stay narrow. Hover or keyboard focus changes the active one.
- * Below lg, panels are stacked cards that always show their content.
- */
 export function AudiencePanels({
   items,
   discoverLabel,
+  label,
 }: {
   items: AudiencePanel[];
   discoverLabel: string;
+  label: string;
 }) {
   const [active, setActive] = useState(0);
-
+  const panels = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const root = panels.current;
+    if (!root) return;
+    const desktop = window.matchMedia("(min-width: 64rem)");
+    function track() {
+      if (!desktop.matches || !root) return;
+      const middle = (window.innerHeight + 64) / 2;
+      let closest = 0;
+      let distance = Infinity;
+      Array.from(root.children).forEach((panel, i) => {
+        const rect = panel.getBoundingClientRect();
+        const delta = Math.abs(rect.top + rect.height / 2 - middle);
+        if (delta < distance) {
+          closest = i;
+          distance = delta;
+        }
+      });
+      setActive(closest);
+    }
+    track();
+    window.addEventListener("scroll", track, { passive: true });
+    window.addEventListener("resize", track);
+    return () => {
+      window.removeEventListener("scroll", track);
+      window.removeEventListener("resize", track);
+    };
+  }, []);
   return (
-    <>
-      {/* Desktop: expanding panels */}
-      <ul className="mt-12 hidden h-[500px] gap-3 lg:flex">
-        {items.map((item, i) => {
-          const open = i === active;
-          return (
-            <li
-              key={item.slug}
-              onMouseEnter={() => setActive(i)}
-              className={cn(
-                "relative min-w-0 overflow-hidden rounded-2xl bg-navy transition-[flex-grow] duration-500 ease-out motion-reduce:transition-none",
-                open ? "grow-[3.2]" : "grow",
+    <div className="mt-10 grid items-start lg:mt-20 lg:grid-cols-[39fr_61fr] lg:gap-14">
+      <nav
+        aria-label={label}
+        className="sticky top-[clamp(6rem,22vh,14rem)] hidden lg:block"
+      >
+        <ol className="relative grid gap-[clamp(2rem,7vh,4rem)]">
+          {items.map(({ slug, title }, i) => (
+            <li key={slug} className="relative">
+              {i < items.length - 1 && (
+                <span
+                  aria-hidden
+                  className="absolute top-4 left-[15px] h-[calc(100%+clamp(2rem,7vh,4rem))] w-px bg-navy/15"
+                >
+                  <span
+                    className={cn(
+                      "block h-full origin-top bg-sky motion-safe:transition-transform motion-safe:duration-500",
+                      i >= active && "scale-y-0",
+                    )}
+                  />
+                </span>
               )}
-              style={{ flexBasis: 0 }}
-            >
-              <Link
-                href={`/solutions/${item.slug}`}
-                onFocus={() => setActive(i)}
-                className="group absolute inset-0 block text-white"
+              <a
+                href={`#audience-${slug}`}
+                aria-current={active === i ? "step" : undefined}
+                className={cn(
+                  "relative flex items-start gap-4 text-xl leading-8 tracking-tight hover:text-navy",
+                  active === i
+                    ? "font-medium text-navy"
+                    : "text-muted-foreground",
+                )}
               >
-                <Image
-                  src={item.image}
-                  alt=""
-                  fill
-                  sizes="(min-width: 1024px) 50vw, 100vw"
+                <span
                   className={cn(
-                    "object-cover transition-transform duration-700 ease-out motion-reduce:transition-none",
-                    open ? "scale-100" : "scale-110",
+                    "grid size-8 shrink-0 place-items-center rounded-full border bg-white font-mono text-sm text-navy transition-colors",
+                    active === i
+                      ? "border-sky bg-sky"
+                      : i < active
+                        ? "border-sky"
+                        : "border-navy/20",
                   )}
-                />
-                <div
-                  aria-hidden="true"
-                  className={cn(
-                    "absolute inset-0 bg-linear-to-t transition-opacity duration-500",
-                    open
-                      ? "from-navy/95 via-navy/45 to-navy/5"
-                      : "from-navy/95 via-navy/70 to-navy/40",
-                  )}
-                />
-                <div className="absolute inset-x-0 bottom-0 p-6 xl:p-8">
-                  <div className="flex items-center gap-3">
-                    <span className="font-mono text-xs text-white/60">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <ServiceIcon name={item.slug} className="size-9" />
-                  </div>
-                  <h3
-                    className={cn(
-                      "mt-4 font-semibold text-white transition-[font-size] duration-500",
-                      open
-                        ? "max-w-md text-[1.75rem] leading-tight"
-                        : "text-lg leading-snug",
-                    )}
-                  >
-                    {item.title}
-                  </h3>
-                  <div
-                    className={cn(
-                      "grid transition-[grid-template-rows,opacity] duration-500 ease-out motion-reduce:transition-none",
-                      open
-                        ? "grid-rows-[1fr] opacity-100"
-                        : "grid-rows-[0fr] opacity-0",
-                    )}
-                  >
-                    <div className="overflow-hidden">
-                      <p className="mt-3 max-w-md text-[0.95rem] leading-relaxed text-white/75">
-                        {item.description}
-                      </p>
-                      <span className="mt-5 inline-flex items-center gap-2 text-sm font-medium text-white">
-                        {discoverLabel}
-                        <ArrowRight
-                          aria-hidden="true"
-                          className="size-4 text-gold transition-transform group-hover:translate-x-1"
-                        />
-                      </span>
-                    </div>
-                  </div>
-                </div>
-              </Link>
+                >
+                  {i + 1}
+                </span>
+                {title}
+              </a>
             </li>
-          );
-        })}
-      </ul>
-
-      {/* Phones / tablets: stacked image cards */}
-      <ul className="mt-10 grid gap-4 sm:grid-cols-2 lg:hidden">
+          ))}
+        </ol>
+      </nav>
+      <div ref={panels} className="grid min-w-0 gap-12 lg:gap-24">
         {items.map((item, i) => (
-          <li key={item.slug}>
-            <Link
-              href={`/solutions/${item.slug}`}
-              className="relative flex min-h-[340px] flex-col justify-end overflow-hidden rounded-2xl bg-navy p-6 text-white"
-            >
-              <Image
-                src={item.image}
-                alt=""
-                fill
-                sizes="(min-width: 640px) 50vw, 100vw"
-                className="object-cover"
-              />
-              <div
-                aria-hidden="true"
-                className="absolute inset-0 bg-linear-to-t from-navy/95 via-navy/55 to-navy/10"
-              />
-              <div className="relative">
-                <div className="flex items-center gap-3">
-                  <span className="font-mono text-xs text-white/60">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <ServiceIcon name={item.slug} className="size-8" />
-                </div>
-                <h3 className="mt-3 text-xl leading-snug font-semibold">
-                  {item.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-white/75">
+          <article
+            key={item.slug}
+            id={`audience-${item.slug}`}
+            className="scroll-mt-24 outline-none lg:scroll-mt-[14vh]"
+            tabIndex={-1}
+          >
+            <h3 className="mb-5 flex items-center gap-3 text-xl leading-tight font-medium lg:sr-only">
+              <span className="grid size-7 shrink-0 place-items-center rounded-full bg-sky font-mono text-sm">
+                {i + 1}
+              </span>
+              {item.title}
+            </h3>
+            <div className="overflow-hidden bg-navy text-white [clip-path:polygon(6%_0,100%_0,100%_100%,0_100%,0_8%)]">
+              <AudienceDiagram slug={item.slug} labels={item.labels} />
+              <div className="border-t border-white/10 p-6 sm:p-8">
+                <p className="leading-relaxed text-mist/90">
                   {item.description}
                 </p>
-                <span className="mt-4 inline-flex items-center gap-2 text-sm font-medium">
+                <Link
+                  href={`/solutions/${item.slug}`}
+                  aria-label={`${discoverLabel} · ${item.title}`}
+                  className="group mt-5 inline-flex items-center gap-2 font-medium text-cyan hover:text-white"
+                >
                   {discoverLabel}
-                  <ArrowRight aria-hidden="true" className="size-4 text-gold" />
-                </span>
+                  <ArrowUpRight
+                    aria-hidden
+                    className="size-4 group-hover:translate-x-1 motion-safe:transition-transform"
+                  />
+                </Link>
               </div>
-            </Link>
-          </li>
+            </div>
+          </article>
         ))}
-      </ul>
-    </>
+      </div>
+    </div>
   );
 }

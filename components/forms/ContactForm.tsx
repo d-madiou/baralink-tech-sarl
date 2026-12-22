@@ -1,7 +1,7 @@
 "use client";
 
 import { zodResolver } from "@hookform/resolvers/zod";
-import { CheckCircle2, Loader2 } from "lucide-react";
+import { ArrowRight, CheckCircle2, Loader2 } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useId, useState } from "react";
 import { Controller, useForm } from "react-hook-form";
@@ -82,7 +82,8 @@ export function ContactForm() {
     "aria-invalid": errors[f] ? true : undefined,
     "aria-describedby": errors[f] ? id(`${f}-error`) : undefined,
   });
-  const fieldClass = "h-11 bg-card text-base sm:text-sm";
+  const fieldClass =
+    "h-11 rounded-md border-midnight/20 bg-mist/60 px-3 text-base focus-visible:bg-white sm:text-sm";
 
   if (status === "success") {
     return (
@@ -110,10 +111,12 @@ export function ContactForm() {
     <form
       onSubmit={onSubmit}
       noValidate
-      className="rounded-2xl border bg-card p-6 shadow-sm sm:p-10"
+      className="mx-auto max-w-2xl [&_button]:scroll-mt-24 [&_input]:scroll-mt-24 [&_textarea]:scroll-mt-24"
     >
-      <div className="flex items-baseline justify-between gap-4">
-        <h2 className="text-2xl font-semibold">{t("form.title")}</h2>
+      <div className="flex flex-wrap items-baseline justify-between gap-2 border-b pb-5">
+        <h2 className="text-3xl font-medium tracking-tight">
+          {t("form.title")}
+        </h2>
         <p className="text-xs text-muted-foreground">
           <span aria-hidden="true" className="text-destructive">
             *
@@ -122,7 +125,7 @@ export function ContactForm() {
         </p>
       </div>
 
-      <div className="mt-8 grid gap-6 sm:grid-cols-2">
+      <div className="mt-6 grid gap-5 sm:grid-cols-2 [&>div]:min-w-0">
         <div>
           <Label htmlFor={id("name")}>
             {t("form.name")}{" "}
@@ -212,6 +215,8 @@ export function ContactForm() {
               >
                 <SelectTrigger
                   id={id("service")}
+                  ref={field.ref}
+                  aria-required="true"
                   onBlur={field.onBlur}
                   className={cn(
                     fieldClass,
@@ -256,6 +261,8 @@ export function ContactForm() {
               >
                 <SelectTrigger
                   id={id("budget")}
+                  ref={field.ref}
+                  aria-required="true"
                   onBlur={field.onBlur}
                   className={cn(
                     fieldClass,
@@ -287,10 +294,10 @@ export function ContactForm() {
           </Label>
           <Textarea
             id={id("message")}
-            rows={6}
+            rows={4}
             required
             placeholder={t("form.messagePlaceholder")}
-            className="mt-2 min-h-36 bg-card text-base sm:text-sm"
+            className="mt-2 min-h-32 rounded-md border-midnight/20 bg-mist/60 p-3 text-base focus-visible:bg-white sm:text-sm"
             {...aria("message")}
             {...register("message")}
           />
@@ -305,6 +312,8 @@ export function ContactForm() {
               <div className="flex items-start gap-3">
                 <Checkbox
                   id={id("consent")}
+                  ref={field.ref}
+                  aria-required="true"
                   checked={field.value === true}
                   onCheckedChange={(c) => field.onChange(c === true)}
                   onBlur={field.onBlur}
@@ -314,7 +323,7 @@ export function ContactForm() {
                 <div>
                   <Label
                     htmlFor={id("consent")}
-                    className="leading-relaxed font-normal"
+                    className="block leading-relaxed font-normal"
                   >
                     {t("form.consent")}{" "}
                     <span aria-hidden="true" className="text-destructive">
@@ -347,7 +356,7 @@ export function ContactForm() {
       <Button
         type="submit"
         disabled={isSubmitting}
-        className="mt-8 h-12 w-full rounded-md px-8 text-[0.95rem] font-semibold sm:w-auto"
+        className="group mt-6 h-12 w-full rounded-full bg-navy px-7 text-[0.95rem] font-medium hover:bg-midnight sm:w-auto"
       >
         {isSubmitting ? (
           <>
@@ -355,7 +364,13 @@ export function ContactForm() {
             {t("form.submitting")}
           </>
         ) : (
-          t("form.submit")
+          <>
+            {t("form.submit")}
+            <ArrowRight
+              aria-hidden
+              className="size-4 text-cyan group-hover:translate-x-1 motion-safe:transition-transform"
+            />
+          </>
         )}
       </Button>
     </form>

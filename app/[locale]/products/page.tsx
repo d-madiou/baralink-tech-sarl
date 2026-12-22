@@ -19,7 +19,6 @@ export async function generateMetadata({
   });
 }
 
-// TODO(content): dedicated BaraLink app page (screens, features, FAQ, download link)
 export default async function ProductsPage({ params }: LocaleParams) {
   const locale = await resolveLocale(params);
   const t = await getTranslations({ locale, namespace: "productsPage.hero" });

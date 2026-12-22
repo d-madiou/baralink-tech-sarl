@@ -27,8 +27,8 @@ export function LanguageSwitcher({
       role="group"
       aria-label={t("language")}
       className={cn(
-        "inline-flex items-center rounded-full border p-0.5 font-mono text-[0.7rem] font-medium",
-        onDark && "border-white/20",
+        "inline-flex items-center divide-x divide-navy/15 font-mono text-xs font-medium",
+        onDark && "divide-white/25",
         pending && "opacity-70",
         className,
       )}
@@ -52,13 +52,13 @@ export function LanguageSwitcher({
               )
             }
             className={cn(
-              "rounded-full px-2.5 py-1 uppercase transition-colors",
+              "px-2.5 py-1 uppercase transition-colors",
               active
                 ? onDark
-                  ? "bg-white text-navy"
-                  : "bg-navy text-white"
+                  ? "text-cyan"
+                  : "font-bold text-navy"
                 : onDark
-                  ? "text-white/70 hover:text-white"
+                  ? "text-white/75 hover:text-white"
                   : "text-muted-foreground hover:text-navy",
             )}
           >

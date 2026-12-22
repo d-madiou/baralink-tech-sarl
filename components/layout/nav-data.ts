@@ -28,3 +28,20 @@ export const companyLinks = [
 ] as const;
 
 export { audienceSlugs, serviceSlugs };
+
+export const navGroups = [
+  {
+    key: "services",
+    items: serviceSlugs.map((slug) => ({
+      slug,
+      message: `services.items.${slug}` as const,
+    })),
+  },
+  {
+    key: "solutions",
+    items: audienceSlugs.map((slug) => ({
+      slug,
+      message: `audiences.items.${slug}` as const,
+    })),
+  },
+] as const;

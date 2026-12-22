@@ -87,14 +87,14 @@ async function Orbit() {
         {[100, 68, 42].map((size) => (
           <span
             key={size}
-            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-midnight/12"
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full border border-midnight/15"
             style={{ width: `${size}%`, height: `${size}%` }}
           />
         ))}
 
         {/* centre: brand symbol */}
         <span className="absolute top-1/2 left-1/2 size-[30%] -translate-x-1/2 -translate-y-1/2">
-          <span className="relative grid size-full place-items-center rounded-full bg-navy">
+          <span className="relative grid size-full place-items-center rounded-full border border-sky bg-midnight shadow-xl shadow-sky/30">
             <Image
               src="/brand/symbol-white.png"
               alt=""
@@ -138,13 +138,13 @@ async function Orbit() {
                     data-ring
                     data-node={slug}
                     className={cn(
-                      "flex size-full flex-col items-center justify-center gap-1.5 rounded-full border border-midnight/8 bg-white px-2 text-center shadow-lg shadow-midnight/8",
+                      "flex size-full flex-col items-center justify-center gap-1.5 rounded-full border border-sky/30 bg-midnight px-2 text-center shadow-lg shadow-midnight/8",
                       counter,
                     )}
                     style={{ animationDuration: `${ring.duration}s` }}
                   >
                     <ServiceIcon name={slug} className="size-6" />
-                    <span className="font-heading text-[0.6rem] leading-tight font-medium text-navy">
+                    <span className="font-heading text-[0.6rem] leading-tight font-medium text-white">
                       {t(`${slug}.title`)}
                     </span>
                   </span>
@@ -161,7 +161,7 @@ async function Orbit() {
 export async function ServicesGrid() {
   const t = await getTranslations();
   return (
-    <section className="orbit-link py-16 sm:py-20">
+    <section className="orbit-link bg-white py-16 text-navy sm:py-20">
       <div className="container-site">
         <SectionHeading
           align="center"
@@ -183,7 +183,7 @@ export async function ServicesGrid() {
                   <Link
                     data-card={slug}
                     href={`/services/${slug}`}
-                    className="group flex h-full flex-col justify-between gap-5 rounded-xl border bg-card p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-navy/20 hover:shadow-[0_12px_40px_-16px_rgba(10,26,47,0.25)]"
+                    className="group flex h-full flex-col justify-between gap-5 rounded-xl border bg-card p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-sky hover:bg-mist hover:shadow-[0_12px_40px_-16px_rgba(10,26,47,0.25)]"
                   >
                     <span className="flex items-start justify-between">
                       <ServiceIcon name={slug} className="size-9" />
@@ -207,7 +207,7 @@ export async function ServicesGrid() {
             href="/services"
             className={cn(
               buttonVariants({ variant: "outline" }),
-              "h-10 rounded-md border-navy/80 bg-transparent px-6 text-sm font-semibold text-navy hover:bg-navy hover:text-white",
+              "h-10 rounded-full border-navy/60 bg-transparent px-6 text-sm font-semibold text-navy hover:bg-cyan hover:text-navy",
             )}
           >
             {t("home.services.cta")}

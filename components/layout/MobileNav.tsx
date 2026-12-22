@@ -1,11 +1,10 @@
 "use client";
 
-import { Menu } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Menu } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
 import { cn } from "cn";
 import { Logo } from "@/components/brand/Logo";
-import { buttonVariants } from "@/components/ui/button";
 import {
   Sheet,
   SheetContent,
@@ -13,109 +12,116 @@ import {
   SheetTitle,
   SheetTrigger,
 } from "@/components/ui/sheet";
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 import { LanguageSwitcher } from "./LanguageSwitcher";
-import { audienceSlugs, primaryLinks, serviceSlugs } from "./nav-data";
+import { navGroups, primaryLinks } from "./nav-data";
 
 export function MobileNav({ onDark = false }: { onDark?: boolean }) {
   const t = useTranslations();
+  const pathname = usePathname();
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
-
-  const linkClass =
-    "block rounded-md px-3 py-2 text-sm text-muted-foreground transition-colors hover:bg-mist hover:text-navy";
-
+  const row =
+    "flex min-h-14 cursor-pointer items-center justify-between gap-3 py-3 text-lg font-medium tracking-tight hover:text-midnight";
+  const sub = "block py-3 text-sm text-muted-foreground hover:text-navy";
   return (
     <Sheet open={open} onOpenChange={setOpen}>
       <SheetTrigger
         aria-label={t("a11y.openMenu")}
         className={cn(
-          "grid size-10 place-items-center rounded-lg lg:hidden",
-          onDark ? "text-white hover:bg-white/10" : "text-navy hover:bg-navy/5",
+          "grid size-10 place-items-center rounded-full border min-[1152px]:hidden",
+          onDark ? "border-white/20 text-white" : "border-navy/15 text-navy",
         )}
       >
-        <Menu aria-hidden="true" className="size-5" />
+        <Menu aria-hidden className="size-5" />
       </SheetTrigger>
       <SheetContent
         side="right"
-        className="w-full max-w-sm overflow-y-auto bg-white text-navy"
+        className="overflow-y-auto bg-white text-navy data-[side=right]:w-full"
       >
-        <div className="flex h-16 items-center px-5">
+        <div className="flex min-h-16 items-center border-b px-6">
           <SheetTitle render={<div />}>
-            <Logo tone="dark" className="h-8" />
+            <Link onClick={close} href="/" aria-label={t("a11y.home")}>
+              <Logo tone="dark" className="h-7" />
+            </Link>
           </SheetTitle>
           <SheetDescription className="sr-only">
             {t("a11y.mainNav")}
           </SheetDescription>
         </div>
-        <nav
-          aria-label={t("a11y.mainNav")}
-          className="flex flex-col gap-6 px-5 pb-8"
-        >
-          <div>
-            <p className="px-3 pb-2 eyebrow text-muted-foreground">
-              {t("nav.services")}
-            </p>
-            <Link
-              href="/services"
-              onClick={close}
-              className={cn(linkClass, "font-medium text-navy")}
+        <nav aria-label={t("a11y.mainNav")} className="divide-y px-6">
+          {navGroups.map(({ key, items }) => (
+            <details
+              key={key}
+              name="main-menu"
+              className="group"
+              open={pathname.startsWith("/" + key)}
             >
-              {t("nav.allServices")}
-            </Link>
-            {serviceSlugs.map((s) => (
-              <Link
-                key={s}
-                href={`/services/${s}`}
-                onClick={close}
-                className={linkClass}
+              <summary
+                className={cn(
+                  row,
+                  "list-none [&::-webkit-details-marker]:hidden",
+                )}
               >
-                {t(`services.items.${s}.title`)}
-              </Link>
-            ))}
-          </div>
-          <div>
-            <p className="px-3 pb-2 eyebrow text-muted-foreground">
-              {t("nav.solutions")}
-            </p>
-            {audienceSlugs.map((s) => (
-              <Link
-                key={s}
-                href={`/solutions/${s}`}
-                onClick={close}
-                className={linkClass}
-              >
-                {t(`audiences.items.${s}.title`)}
-              </Link>
-            ))}
-          </div>
-          <div className="border-t pt-4">
-            {[
-              ...primaryLinks,
-              { key: "careers", href: "/careers" } as const,
-              { key: "contact", href: "/contact" } as const,
-            ].map((l) => (
-              <Link
-                key={l.key}
-                href={l.href}
-                onClick={close}
-                className={cn(linkClass, "text-base text-navy")}
-              >
-                {t(`nav.${l.key}`)}
-              </Link>
-            ))}
-          </div>
-          <div className="flex flex-col gap-4">
-            <LanguageSwitcher className="w-fit" />
+                {t(`nav.${key}`)}
+                <ChevronDown
+                  aria-hidden
+                  className="size-4 transition-transform group-open:rotate-180"
+                />
+              </summary>
+              <div className="mb-4 border-l-2 border-sky pl-4">
+                {key === "services" && (
+                  <Link
+                    href="/services"
+                    className={cn(sub, "font-medium text-navy")}
+                    onClick={close}
+                  >
+                    {t("nav.allServices")}
+                  </Link>
+                )}
+                {items.map(({ slug, message }) => (
+                  <Link
+                    key={slug}
+                    href={`/${key}/${slug}`}
+                    className={sub}
+                    onClick={close}
+                  >
+                    {t(`${message}.title`)}
+                  </Link>
+                ))}
+              </div>
+            </details>
+          ))}
+          {[
+            ...primaryLinks,
+            { key: "careers", href: "/careers" } as const,
+            { key: "contact", href: "/contact" } as const,
+          ].map(({ key, href }) => (
             <Link
-              href="/contact"
+              key={key}
+              href={href}
               onClick={close}
-              className={cn(buttonVariants(), "h-11 rounded-md font-medium")}
+              className={row}
+              aria-current={pathname === href ? "page" : undefined}
             >
-              {t("nav.cta")}
+              {t(`nav.${key}`)}
+              {pathname === href && (
+                <span className="size-2 rounded-full bg-sky" />
+              )}
             </Link>
-          </div>
+          ))}
         </nav>
+        <div className="mt-auto flex flex-wrap items-center justify-between gap-3 bg-mist p-5">
+          <LanguageSwitcher />
+          <Link
+            href="/contact"
+            onClick={close}
+            className="inline-flex items-center gap-2 rounded-full bg-navy px-4 py-3 font-medium text-white"
+          >
+            {t("nav.cta")}
+            <ArrowUpRight aria-hidden className="size-4 text-cyan" />
+          </Link>
+        </div>
       </SheetContent>
     </Sheet>
   );
