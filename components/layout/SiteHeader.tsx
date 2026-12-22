@@ -102,6 +102,24 @@ export function SiteHeader() {
                           aria-hidden
                           className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_at_bottom_left,var(--brand-midnight),transparent_80%)]"
                         />
+                        <svg
+                          aria-hidden="true"
+                          viewBox="0 0 235 180"
+                          className="pointer-events-none absolute inset-x-0 bottom-0 -z-10 w-full text-sky [mask-image:linear-gradient(105deg,transparent_10%,black_95%)]"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeDasharray="0.1 7"
+                        >
+                          {Array.from({ length: 24 }, (_, i) => (
+                            <path
+                              key={i}
+                              d={`M-10 ${80 + i * 4} C100 ${190 - i * 3} 170 ${30 + i * 9} 245 ${4 + i * 9}`}
+                              opacity={0.12 + 0.024 * i}
+                            />
+                          ))}
+                        </svg>
                         <p className="text-2xl font-medium tracking-tight">
                           {t(`nav.${key}`)}
                         </p>
